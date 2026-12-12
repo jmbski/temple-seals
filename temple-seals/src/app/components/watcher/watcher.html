@@ -1,0 +1,34 @@
+<div class="puzzle-panel">
+  <div class="header">
+    <h2>The Watcher's Seal</h2>
+    <p class="oath">"Let no enemy pass unseen."</p>
+  </div>
+
+  <div class="controls">
+    <span>Lit Receptors: {{ litCount() }} / {{ receptorTotal() }}</span>
+    @if (sync.isDm()) {
+      <p-button label="[DM] Reset Grid" severity="secondary" size="small" (onClick)="reset()" />
+    }
+  </div>
+
+  <p class="instructions">
+    Aim the beam from the emitter into the corner receptors using the mirrors. Each lit receptor
+    brings more of the Watcher's defenses online (see the War-Room). Every move costs 1 action. While you hold a mirror, receptors
+    will glow to show a good angle, but the official tally only updates once you release it.
+  </p>
+
+  <canvas #gridCanvas
+    style="touch-action: none; cursor: pointer;"
+    [attr.width]="BOARD_PX"
+    [attr.height]="BOARD_PX"
+    (pointerdown)="onPointerDown($event)"
+    (pointermove)="onPointerMove($event)"
+    (pointerup)="onPointerUp($event)"
+    (pointercancel)="onPointerUp($event)">
+  </canvas>
+
+  <div class="legend">
+    <span><strong>Click / Drag a Mirror:</strong> Rotate it</span>
+    <span><strong>Click Rubble:</strong> Clear Debris</span>
+  </div>
+</div>

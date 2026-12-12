@@ -1,0 +1,106 @@
+<div class="puzzle-panel">
+  <div class="header">
+    <h2>The Sentinel's Seal — Geothermal Switchboard</h2>
+    <p class="oath">"Let no guardian abandon their charge."</p>
+  </div>
+
+  <div class="telemetry-bar">
+    <span>
+      Tactical Outputs:
+      <strong>
+        {{ energizedSummary().outputsPowered }} / {{ energizedSummary().outputsTotal }}
+      </strong>
+    </span>
+    <span>
+      Shunts Grounded:
+      <strong>
+        {{ energizedSummary().shuntsGrounded }} / {{ energizedSummary().shuntsTotal }}
+      </strong>
+    </span>
+    <span>
+      Conduit Capacity: <strong>{{ conduitsPowered() }} / {{ MAX_POWERED_CONDUITS }}</strong>
+    </span>
+  </div>
+
+  <p class="instructions">
+    <strong>Left-Click</strong> a block to slide it along the tracks; <strong>Right-Click</strong>
+    (<strong>Ctrl+Right-Click</strong> for reverse) to rotate it. <strong>Click a SHUNT PLATE</strong>
+    to post or recall a Guardian: every plate needs one to ground the circuit. Route power from the
+    vent source to the tactical outputs; each output drives a different defense in the War-Room.
+    Only {{ MAX_POWERED_CONDUITS }} conduits can be energized at once, and conduits that were
+    energized first keep their power. Every move costs 1 action.
+  </p>
+
+  <div class="grid-4x4">
+    @for (row of grid(); track $index; let rowIdx = $index) {
+      @for (tile of row; track $index; let colIdx = $index) {
+        <div
+          class="tile"
+          [class.empty-track]="tile.kind === 'TRACK_EMPTY'"
+          [class.shunt]="tile.kind === 'SHUNT_PLATE'"
+          [class.fixed]="tile.kind === 'SOURCE' || tile.kind === 'RAM_OUTPUT'"
+          [class.powered]="tile.powered"
+          [class.selected]="isSelected(rowIdx, colIdx)"
+          (click)="onTileClick(rowIdx, colIdx)"
+          (contextmenu)="onTileContextMenu(tile, $event)"
+        >
+          @if (tile.kind === 'TRACK_EMPTY' && isSlideTarget(rowIdx, colIdx)) {
+            <div class="slide-target-indicator">SLIDE HERE</div>
+          }
+
+          <span class="kind-label">
+            @switch (tile.kind) {
+              @case ('SOURCE') { VENT SOURCE }
+              @case ('SHUNT_PLATE') { SHUNT PLATE }
+              @case ('TRACK_EMPTY') { OPEN TRACK }
+              @case ('RAM_OUTPUT') {
+                {{ tile.outputId ? OUTPUTS[tile.outputId].tileLabel : 'LIFT RAM' }}
+              }
+            }
+          </span>
+
+          <!-- @if (tile.distanceFromSource !== null && tile.kind !== 'SOURCE' && tile.kind !== 'TRACK_EMPTY') {
+            <span class="hop-badge">{{ tile.distanceFromSource }}/{{ MAX_CONDUIT_RANGE }}</span>
+          } -->
+
+          @if (tile.kind !== 'TRACK_EMPTY') {
+            <svg class="conduit-svg" viewBox="0 0 100 100">
+              @if (tile.kind === 'CONDUIT_BLOCK') {
+                <circle class="turntable-rim" cx="50" cy="50" r="38" />
+              }
+
+              <g
+                class="turntable-disc"
+                [style.transform]="'rotate(' + tile.visualRotationDeg + 'deg)'"
+              >
+                @if (tile.connections.north) {
+                  <line x1="50" y1="50" x2="50" y2="6" />
+                }
+                @if (tile.connections.east) {
+                  <line x1="50" y1="50" x2="94" y2="50" />
+                }
+                @if (tile.connections.south) {
+                  <line x1="50" y1="50" x2="50" y2="94" />
+                }
+                @if (tile.connections.west) {
+                  <line x1="50" y1="50" x2="6" y2="50" />
+                }
+                <circle class="hub-node" cx="50" cy="50" r="10" />
+              </g>
+            </svg>
+          }
+
+          @if (tile.kind === 'SHUNT_PLATE') {
+            <div class="guardian-badge" [class.active]="tile.hasGuardian">
+              {{ tile.hasGuardian ? '🛡️ GUARDIAN POSTED' : '⚠️ UNGROUNDED' }}
+            </div>
+          }
+        </div>
+      }
+    }
+  </div>
+
+  @if (sync.isDm()) {
+    <p-button class="reset-btn" label="[DM] Reset Capacitor Grid" severity="warn" [outlined]="true" (onClick)="reset()" />
+  }
+</div>

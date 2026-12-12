@@ -1,0 +1,126 @@
+.puzzle-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: #e2e8f0;
+}
+
+.header {
+  text-align: center;
+}
+
+.oath {
+  font-style: italic;
+  color: #94a3b8;
+  margin: 0.25rem 0;
+}
+
+.status-banner {
+  padding: 0.6rem 1.1rem;
+  border-radius: 6px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.status-banner.warning {
+  background: #451a03;
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
+.ring {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ring-controls {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+}
+
+.control-group.jammed {
+  border-color: #ef4444;
+  opacity: 0.65;
+}
+
+.dir-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.effects {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #38bdf8;
+  text-align: left;
+}
+
+.effects li.pin {
+  color: #f59e0b;
+}
+
+.ghost-label {
+  fill: #f8fafc;
+  font-size: 11px;
+  font-weight: bold;
+  text-anchor: middle;
+  dominant-baseline: central;
+  paint-order: stroke;
+  stroke: #0f172a;
+  stroke-width: 2px;
+}
+
+.preview-note {
+  min-height: 2.6rem; /* reserve space so the layout doesn't jump on hover */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  font-size: 0.82rem;
+  color: #f8fafc;
+  text-align: center;
+}
+
+.preview-note .muted,
+.rules-note {
+  color: #94a3b8;
+}
+
+.rules-note {
+  max-width: 520px;
+  margin: 0;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.btn-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.reset-btn {
+  display: inline-block;
+  margin-top: 0.5rem;
+}

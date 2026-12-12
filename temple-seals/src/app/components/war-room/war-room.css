@@ -1,0 +1,156 @@
+.war-room {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  color: #e2e8f0;
+}
+
+.header {
+  text-align: center;
+}
+
+.header h2 {
+  margin: 0;
+}
+
+.subtitle {
+  margin: 0.25rem 0 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.console-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.system-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.system-card.diverted {
+  border-color: #f59e0b;
+  opacity: 0.8;
+}
+
+.sentinel-card {
+  border-color: #38bdf8;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 1px solid #1e293b;
+  padding-bottom: 0.5rem;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1rem;
+  min-width: 0; /* let the title shrink/wrap before the badge does */
+}
+
+.tier-badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+  background: #1e293b;
+  border: 1px solid #475569;
+  color: #38bdf8;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.perk-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.perk-list li {
+  padding: 0.45rem 0.6rem;
+  border-radius: 6px;
+  background: #1e293b;
+  color: #64748b;
+  border-left: 3px solid #334155;
+}
+
+.perk-list li.active {
+  color: #f8fafc;
+  background: #172554;
+  border-left-color: #38bdf8;
+}
+
+.diverted-notice {
+  background: #451a03;
+  border: 1px dashed #f59e0b;
+  color: #fde68a;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.hazard-box {
+  padding: 0.45rem 0.65rem;
+  border-radius: 6px;
+  background: #064e3b;
+  color: #6ee7b7;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.hazard-box.danger {
+  background: #7f1d1d;
+  color: #fecaca;
+}
+
+.node-breakdown {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  background: #1e293b;
+  padding: 0.4rem 0.65rem;
+  border-radius: 6px;
+}
+
+.sentinel-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.outcome-banner {
+  background: #1e3a8a;
+  border: 1px solid #60a5fa;
+  padding: 0.6rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: bold;
+}
+
+.cataclysm-active {
+  background: #7f1d1d;
+  border: 2px solid #f87171;
+  color: #fef2f2;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-align: center;
+}

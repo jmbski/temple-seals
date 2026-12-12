@@ -1,0 +1,2826 @@
+2026-12-01 09:11:31 | INFO     | temple-seals | run:352 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 09:11:31 | INFO     | uvicorn.error | _serve:103 | Started server process [332008]
+2026-12-01 09:11:31 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 09:11:31 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 09:11:31 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 09:11:35 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60500 - "WebSocket /ws/temple?player=MARK" [accepted]
+2026-12-01 09:11:35 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:11:35 | INFO     | temple-seals | connect:105 | Client connected: player='MARK' (active=1)
+2026-12-01 09:11:35 | INFO     | temple-seals | connect:113 | Initialized action pool for 'MARK': 2 actions
+2026-12-01 09:11:45 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='MARK' (active=0)
+2026-12-01 09:11:50 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51088 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 09:11:50 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:11:50 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=1)
+2026-12-01 09:11:50 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Mark': 2 actions
+2026-12-01 09:12:09 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-01 09:12:21 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-01 09:12:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:59598 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:12:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:12:27 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 09:12:27 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-01 09:12:28 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 09:12:32 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44532 - "WebSocket /ws/temple?player=mike" [accepted]
+2026-12-01 09:12:32 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:12:32 | INFO     | temple-seals | connect:105 | Client connected: player='mike' (active=2)
+2026-12-01 09:12:32 | INFO     | temple-seals | connect:113 | Initialized action pool for 'mike': 2 actions
+2026-12-01 09:12:36 | INFO     | temple-seals | handle_message:194 | Player 'mike' consumed 1 action (1 remaining)
+2026-12-01 09:12:39 | INFO     | temple-seals | handle_message:194 | Player 'mike' consumed 1 action (0 remaining)
+2026-12-01 09:12:53 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50432 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:12:53 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:12:53 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=3)
+2026-12-01 09:12:54 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=2)
+2026-12-01 09:12:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50442 - "WebSocket /ws/temple?player=MD" [accepted]
+2026-12-01 09:12:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:12:56 | INFO     | temple-seals | connect:105 | Client connected: player='MD' (active=3)
+2026-12-01 09:12:56 | INFO     | temple-seals | connect:113 | Initialized action pool for 'MD': 2 actions
+2026-12-01 09:12:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='MD' (active=2)
+2026-12-01 09:13:00 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34938 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 09:13:00 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:13:00 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=3)
+2026-12-01 09:13:11 | INFO     | temple-seals | handle_message:252 | DM advanced to Turn 2; reset all player actions
+2026-12-01 09:13:14 | INFO     | temple-seals | handle_message:194 | Player 'mike' consumed 1 action (1 remaining)
+2026-12-01 09:13:15 | INFO     | temple-seals | handle_message:194 | Player 'mike' consumed 1 action (0 remaining)
+2026-12-01 09:13:33 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-01 09:13:41 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-01 09:52:13 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='mike' (active=2)
+2026-12-01 09:52:13 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 09:52:13 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=0)
+2026-12-01 09:52:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55314 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:52:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:52:13 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 09:52:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55320 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:52:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:52:13 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 09:52:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55324 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:52:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:52:13 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=3)
+2026-12-01 09:52:30 | INFO     | temple-seals | handle_message:194 | Player 'Adventurer' consumed 1 action (1 remaining)
+2026-12-01 09:52:33 | INFO     | temple-seals | handle_message:194 | Player 'Adventurer' consumed 1 action (0 remaining)
+2026-12-01 09:52:52 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=2)
+2026-12-01 09:52:53 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41114 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 09:52:53 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:52:53 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=3)
+2026-12-01 09:54:10 | INFO     | temple-seals | handle_message:252 | DM advanced to Turn 3; reset all player actions
+2026-12-01 09:54:13 | INFO     | temple-seals | handle_message:252 | DM advanced to Turn 4; reset all player actions
+2026-12-01 09:54:15 | INFO     | temple-seals | handle_message:194 | Player 'Adventurer' consumed 1 action (1 remaining)
+2026-12-01 09:54:15 | INFO     | temple-seals | handle_message:194 | Player 'Adventurer' consumed 1 action (0 remaining)
+2026-12-01 09:54:24 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 09:54:24 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=2)
+2026-12-01 09:54:24 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 09:54:24 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 09:54:24 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 09:54:24 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 09:54:24 | INFO     | uvicorn.error | _serve:113 | Finished server process [332008]
+2026-12-01 09:54:28 | INFO     | temple-seals | run:352 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 09:54:28 | INFO     | uvicorn.error | _serve:103 | Started server process [336881]
+2026-12-01 09:54:28 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 09:54:28 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 09:54:28 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 09:54:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40840 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:54:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:54:28 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 09:54:28 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-01 09:54:30 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40844 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 09:54:30 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:54:30 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 09:54:30 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40856 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:54:30 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:54:30 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=3)
+2026-12-01 09:54:33 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=2)
+2026-12-01 09:54:34 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40860 - "WebSocket /ws/temple?player=mark" [accepted]
+2026-12-01 09:54:34 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:54:34 | INFO     | temple-seals | connect:105 | Client connected: player='mark' (active=3)
+2026-12-01 09:54:34 | INFO     | temple-seals | connect:113 | Initialized action pool for 'mark': 2 actions
+2026-12-01 09:54:41 | INFO     | temple-seals | handle_message:194 | Player 'mark' consumed 1 action (1 remaining)
+2026-12-01 09:54:44 | INFO     | temple-seals | handle_message:194 | Player 'mark' consumed 1 action (0 remaining)
+2026-12-01 09:56:52 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='mark' (active=2)
+2026-12-01 09:56:53 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 09:56:53 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 09:56:53 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53700 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:56:53 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:56:53 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 09:56:53 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53712 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:56:53 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:56:53 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 09:56:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53716 - "WebSocket /ws/temple?player=mark" [accepted]
+2026-12-01 09:56:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:56:56 | INFO     | temple-seals | connect:105 | Client connected: player='mark' (active=3)
+2026-12-01 09:57:07 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=2)
+2026-12-01 09:57:08 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38206 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 09:57:08 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:57:08 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=3)
+2026-12-01 09:57:10 | INFO     | temple-seals | handle_message:252 | DM advanced to Turn 2; reset all player actions
+2026-12-01 09:57:14 | INFO     | temple-seals | handle_message:194 | Player 'mark' consumed 1 action (1 remaining)
+2026-12-01 09:57:15 | INFO     | temple-seals | handle_message:194 | Player 'mark' consumed 1 action (0 remaining)
+2026-12-01 09:59:46 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='mark' (active=2)
+2026-12-01 09:59:47 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 09:59:47 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 09:59:47 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57808 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:59:47 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:59:47 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 09:59:47 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57816 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 09:59:47 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:59:47 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 09:59:48 | INFO     | uvicorn.error | send:447 | 127.0.0.1:59522 - "WebSocket /ws/temple?player=MD" [accepted]
+2026-12-01 09:59:48 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 09:59:48 | INFO     | temple-seals | connect:105 | Client connected: player='MD' (active=3)
+2026-12-01 09:59:48 | INFO     | temple-seals | connect:113 | Initialized action pool for 'MD': 2 actions
+2026-12-01 09:59:52 | INFO     | temple-seals | handle_message:194 | Player 'MD' consumed 1 action (1 remaining)
+2026-12-01 09:59:53 | INFO     | temple-seals | handle_message:194 | Player 'MD' consumed 1 action (0 remaining)
+2026-12-01 10:00:04 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='MD' (active=2)
+2026-12-01 10:00:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:47684 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:00:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:00:06 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=3)
+2026-12-01 10:00:08 | INFO     | temple-seals | handle_message:263 | DM set action limit to 2
+2026-12-01 10:00:27 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=2)
+2026-12-01 10:00:28 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 10:00:28 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 10:00:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57042 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 10:00:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:00:28 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 10:00:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57052 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 10:00:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:00:28 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 10:00:31 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57056 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:00:31 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:00:31 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=3)
+2026-12-01 10:01:41 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=2)
+2026-12-01 10:01:42 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 10:01:42 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 10:01:42 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46692 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 10:01:42 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:01:42 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 10:01:42 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46708 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 10:01:42 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:01:42 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 10:01:44 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46714 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:01:44 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:01:44 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=3)
+2026-12-01 10:01:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=2)
+2026-12-01 10:01:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 10:01:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 10:01:58 | INFO     | uvicorn.error | send:447 | 127.0.0.1:42168 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 10:01:58 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:01:58 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 10:01:58 | INFO     | uvicorn.error | send:447 | 127.0.0.1:42182 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 10:01:58 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:01:58 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 10:02:00 | INFO     | uvicorn.error | send:447 | 127.0.0.1:42184 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:02:00 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:02:00 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=3)
+2026-12-01 10:02:06 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=2)
+2026-12-01 10:02:06 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 10:02:08 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:02:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:59160 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 10:02:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:02:13 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 10:02:16 | INFO     | temple-seals | handle_message:194 | Player 'Adventurer' consumed 1 action (1 remaining)
+2026-12-01 10:02:17 | INFO     | temple-seals | handle_message:194 | Player 'Adventurer' consumed 1 action (0 remaining)
+2026-12-01 10:06:20 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 10:06:24 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57212 - "WebSocket /ws/temple?player=Mike" [accepted]
+2026-12-01 10:06:24 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:06:24 | INFO     | temple-seals | connect:105 | Client connected: player='Mike' (active=1)
+2026-12-01 10:06:24 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Mike': 2 actions
+2026-12-01 10:06:28 | INFO     | temple-seals | handle_message:194 | Player 'Mike' consumed 1 action (1 remaining)
+2026-12-01 10:06:29 | INFO     | temple-seals | handle_message:194 | Player 'Mike' consumed 1 action (0 remaining)
+2026-12-01 10:07:45 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mike' (active=0)
+2026-12-01 10:07:47 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40980 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 10:07:47 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:07:47 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=1)
+2026-12-01 10:07:47 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Mark': 2 actions
+2026-12-01 10:07:50 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-01 10:07:52 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-01 10:12:20 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=0)
+2026-12-01 10:12:23 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50716 - "WebSocket /ws/temple?player=Mike" [accepted]
+2026-12-01 10:12:23 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:12:23 | INFO     | temple-seals | connect:105 | Client connected: player='Mike' (active=1)
+2026-12-01 10:12:54 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mike' (active=0)
+2026-12-01 10:12:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57654 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 10:12:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:12:56 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=1)
+2026-12-01 10:13:07 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=0)
+2026-12-01 10:13:09 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46534 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:13:09 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:13:09 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:13:12 | INFO     | temple-seals | handle_message:252 | DM advanced to Turn 3; reset all player actions
+2026-12-01 10:13:13 | INFO     | temple-seals | handle_message:252 | DM advanced to Turn 4; reset all player actions
+2026-12-01 10:13:16 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46540 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 10:13:16 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:13:16 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 10:13:18 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 10:13:20 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51392 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 10:13:20 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:13:20 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=2)
+2026-12-01 10:13:23 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-01 10:13:23 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-01 10:14:14 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=1)
+2026-12-01 10:14:15 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:14:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46948 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:14:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:14:18 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:14:21 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46952 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 10:14:21 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:14:21 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=2)
+2026-12-01 10:14:40 | INFO     | temple-seals | handle_message:252 | DM advanced to Turn 5; reset all player actions
+2026-12-01 10:14:43 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-01 10:14:44 | INFO     | temple-seals | handle_message:194 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-01 10:17:04 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 10:17:04 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=1)
+2026-12-01 10:17:04 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:17:05 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 10:17:05 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 10:17:05 | INFO     | uvicorn.error | _serve:113 | Finished server process [336881]
+2026-12-01 10:17:06 | INFO     | temple-seals | run:355 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 10:17:06 | INFO     | uvicorn.error | _serve:103 | Started server process [340857]
+2026-12-01 10:17:06 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 10:17:06 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 10:17:06 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 10:17:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39272 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 10:17:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:17:06 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=1)
+2026-12-01 10:17:06 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Mark': 2 actions
+2026-12-01 10:17:06 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:06 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 1, "inner": 3, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:07 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39282 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:17:07 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:17:07 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 10:17:07 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:07 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 1, "inner": 3, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:10 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=1)
+2026-12-01 10:17:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38454 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 10:17:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:17:13 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=2)
+2026-12-01 10:17:13 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:13 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 1, "inner": 3, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:16 | INFO     | temple-seals | handle_message:196 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-01 10:17:16 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:16 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 1, "inner": 3, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 1}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:16 | INFO     | temple-seals | handle_message:212 | outer=2 middle=2 inner=2 locked_out=False
+2026-12-01 10:17:16 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:16 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 2, "inner": 2, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 1}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:17 | INFO     | temple-seals | handle_message:196 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-01 10:17:17 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:17 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 2, "inner": 2, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 0}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:17 | INFO     | temple-seals | handle_message:212 | outer=2 middle=2 inner=2 locked_out=False
+2026-12-01 10:17:17 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:17 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 2, "inner": 2, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 0}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:40 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 10:17:40 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=1)
+2026-12-01 10:17:40 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:17:40 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 10:17:40 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 10:17:40 | INFO     | uvicorn.error | _serve:113 | Finished server process [340857]
+2026-12-01 10:17:42 | INFO     | temple-seals | run:355 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 10:17:42 | INFO     | uvicorn.error | _serve:103 | Started server process [341010]
+2026-12-01 10:17:42 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 10:17:42 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 10:17:42 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 10:17:42 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54484 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 10:17:42 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:17:42 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=1)
+2026-12-01 10:17:42 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Mark': 2 actions
+2026-12-01 10:17:42 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:42 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 1, "inner": 3, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:43 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54488 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:17:43 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:17:43 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 10:17:43 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:43 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 1, "inner": 3, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:17:52 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=1)
+2026-12-01 10:17:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50802 - "WebSocket /ws/temple?player=mike" [accepted]
+2026-12-01 10:17:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:17:55 | INFO     | temple-seals | connect:105 | Client connected: player='mike' (active=2)
+2026-12-01 10:17:55 | INFO     | temple-seals | connect:113 | Initialized action pool for 'mike': 2 actions
+2026-12-01 10:17:55 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:17:55 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 1, "inner": 3, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2, "mike": 2}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:18:17 | INFO     | temple-seals | handle_message:196 | Player 'mike' consumed 1 action (1 remaining)
+2026-12-01 10:18:17 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:18:17 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 1, "inner": 3, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2, "mike": 1}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:18:17 | INFO     | temple-seals | handle_message:212 | outer=2 middle=0 inner=4 locked_out=False
+2026-12-01 10:18:17 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:18:17 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 0, "inner": 4, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2, "mike": 1}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:19:02 | INFO     | temple-seals | handle_message:196 | Player 'mike' consumed 1 action (0 remaining)
+2026-12-01 10:19:02 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:19:02 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 0, "inner": 4, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2, "mike": 0}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:19:02 | INFO     | temple-seals | handle_message:212 | outer=2 middle=0 inner=4 locked_out=False
+2026-12-01 10:19:02 | INFO     | temple-seals | broadcast_state:137 | broadcast
+2026-12-01 10:19:02 | INFO     | temple-seals | broadcast_state:138 | {"type": "FULL_STATE", "state": {"watcherGrid": null, "wardenRings": {"outer": 2, "middle": 0, "inner": 4, "lockedOut": false}, "sentinelGrid": null, "solved": {"watcher": false, "warden": false, "sentinel": false}, "actionsPerTurn": 2, "playerActions": {"Mark": 2, "mike": 0}, "turnNumber": 1, "powerDiverted": {"fromWatcher": false, "fromWarden": false}, "defenses": {"wardenGateDropped": false, "wardenGateOutcome": null, "sentinelSealed": false, "cataclysmTriggered": false}}}
+2026-12-01 10:20:24 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 10:20:24 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='mike' (active=1)
+2026-12-01 10:20:24 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:20:25 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 10:20:25 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 10:20:25 | INFO     | uvicorn.error | _serve:113 | Finished server process [341010]
+2026-12-01 10:20:26 | INFO     | temple-seals | run:357 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 10:20:26 | INFO     | uvicorn.error | _serve:103 | Started server process [341223]
+2026-12-01 10:20:26 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 10:20:26 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 10:20:26 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 10:20:26 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38674 - "WebSocket /ws/temple?player=mike" [accepted]
+2026-12-01 10:20:26 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:20:26 | INFO     | temple-seals | connect:105 | Client connected: player='mike' (active=1)
+2026-12-01 10:20:26 | INFO     | temple-seals | connect:113 | Initialized action pool for 'mike': 2 actions
+2026-12-01 10:20:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38688 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:20:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:20:27 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 10:20:34 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='mike' (active=1)
+2026-12-01 10:20:37 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46336 - "WebSocket /ws/temple?player=Garret" [accepted]
+2026-12-01 10:20:37 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:20:37 | INFO     | temple-seals | connect:105 | Client connected: player='Garret' (active=2)
+2026-12-01 10:20:37 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Garret': 2 actions
+2026-12-01 10:20:40 | INFO     | temple-seals | handle_message:196 | Player 'Garret' consumed 1 action (1 remaining)
+2026-12-01 10:20:40 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:20:40 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 locked_out=False
+2026-12-01 10:20:40 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:20:41 | INFO     | temple-seals | handle_message:196 | Player 'Garret' consumed 1 action (0 remaining)
+2026-12-01 10:20:41 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:20:41 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 locked_out=False
+2026-12-01 10:20:41 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:21:24 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Garret' (active=1)
+2026-12-01 10:21:25 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:21:26 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50072 - "WebSocket /ws/temple?player=f" [accepted]
+2026-12-01 10:21:26 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:21:26 | INFO     | temple-seals | connect:105 | Client connected: player='f' (active=1)
+2026-12-01 10:21:26 | INFO     | temple-seals | connect:113 | Initialized action pool for 'f': 2 actions
+2026-12-01 10:21:29 | INFO     | temple-seals | handle_message:196 | Player 'f' consumed 1 action (1 remaining)
+2026-12-01 10:21:29 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:21:29 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 locked_out=False
+2026-12-01 10:21:29 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:21:29 | INFO     | temple-seals | handle_message:196 | Player 'f' consumed 1 action (0 remaining)
+2026-12-01 10:21:29 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:21:29 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 locked_out=False
+2026-12-01 10:21:29 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:24:47 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 10:24:47 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='f' (active=0)
+2026-12-01 10:24:47 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 10:24:47 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 10:24:47 | INFO     | uvicorn.error | _serve:113 | Finished server process [341223]
+2026-12-01 10:24:48 | INFO     | temple-seals | run:357 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 10:24:48 | INFO     | uvicorn.error | _serve:103 | Started server process [341556]
+2026-12-01 10:24:48 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 10:24:48 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 10:24:48 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 10:24:49 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58416 - "WebSocket /ws/temple?player=f" [accepted]
+2026-12-01 10:24:49 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:24:49 | INFO     | temple-seals | connect:105 | Client connected: player='f' (active=1)
+2026-12-01 10:24:49 | INFO     | temple-seals | connect:113 | Initialized action pool for 'f': 2 actions
+2026-12-01 10:24:59 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='f' (active=0)
+2026-12-01 10:25:01 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51012 - "WebSocket /ws/temple?player=f" [accepted]
+2026-12-01 10:25:01 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:25:01 | INFO     | temple-seals | connect:105 | Client connected: player='f' (active=1)
+2026-12-01 10:25:04 | INFO     | temple-seals | handle_message:196 | Player 'f' consumed 1 action (1 remaining)
+2026-12-01 10:25:04 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:04 | INFO     | temple-seals | handle_message:213 | outer=3 middle=3 inner=3 damper_outer=2 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:04 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:04 | INFO     | temple-seals | handle_message:196 | Player 'f' consumed 1 action (0 remaining)
+2026-12-01 10:25:04 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:04 | INFO     | temple-seals | handle_message:213 | outer=3 middle=3 inner=3 damper_outer=2 damper_middle=2 damper_inner=4 governor_tripped='middle'
+2026-12-01 10:25:04 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:12 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='f' (active=0)
+2026-12-01 10:25:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45798 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:25:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:25:13 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:25:21 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:21 | INFO     | temple-seals | handle_message:213 | outer=4 middle=3 inner=2 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:21 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:23 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:23 | INFO     | temple-seals | handle_message:213 | outer=4 middle=3 inner=2 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped='inner'
+2026-12-01 10:25:23 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:25 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:25 | INFO     | temple-seals | handle_message:213 | outer=4 middle=4 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:25 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:26 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:26 | INFO     | temple-seals | handle_message:213 | outer=4 middle=4 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped='middle'
+2026-12-01 10:25:26 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:28 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:28 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=1 damper_outer=4 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:28 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:31 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:31 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=1 damper_outer=4 damper_middle=1 damper_inner=4 governor_tripped='outer'
+2026-12-01 10:25:31 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:37 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:37 | INFO     | temple-seals | handle_message:213 | outer=5 middle=5 inner=2 damper_outer=4 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:37 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:38 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:38 | INFO     | temple-seals | handle_message:213 | outer=0 middle=1 inner=2 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:38 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:39 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:39 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=3 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:39 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:41 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:41 | INFO     | temple-seals | handle_message:213 | outer=1 middle=2 inner=3 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:41 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:41 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:41 | INFO     | temple-seals | handle_message:213 | outer=1 middle=1 inner=4 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:41 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:42 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:42 | INFO     | temple-seals | handle_message:213 | outer=2 middle=3 inner=4 damper_outer=1 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:42 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:43 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:43 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=5 damper_outer=1 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:43 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:45 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:45 | INFO     | temple-seals | handle_message:213 | outer=3 middle=4 inner=5 damper_outer=0 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:45 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:47 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:47 | INFO     | temple-seals | handle_message:213 | outer=3 middle=3 inner=0 damper_outer=0 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:47 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:48 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:48 | INFO     | temple-seals | handle_message:213 | outer=4 middle=5 inner=0 damper_outer=5 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:48 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:51 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:51 | INFO     | temple-seals | handle_message:213 | outer=4 middle=4 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:51 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:53 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:53 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=0 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:53 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:55 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:55 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=0 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped='inner'
+2026-12-01 10:25:55 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:57 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:57 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=0 damper_outer=4 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:57 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:25:59 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:25:59 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:25:59 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:00 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:04 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:04 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:04 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:08 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:08 | INFO     | temple-seals | handle_message:213 | outer=3 middle=5 inner=4 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:08 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:10 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:10 | INFO     | temple-seals | handle_message:213 | outer=3 middle=0 inner=3 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:10 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:13 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:13 | INFO     | temple-seals | handle_message:213 | outer=4 middle=0 inner=2 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:13 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:14 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:14 | INFO     | temple-seals | handle_message:213 | outer=4 middle=1 inner=1 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:14 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:16 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:16 | INFO     | temple-seals | handle_message:213 | outer=5 middle=1 inner=0 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:16 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:17 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:17 | INFO     | temple-seals | handle_message:213 | outer=0 middle=3 inner=0 damper_outer=4 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:17 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:19 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:19 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=1 damper_outer=4 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:19 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:22 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:22 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=1 damper_outer=4 damper_middle=3 damper_inner=4 governor_tripped='middle'
+2026-12-01 10:26:22 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:23 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:23 | INFO     | temple-seals | handle_message:213 | outer=1 middle=2 inner=0 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:23 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:34 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:34 | INFO     | temple-seals | handle_message:213 | outer=2 middle=4 inner=0 damper_outer=4 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:34 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:37 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:37 | INFO     | temple-seals | handle_message:213 | outer=3 middle=4 inner=5 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:37 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:41 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:41 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=5 damper_outer=0 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:41 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:43 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:43 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:43 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:45 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:45 | INFO     | temple-seals | handle_message:213 | outer=4 middle=4 inner=4 damper_outer=4 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:45 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:48 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:48 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=3 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:48 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:49 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:49 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=3 damper_outer=4 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:49 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:52 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:52 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:52 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:53 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:53 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:53 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:54 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:54 | INFO     | temple-seals | handle_message:213 | outer=5 middle=2 inner=5 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:54 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:56 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:56 | INFO     | temple-seals | handle_message:213 | outer=0 middle=4 inner=5 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:56 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:26:57 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:26:57 | INFO     | temple-seals | handle_message:213 | outer=0 middle=3 inner=0 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:26:57 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:27:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:27:00 | INFO     | temple-seals | handle_message:213 | outer=1 middle=3 inner=5 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:27:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:27:02 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:27:02 | INFO     | temple-seals | handle_message:213 | outer=1 middle=3 inner=5 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped='inner'
+2026-12-01 10:27:02 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:27:03 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:27:03 | INFO     | temple-seals | handle_message:213 | outer=1 middle=4 inner=4 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:27:03 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:27:05 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:27:05 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=4 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:27:05 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:28:13 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:28:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48896 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:28:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:28:18 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:28:23 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:28:23 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=4 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:28:23 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:28:23 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:28:23 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=4 damper_middle=2 damper_inner=4 governor_tripped='middle'
+2026-12-01 10:28:23 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:28:24 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:28:24 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=4 damper_middle=2 damper_inner=4 governor_tripped='middle'
+2026-12-01 10:28:24 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:29:31 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:29:33 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49014 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:29:33 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:29:33 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:29:41 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:29:41 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=2 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:29:41 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:29:42 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:29:42 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=2 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped='inner'
+2026-12-01 10:29:42 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=2 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped='inner'
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=2 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped='inner'
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=2 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped='inner'
+2026-12-01 10:29:43 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:29:44 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:29:44 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=2 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped='inner'
+2026-12-01 10:29:44 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:26 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:30:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51206 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:30:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:30:28 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:30:31 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:31 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:31 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:31 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:31 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:31 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:32 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:32 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:32 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:32 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:32 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:32 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:33 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:33 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:33 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:33 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:33 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:33 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:34 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:35 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:35 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:35 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:35 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:35 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:35 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:36 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:36 | INFO     | temple-seals | handle_message:213 | outer=4 middle=4 inner=1 damper_outer=4 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:36 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:37 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:37 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:37 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:38 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:38 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=5 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:38 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:39 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:39 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=5 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:39 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:39 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:39 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=5 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:39 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:30:40 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:30:40 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=5 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:30:40 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:05 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:31:07 | INFO     | uvicorn.error | send:447 | 127.0.0.1:33680 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:31:07 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:31:07 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:31:10 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:10 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:10 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:11 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:11 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:11 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:11 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:11 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:11 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:12 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:12 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:12 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:25 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:25 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:25 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:44 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:31:46 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38394 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:31:46 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:31:46 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:31:49 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:49 | INFO     | temple-seals | handle_message:213 | outer=3 middle=3 inner=3 damper_outer=2 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:49 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:49 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:49 | INFO     | temple-seals | handle_message:213 | outer=3 middle=4 inner=2 damper_outer=2 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:49 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:50 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:50 | INFO     | temple-seals | handle_message:213 | outer=3 middle=5 inner=1 damper_outer=2 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:50 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:51 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:51 | INFO     | temple-seals | handle_message:213 | outer=3 middle=0 inner=0 damper_outer=2 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:51 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:31:51 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:31:51 | INFO     | temple-seals | handle_message:213 | outer=3 middle=1 inner=5 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:31:51 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:02 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:02 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:02 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:05 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:05 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:05 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:06 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:06 | INFO     | temple-seals | handle_message:213 | outer=1 middle=4 inner=4 damper_outer=4 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:06 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:07 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:07 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=4 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:07 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:08 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:08 | INFO     | temple-seals | handle_message:213 | outer=1 middle=4 inner=4 damper_outer=4 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:08 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:09 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:09 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:09 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:09 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:09 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:09 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:12 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:12 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:12 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:15 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:15 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:15 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:17 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:17 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:17 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:18 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:18 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:18 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:19 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:19 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:19 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:28 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:28 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:28 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:30 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:30 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:30 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:32 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:32 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:32 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:34 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:34 | INFO     | temple-seals | handle_message:213 | outer=2 middle=4 inner=0 damper_outer=3 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:34 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:34 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:34 | INFO     | temple-seals | handle_message:213 | outer=2 middle=3 inner=1 damper_outer=3 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:34 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:35 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:35 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=2 damper_outer=3 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:35 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:36 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:36 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:36 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:36 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:36 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:36 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:37 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:37 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:37 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:37 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:37 | INFO     | temple-seals | handle_message:213 | outer=2 middle=4 inner=0 damper_outer=3 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:37 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:38 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:38 | INFO     | temple-seals | handle_message:213 | outer=2 middle=3 inner=1 damper_outer=3 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:38 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:38 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:38 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=2 damper_outer=3 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:38 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:39 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:39 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:39 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:39 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:39 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:39 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:40 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:40 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:40 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:42 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:42 | INFO     | temple-seals | handle_message:213 | outer=2 middle=4 inner=0 damper_outer=3 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:42 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:43 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:43 | INFO     | temple-seals | handle_message:213 | outer=2 middle=3 inner=1 damper_outer=3 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:43 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:44 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:44 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=2 damper_outer=3 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:44 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:45 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:45 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:45 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:45 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:45 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:45 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:46 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:46 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:46 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:48 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:48 | INFO     | temple-seals | handle_message:213 | outer=2 middle=4 inner=0 damper_outer=3 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:48 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:49 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:49 | INFO     | temple-seals | handle_message:213 | outer=2 middle=3 inner=1 damper_outer=3 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:49 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:49 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:49 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=2 damper_outer=3 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:49 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:50 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:53 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:53 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:53 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:55 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:55 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:55 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:56 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:56 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:56 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:35:59 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:35:59 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:35:59 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:36:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:36:00 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:36:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:36:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:36:00 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:36:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:36:03 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:36:03 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:36:03 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:36:03 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:36:03 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:36:03 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:36:05 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:36:05 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:36:05 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:36:05 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:36:05 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:36:05 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:40:38 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:42:47 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60126 - "WebSocket /ws/temple?player=d" [accepted]
+2026-12-01 10:42:47 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:42:47 | INFO     | temple-seals | connect:105 | Client connected: player='d' (active=1)
+2026-12-01 10:42:47 | INFO     | temple-seals | connect:113 | Initialized action pool for 'd': 2 actions
+2026-12-01 10:42:47 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='d' (active=0)
+2026-12-01 10:42:49 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50114 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:42:49 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:42:49 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:42:54 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:54 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:54 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:54 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:54 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:54 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:55 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:55 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=2 damper_outer=3 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:55 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:55 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:55 | INFO     | temple-seals | handle_message:213 | outer=2 middle=3 inner=1 damper_outer=3 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:55 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:213 | outer=2 middle=4 inner=0 damper_outer=3 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:56 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:213 | outer=2 middle=4 inner=0 damper_outer=3 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:213 | outer=2 middle=3 inner=1 damper_outer=3 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=2 damper_outer=3 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:42:59 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:00 | INFO     | temple-seals | handle_message:213 | outer=3 middle=5 inner=4 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:00 | INFO     | temple-seals | handle_message:213 | outer=4 middle=5 inner=3 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:01 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:01 | INFO     | temple-seals | handle_message:213 | outer=5 middle=5 inner=2 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:01 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:09 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:43:11 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54418 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:43:11 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:43:11 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=1 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:213 | outer=5 middle=1 inner=0 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:213 | outer=5 middle=2 inner=5 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:15 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:213 | outer=5 middle=3 inner=4 damper_outer=5 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=3 damper_outer=5 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:213 | outer=5 middle=5 inner=2 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=1 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:16 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:17 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:17 | INFO     | temple-seals | handle_message:213 | outer=5 middle=1 inner=0 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:17 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=1 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:213 | outer=5 middle=5 inner=2 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=3 damper_outer=5 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:213 | outer=5 middle=3 inner=4 damper_outer=5 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:18 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:213 | outer=5 middle=2 inner=5 damper_outer=5 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:213 | outer=5 middle=1 inner=0 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=1 damper_outer=5 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:213 | outer=5 middle=5 inner=2 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:19 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:20 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:20 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=3 damper_outer=5 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:20 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:22 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:22 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=3 damper_outer=4 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:22 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:24 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:24 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=3 damper_outer=5 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:24 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:26 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:26 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=3 damper_outer=4 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:26 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:27 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:27 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=3 damper_outer=5 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:27 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:29 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:29 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=3 damper_outer=4 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:29 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:31 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:31 | INFO     | temple-seals | handle_message:213 | outer=0 middle=5 inner=4 damper_outer=4 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:31 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:33 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:33 | INFO     | temple-seals | handle_message:213 | outer=1 middle=1 inner=4 damper_outer=3 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:33 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:34 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:34 | INFO     | temple-seals | handle_message:213 | outer=1 middle=0 inner=5 damper_outer=3 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:34 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:37 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:37 | INFO     | temple-seals | handle_message:213 | outer=2 middle=2 inner=5 damper_outer=2 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:37 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:38 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:38 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=0 damper_outer=2 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:38 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:40 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:40 | INFO     | temple-seals | handle_message:213 | outer=3 middle=3 inner=0 damper_outer=1 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:40 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:42 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:42 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=1 damper_outer=1 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:42 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:43 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:43 | INFO     | temple-seals | handle_message:213 | outer=4 middle=4 inner=1 damper_outer=0 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:43 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:44 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:44 | INFO     | temple-seals | handle_message:213 | outer=4 middle=3 inner=2 damper_outer=0 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:44 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:46 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:46 | INFO     | temple-seals | handle_message:213 | outer=5 middle=5 inner=2 damper_outer=5 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:46 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:47 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:47 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=3 damper_outer=5 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:47 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:49 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:49 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=3 damper_outer=4 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:49 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:50 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:50 | INFO     | temple-seals | handle_message:213 | outer=0 middle=5 inner=4 damper_outer=4 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:50 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:52 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:52 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=3 damper_outer=4 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:52 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:53 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:53 | INFO     | temple-seals | handle_message:213 | outer=1 middle=0 inner=2 damper_outer=5 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:53 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:54 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:54 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=1 damper_outer=5 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:54 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:55 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:55 | INFO     | temple-seals | handle_message:213 | outer=1 middle=0 inner=2 damper_outer=3 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:55 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:56 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:56 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=3 damper_outer=3 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:56 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:58 | INFO     | temple-seals | handle_message:213 | outer=0 middle=1 inner=2 damper_outer=3 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:43:59 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:43:59 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=1 damper_outer=3 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:43:59 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:44:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:44:00 | INFO     | temple-seals | handle_message:213 | outer=0 middle=3 inner=0 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:44:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:44:02 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:44:02 | INFO     | temple-seals | handle_message:213 | outer=1 middle=5 inner=0 damper_outer=2 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:44:02 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:44:02 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:44:02 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=0 damper_outer=1 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:44:02 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:44:04 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:44:04 | INFO     | temple-seals | handle_message:213 | outer=1 middle=5 inner=0 damper_outer=2 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:44:04 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:44:07 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:44:07 | INFO     | temple-seals | handle_message:213 | outer=2 middle=5 inner=5 damper_outer=5 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:44:07 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:44:08 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:44:08 | INFO     | temple-seals | handle_message:213 | outer=1 middle=5 inner=0 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:44:08 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:44:09 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:44:09 | INFO     | temple-seals | handle_message:213 | outer=0 middle=5 inner=1 damper_outer=3 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:44:09 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:44:12 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:44:12 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=0 damper_outer=3 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:44:12 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:15 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:46:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51812 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:46:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:46:17 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:46:47 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:47 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:47 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:50 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:50 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:50 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:52 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:52 | INFO     | temple-seals | handle_message:213 | outer=1 middle=4 inner=4 damper_outer=2 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:52 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:53 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:53 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=4 damper_outer=2 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:53 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:54 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:54 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=4 damper_outer=2 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:54 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:55 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:55 | INFO     | temple-seals | handle_message:213 | outer=4 middle=4 inner=4 damper_outer=2 damper_middle=2 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:55 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:56 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:56 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:56 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:57 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:57 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:57 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:58 | INFO     | temple-seals | handle_message:213 | outer=1 middle=4 inner=4 damper_outer=2 damper_middle=5 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:58 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=4 damper_outer=2 damper_middle=0 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:46:59 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:46:59 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=4 damper_outer=2 damper_middle=1 damper_inner=4 governor_tripped=None
+2026-12-01 10:46:59 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:00 | INFO     | temple-seals | handle_message:213 | outer=5 middle=5 inner=5 damper_outer=2 damper_middle=1 damper_inner=5 governor_tripped=None
+2026-12-01 10:47:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:01 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:01 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=0 damper_outer=2 damper_middle=1 damper_inner=0 governor_tripped=None
+2026-12-01 10:47:01 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:02 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:02 | INFO     | temple-seals | handle_message:213 | outer=5 middle=3 inner=1 damper_outer=2 damper_middle=1 damper_inner=1 governor_tripped=None
+2026-12-01 10:47:02 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:04 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:04 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=0 damper_outer=2 damper_middle=1 damper_inner=0 governor_tripped=None
+2026-12-01 10:47:04 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:05 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:05 | INFO     | temple-seals | handle_message:213 | outer=5 middle=5 inner=5 damper_outer=2 damper_middle=1 damper_inner=5 governor_tripped=None
+2026-12-01 10:47:05 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:06 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:06 | INFO     | temple-seals | handle_message:213 | outer=5 middle=4 inner=0 damper_outer=2 damper_middle=1 damper_inner=0 governor_tripped=None
+2026-12-01 10:47:06 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:07 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:07 | INFO     | temple-seals | handle_message:213 | outer=0 middle=4 inner=5 damper_outer=2 damper_middle=2 damper_inner=0 governor_tripped=None
+2026-12-01 10:47:07 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:08 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:08 | INFO     | temple-seals | handle_message:213 | outer=1 middle=4 inner=4 damper_outer=2 damper_middle=3 damper_inner=0 governor_tripped=None
+2026-12-01 10:47:08 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:09 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:09 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=2 damper_middle=2 damper_inner=0 governor_tripped=None
+2026-12-01 10:47:09 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:47:10 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:47:10 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=1 damper_inner=0 governor_tripped=None
+2026-12-01 10:47:10 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:02 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:51:05 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40568 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:51:05 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:51:05 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:51:14 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:14 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=2 damper_middle=2 damper_inner=0 governor_tripped=None
+2026-12-01 10:51:14 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:15 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:15 | INFO     | temple-seals | handle_message:213 | outer=1 middle=4 inner=4 damper_outer=2 damper_middle=3 damper_inner=0 governor_tripped=None
+2026-12-01 10:51:15 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:16 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:16 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=4 damper_outer=2 damper_middle=4 damper_inner=0 governor_tripped=None
+2026-12-01 10:51:16 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:17 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:17 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=4 damper_outer=2 damper_middle=5 damper_inner=0 governor_tripped=None
+2026-12-01 10:51:17 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:18 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:18 | INFO     | temple-seals | handle_message:213 | outer=4 middle=4 inner=4 damper_outer=2 damper_middle=0 damper_inner=0 governor_tripped=None
+2026-12-01 10:51:18 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:19 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:19 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=1 damper_inner=0 governor_tripped=None
+2026-12-01 10:51:19 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:21 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:21 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=2 damper_middle=2 damper_inner=0 governor_tripped=None
+2026-12-01 10:51:21 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:22 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:22 | INFO     | temple-seals | handle_message:213 | outer=1 middle=4 inner=4 damper_outer=2 damper_middle=3 damper_inner=0 governor_tripped=None
+2026-12-01 10:51:22 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:25 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:25 | INFO     | temple-seals | handle_message:213 | outer=1 middle=3 inner=5 damper_outer=2 damper_middle=3 damper_inner=1 governor_tripped=None
+2026-12-01 10:51:25 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:25 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:25 | INFO     | temple-seals | handle_message:213 | outer=1 middle=2 inner=0 damper_outer=2 damper_middle=3 damper_inner=2 governor_tripped=None
+2026-12-01 10:51:25 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:27 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:27 | INFO     | temple-seals | handle_message:213 | outer=1 middle=1 inner=1 damper_outer=2 damper_middle=3 damper_inner=3 governor_tripped=None
+2026-12-01 10:51:27 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:28 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:28 | INFO     | temple-seals | handle_message:213 | outer=1 middle=0 inner=2 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:51:28 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:51:29 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:51:29 | INFO     | temple-seals | handle_message:213 | outer=1 middle=5 inner=3 damper_outer=2 damper_middle=3 damper_inner=5 governor_tripped=None
+2026-12-01 10:51:29 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:52:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:52:59 | INFO     | uvicorn.error | send:447 | 127.0.0.1:59704 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:52:59 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:52:59 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:53:03 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:53:03 | INFO     | temple-seals | handle_message:213 | outer=2 middle=1 inner=3 damper_outer=2 damper_middle=2 damper_inner=5 governor_tripped=None
+2026-12-01 10:53:03 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:53:04 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:53:04 | INFO     | temple-seals | handle_message:213 | outer=3 middle=3 inner=3 damper_outer=2 damper_middle=1 damper_inner=5 governor_tripped=None
+2026-12-01 10:53:04 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:53:08 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:53:08 | INFO     | temple-seals | handle_message:213 | outer=4 middle=5 inner=3 damper_outer=2 damper_middle=0 damper_inner=5 governor_tripped=None
+2026-12-01 10:53:08 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:53:09 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:53:09 | INFO     | temple-seals | handle_message:213 | outer=5 middle=1 inner=3 damper_outer=2 damper_middle=5 damper_inner=5 governor_tripped=None
+2026-12-01 10:53:09 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:53:10 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:53:10 | INFO     | temple-seals | handle_message:213 | outer=0 middle=3 inner=3 damper_outer=2 damper_middle=4 damper_inner=5 governor_tripped=None
+2026-12-01 10:53:10 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:54:52 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:54:57 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45274 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:54:57 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:54:57 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:55:00 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:00 | INFO     | temple-seals | handle_message:213 | outer=0 middle=4 inner=2 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:55:00 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:01 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:01 | INFO     | temple-seals | handle_message:213 | outer=0 middle=5 inner=1 damper_outer=2 damper_middle=4 damper_inner=3 governor_tripped=None
+2026-12-01 10:55:01 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:02 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:02 | INFO     | temple-seals | handle_message:213 | outer=0 middle=0 inner=0 damper_outer=2 damper_middle=4 damper_inner=2 governor_tripped=None
+2026-12-01 10:55:02 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:02 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:02 | INFO     | temple-seals | handle_message:213 | outer=0 middle=1 inner=5 damper_outer=2 damper_middle=4 damper_inner=1 governor_tripped=None
+2026-12-01 10:55:02 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:03 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:03 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=4 damper_outer=2 damper_middle=4 damper_inner=0 governor_tripped=None
+2026-12-01 10:55:03 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:04 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:04 | INFO     | temple-seals | handle_message:213 | outer=0 middle=3 inner=3 damper_outer=2 damper_middle=4 damper_inner=5 governor_tripped=None
+2026-12-01 10:55:04 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:43 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:55:46 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43688 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:55:46 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:55:46 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:55:50 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:50 | INFO     | temple-seals | handle_message:213 | outer=0 middle=2 inner=4 damper_outer=2 damper_middle=4 damper_inner=0 governor_tripped=None
+2026-12-01 10:55:50 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:53 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:53 | INFO     | temple-seals | handle_message:213 | outer=5 middle=0 inner=4 damper_outer=2 damper_middle=5 damper_inner=0 governor_tripped=None
+2026-12-01 10:55:53 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:55 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:55 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:55:55 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:55:58 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:55:58 | INFO     | temple-seals | handle_message:213 | outer=2 middle=0 inner=4 damper_outer=2 damper_middle=4 damper_inner=4 governor_tripped=None
+2026-12-01 10:55:58 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:56:40 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:56:40 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:56:40 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:57:00 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 10:57:02 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52062 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 10:57:02 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 10:57:02 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 10:57:05 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 10:57:05 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 10:57:05 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 10:59:33 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:01:22 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50430 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:01:22 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:01:22 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:01:30 | INFO     | temple-seals | handle_message:212 | Warden update
+
+
+2026-12-01 11:01:30 | INFO     | temple-seals | handle_message:213 | outer=3 middle=2 inner=4 damper_outer=2 damper_middle=3 damper_inner=4 governor_tripped=None
+2026-12-01 11:01:30 | INFO     | temple-seals | handle_message:214 | 
+
+
+2026-12-01 11:01:48 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:01:52 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45438 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:01:52 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:01:52 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:01:58 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 11:01:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:01:58 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 11:01:58 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 11:01:58 | INFO     | uvicorn.error | _serve:113 | Finished server process [341556]
+2026-12-01 11:02:01 | INFO     | temple-seals | run:354 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 11:02:01 | INFO     | uvicorn.error | _serve:103 | Started server process [345423]
+2026-12-01 11:02:01 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 11:02:01 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 11:02:01 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 11:02:02 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49446 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:02:02 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:02:02 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:02:04 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:02:07 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49450 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:02:07 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:02:07 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:15:49 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:15:51 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51336 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:15:51 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:15:51 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:23:50 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:23:52 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35302 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:23:52 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:23:52 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:25:09 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:25:11 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39726 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:25:11 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:25:11 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:34:00 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:34:02 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36232 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:34:02 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:34:02 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:39:10 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 11:39:10 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:39:11 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 11:39:11 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 11:39:11 | INFO     | uvicorn.error | _serve:113 | Finished server process [345423]
+2026-12-01 11:39:12 | INFO     | temple-seals | run:354 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 11:39:12 | INFO     | uvicorn.error | _serve:103 | Started server process [347220]
+2026-12-01 11:39:12 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 11:39:12 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 11:39:12 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 11:39:12 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35358 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:39:12 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:39:12 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:39:15 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:39:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35366 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:39:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:39:17 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:39:52 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:39:54 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60858 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:39:54 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:39:54 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:40:35 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:40:37 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45686 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:40:37 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:40:37 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:41:03 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 11:41:03 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:41:03 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 11:41:03 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 11:41:03 | INFO     | uvicorn.error | _serve:113 | Finished server process [347220]
+2026-12-01 11:41:04 | INFO     | temple-seals | run:354 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 11:41:04 | INFO     | uvicorn.error | _serve:103 | Started server process [347600]
+2026-12-01 11:41:04 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 11:41:04 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 11:41:04 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 11:41:05 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54536 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:41:05 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:41:05 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:41:13 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:41:15 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52054 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:41:15 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:41:15 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:41:46 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 11:41:46 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:41:46 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 11:41:46 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 11:41:46 | INFO     | uvicorn.error | _serve:113 | Finished server process [347600]
+2026-12-01 11:41:47 | INFO     | temple-seals | run:354 | Starting temple-seals on 0.0.0.0:5050
+2026-12-01 11:41:47 | INFO     | uvicorn.error | _serve:103 | Started server process [347829]
+2026-12-01 11:41:47 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-01 11:41:47 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-01 11:41:47 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-01 11:41:48 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40318 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 11:41:48 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:41:48 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 11:41:54 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 11:41:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40328 - "WebSocket /ws/temple?player=M" [accepted]
+2026-12-01 11:41:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 11:41:56 | INFO     | temple-seals | connect:105 | Client connected: player='M' (active=1)
+2026-12-01 11:41:56 | INFO     | temple-seals | connect:113 | Initialized action pool for 'M': 2 actions
+2026-12-01 11:45:13 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='M' (active=0)
+2026-12-01 12:35:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54374 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:35:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:35:56 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:40:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:41:01 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55982 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:41:01 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:41:01 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:43:00 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:43:02 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51010 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:43:02 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:43:02 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:43:34 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:43:37 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38572 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:43:37 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:43:37 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:43:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:44:00 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50448 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:44:00 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:44:00 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:45:28 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:45:30 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55914 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:45:30 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:45:30 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:47:12 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:47:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44138 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:47:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:47:13 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:47:26 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:47:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39150 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:47:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:47:28 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:48:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:48:59 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36378 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:48:59 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:48:59 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:51:03 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:51:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53818 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:51:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:51:04 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:54:01 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:54:05 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48570 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:54:05 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:54:05 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:54:24 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:54:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50488 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:54:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:54:27 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:55:43 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 12:55:45 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56506 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 12:55:45 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:55:45 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 12:57:43 | INFO     | temple-seals | handle_message:254 | DM advanced to Turn 2; reset all player actions
+2026-12-01 12:59:45 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44604 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 12:59:45 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 12:59:45 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 12:59:45 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-01 12:59:49 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 13:01:14 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:01:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36918 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:01:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:01:18 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:01:29 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:01:31 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35152 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:01:31 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:01:31 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:03:05 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:03:09 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34588 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:03:09 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:03:09 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:04:14 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:04:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34426 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:04:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:04:17 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:06:34 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:06:35 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51520 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:06:35 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:06:35 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:08:46 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:08:49 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44926 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:08:49 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:08:49 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:15:21 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:18:39 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57686 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:18:39 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:18:39 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:18:39 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:18:40 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57690 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:18:40 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:18:40 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:50:47 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:55:49 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58414 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:55:49 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:55:49 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:55:49 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:55:50 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58418 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:55:50 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:55:50 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:56:04 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:56:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49146 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:56:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:56:06 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:58:11 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:58:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36788 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:58:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:58:13 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 13:59:32 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 13:59:34 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49722 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 13:59:34 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 13:59:34 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 14:00:02 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 14:00:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53778 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 14:00:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 14:00:04 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 14:00:36 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 14:00:38 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39228 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 14:00:38 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 14:00:38 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 14:01:26 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 14:01:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51986 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 14:01:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 14:01:28 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 14:02:03 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 15:58:21 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43612 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 15:58:21 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 15:58:21 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 15:58:21 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 15:58:22 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43614 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 15:58:22 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 15:58:22 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 15:58:44 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 15:58:46 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55824 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 15:58:46 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 15:58:46 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 15:59:11 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 15:59:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41206 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 15:59:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 15:59:13 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 15:59:38 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 15:59:40 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52566 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 15:59:40 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 15:59:40 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 15:59:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 15:59:59 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56064 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 15:59:59 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 15:59:59 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 16:00:12 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 16:00:14 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50778 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 16:00:14 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 16:00:14 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 16:00:30 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 16:00:32 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60374 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 16:00:32 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 16:00:32 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 16:00:53 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 16:00:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38546 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 16:00:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 16:00:55 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 17:26:19 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 17:26:23 | INFO     | uvicorn.error | send:447 | 127.0.0.1:37044 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 17:26:23 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 17:26:23 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 17:27:01 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 17:27:58 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58760 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 17:27:58 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 17:27:58 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 17:27:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 17:28:00 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58776 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 17:28:00 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 17:28:00 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 17:34:16 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 17:59:49 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44780 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 17:59:49 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 17:59:49 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 17:59:49 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 17:59:51 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44786 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 17:59:51 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 17:59:51 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 18:01:02 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 18:01:07 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38418 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:01:07 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:01:07 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 18:02:04 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 18:02:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39226 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:02:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:02:06 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 18:03:07 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 18:03:09 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55754 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:03:09 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:03:09 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 18:04:45 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 18:04:47 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41322 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:04:47 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:04:47 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 18:05:00 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 18:05:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50252 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:05:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:05:04 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-01 18:05:48 | INFO     | temple-seals | handle_message:254 | DM advanced to Turn 3; reset all player actions
+2026-12-01 18:05:49 | INFO     | temple-seals | handle_message:254 | DM advanced to Turn 4; reset all player actions
+2026-12-01 18:05:52 | INFO     | temple-seals | handle_message:254 | DM advanced to Turn 5; reset all player actions
+2026-12-01 18:06:38 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 18:06:40 | INFO     | uvicorn.error | send:447 | 127.0.0.1:47370 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-01 18:06:40 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:06:40 | INFO     | temple-seals | connect:105 | Client connected: player='Mark' (active=1)
+2026-12-01 18:06:40 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Mark': 2 actions
+2026-12-01 18:06:43 | INFO     | temple-seals | handle_message:196 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-01 18:06:45 | INFO     | temple-seals | handle_message:196 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-01 18:06:50 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55624 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:06:50 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:06:50 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-01 18:06:51 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 18:06:52 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55640 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:06:52 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:06:52 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:06:56 | INFO     | temple-seals | handle_message:254 | DM advanced to Turn 6; reset all player actions
+2026-12-01 18:06:59 | INFO     | temple-seals | handle_message:196 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-01 18:07:00 | INFO     | temple-seals | handle_message:196 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-01 18:09:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:09:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Mark' (active=0)
+2026-12-01 18:09:57 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36278 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:09:57 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:09:57 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:10:00 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45746 - "WebSocket /ws/temple?player=mark" [accepted]
+2026-12-01 18:10:00 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:10:00 | INFO     | temple-seals | connect:105 | Client connected: player='mark' (active=2)
+2026-12-01 18:10:00 | INFO     | temple-seals | connect:113 | Initialized action pool for 'mark': 2 actions
+2026-12-01 18:10:02 | INFO     | temple-seals | handle_message:196 | Player 'mark' consumed 1 action (1 remaining)
+2026-12-01 18:10:04 | INFO     | temple-seals | handle_message:196 | Player 'mark' consumed 1 action (0 remaining)
+2026-12-01 18:18:05 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='mark' (active=1)
+2026-12-01 18:18:06 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:18:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55860 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:18:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:18:06 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:18:07 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55864 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:18:07 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:18:07 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:19:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:19:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:19:58 | INFO     | uvicorn.error | send:447 | 127.0.0.1:59180 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:19:58 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:19:58 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:19:59 | INFO     | uvicorn.error | send:447 | 127.0.0.1:59194 - "WebSocket /ws/temple?player=DDM" [accepted]
+2026-12-01 18:19:59 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:19:59 | INFO     | temple-seals | connect:105 | Client connected: player='DDM' (active=2)
+2026-12-01 18:19:59 | INFO     | temple-seals | connect:113 | Initialized action pool for 'DDM': 2 actions
+2026-12-01 18:20:10 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DDM' (active=1)
+2026-12-01 18:20:11 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:20:11 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44354 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:20:11 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:20:11 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:20:12 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44358 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:20:12 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:20:12 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:21:22 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:21:23 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:21:23 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41658 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:21:23 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:21:23 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:21:25 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41672 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:21:25 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:21:25 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:22:31 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:22:32 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:22:32 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43916 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:22:32 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:22:32 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:22:33 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43930 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:22:33 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:22:33 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:23:54 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:23:55 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:23:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:42122 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:23:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:23:55 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:23:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:42128 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:23:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:23:56 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:24:16 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:24:17 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:24:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:37794 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:24:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:24:17 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:24:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60278 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:24:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:24:18 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:24:37 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:24:38 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:24:38 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54118 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:24:38 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:24:38 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:24:39 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54126 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:24:39 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:24:39 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:25:11 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:25:12 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:25:12 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40326 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:25:12 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:25:12 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:25:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40328 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:25:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:25:13 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:26:55 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:26:56 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:26:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35774 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:26:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:26:56 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:26:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35780 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:26:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:26:56 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:28:06 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:28:06 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:28:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41252 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:28:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:28:06 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:28:09 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56522 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:28:09 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:28:09 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:28:38 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 18:28:38 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 18:28:38 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43984 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:28:38 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:28:38 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:30:04 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:30:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38810 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:30:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:30:04 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:30:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38820 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:30:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:30:06 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:30:07 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:30:08 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41782 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:30:08 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:30:08 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:31:16 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:31:17 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:31:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:33508 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:31:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:31:17 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:31:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:59276 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:31:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:31:18 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:31:37 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:31:38 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:31:38 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53526 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:31:38 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:31:38 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:31:38 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53536 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:31:38 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:31:38 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:32:16 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:32:17 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:32:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35662 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:32:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:32:17 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:32:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41474 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:32:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:32:18 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:35:07 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:35:08 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:35:08 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51874 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:35:08 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:35:08 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:35:08 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51890 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:35:08 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:35:08 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:36:14 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:36:15 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:36:15 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52318 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:36:15 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:36:15 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:36:16 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52326 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:36:16 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:36:16 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:36:43 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:36:44 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:36:44 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39830 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:36:44 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:36:44 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:36:45 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39840 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:36:45 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:36:45 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:37:09 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:37:10 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:37:10 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34320 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:37:10 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:37:10 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:37:11 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34332 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:37:11 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:37:11 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:38:32 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:38:34 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46980 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:38:34 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:38:34 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:39:05 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:39:06 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:39:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41186 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:39:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:39:06 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:39:07 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45520 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:39:07 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:39:07 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:40:01 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:40:02 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:40:02 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36388 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:40:02 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:40:02 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:40:03 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36390 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:40:03 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:40:03 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:40:40 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:40:41 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:40:41 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34124 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:40:41 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:40:41 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:40:42 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34128 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:40:42 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:40:42 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:41:05 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:41:06 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:41:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:47632 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:41:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:41:06 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:41:08 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56166 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:41:08 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:41:08 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:41:17 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:41:18 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:41:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58442 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:41:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:41:18 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:41:19 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58454 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:41:19 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:41:19 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:52:14 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-01 18:52:14 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-01 18:52:14 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53276 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:52:14 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:52:14 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:52:40 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:52:40 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52754 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:52:40 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:52:40 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:53:51 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:53:51 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36666 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:53:51 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:53:51 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:53:56 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36672 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:53:56 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:53:56 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:53:56 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:53:57 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36682 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:53:57 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:53:57 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:56:12 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:56:13 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:56:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48738 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:56:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:56:13 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:56:15 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48744 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:56:15 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:56:15 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:57:26 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:57:27 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:57:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52488 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:57:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:57:27 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:57:31 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58356 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:57:31 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:57:31 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:58:03 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:58:04 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:58:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:47698 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-01 18:58:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:58:04 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-01 18:58:08 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36804 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-01 18:58:08 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-01 18:58:08 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=2)
+2026-12-01 18:59:08 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=1)
+2026-12-01 18:59:08 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-01 18:59:10 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-01 18:59:10 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-01 18:59:10 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-01 18:59:10 | INFO     | uvicorn.error | _serve:113 | Finished server process [347829]

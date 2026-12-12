@@ -1,0 +1,191 @@
+<div class="puzzle-panel">
+  <div class="header">
+    <h2>The Warden's Seal — Celestial Rangefinder</h2>
+    <p class="oath">"Let no innocent suffer through haste."</p>
+  </div>
+
+  <div class="status-banner" [class.warning]="hasDamperCollision() || rings().governorTripped">
+    @if (rings().governorTripped) {
+      <span>
+        GOVERNOR LOCK: The <strong>{{ rings().governorTripped | uppercase }}</strong> flywheel spun twice this turn! Wait for next round.
+      </span>
+    } @else if (hasDamperCollision()) {
+      <span>
+        HYDRAULIC SPIKE: Two Damper Pins (amber) share a sector! Dropping the gate now risks a backfire.
+      </span>
+    } @else if (azimuthsAligned()) {
+      <span>ALL GLYPHS ALIGNED: Central Monolith at full readiness.</span>
+    } @else {
+      <span>Align the 3 Azimuth Glyphs (blue) to North: each one raises the gate's readiness. Keep the Damper Pins (amber) apart to avoid a backfire. Every rotation costs 1 action; a flywheel can only be turned once per round.</span>
+    }
+  </div>
+
+  <svg width="400" height="400" viewBox="-200 -200 400 400">
+    <defs>
+      <marker id="ghost-arrow-glyph" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8" />
+      </marker>
+      <marker id="ghost-arrow-pin" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b" />
+      </marker>
+    </defs>
+    <!-- Sector Spokes (30° increments) -->
+    @for (sector of SECTOR_INDICES; track sector) {
+      <line
+        x1="0"
+        y1="-35"
+        x2="0"
+        y2="-175"
+        stroke="#1e293b"
+        stroke-width="2"
+        [attr.transform]="'rotate(' + sector * sectorDegrees + ')'"
+      />
+    }
+
+    <!-- North Calibration Notch -->
+    <polygon points="0,-192 -12,-174 12,-174" fill="#4ade80" />
+
+    <!-- Outer Ring (Main Flywheel) -->
+     <g [attr.transform]="'rotate(' + visual().outer + ')'" class="ring">
+      <circle r="155" fill="none" stroke="#334155" stroke-width="28" />
+      <!-- Azimuth Glyph -->
+      <circle cx="0" cy="-155" r="9" fill="#38bdf8" />
+    </g>
+
+    <!-- Inner Damper Pin (Independent world-space angle) -->
+    <g [attr.transform]="'rotate(' + visual().damperOuter + ')'" class="ring">
+      <rect x="-7" y="-162" width="14" height="14" rx="2" fill="#f59e0b" />
+    </g>
+
+
+    <!-- Middle Ring (Vernier Gear) -->
+    <g [attr.transform]="'rotate(' + visual().middle + ')'" class="ring">
+      <circle r="112" fill="none" stroke="#1e293b" stroke-width="28" />
+      <!-- Azimuth Glyph -->
+      <circle cx="0" cy="-112" r="9" fill="#38bdf8" />
+    </g>
+
+    <!-- Inner Damper Pin (Independent world-space angle) -->
+    <g [attr.transform]="'rotate(' + visual().damperMiddle + ')'" class="ring">
+      <rect x="-7" y="-119" width="14" height="14" rx="2" fill="#f59e0b" />
+    </g>
+
+
+    <!-- Inner Ring (Fine Escapement) -->
+    <g [attr.transform]="'rotate(' + visual().inner + ')'" class="ring">
+      <circle r="69" fill="none" stroke="#0f172a" stroke-width="28" stroke-dasharray="6 3" />
+      <!-- Azimuth Glyph -->
+      <circle cx="0" cy="-69" r="9" fill="#38bdf8" />
+
+    </g>
+
+    <!-- Inner Damper Pin (Independent world-space angle) -->
+    <g [attr.transform]="'rotate(' + visual().damperInner + ')'" class="ring">
+      <rect x="-7" y="-76" width="14" height="14" rx="2" fill="#f59e0b" />
+    </g>
+    <!-- Preview ghosts: where each piece lands if the hovered button is pressed -->
+    @for (ghost of ghosts(); track ghost.key) {
+      <g class="ghost" [class.bumped]="ghost.bumped">
+        <path
+          [attr.d]="ghost.arcPath"
+          fill="none"
+          [attr.stroke]="ghost.kind === 'glyph' ? '#38bdf8' : '#f59e0b'"
+          stroke-width="3"
+          stroke-dasharray="5 4"
+          [attr.marker-end]="'url(#ghost-arrow-' + ghost.kind + ')'"
+        />
+        <g [attr.transform]="'rotate(' + ghost.toDeg + ')'">
+          @if (ghost.kind === 'glyph') {
+            <circle
+              cx="0"
+              [attr.cy]="-ghost.radius"
+              r="11"
+              fill="#38bdf8"
+              fill-opacity="0.3"
+              stroke="#38bdf8"
+              stroke-width="2"
+              stroke-dasharray="4 3"
+            />
+          } @else {
+            <rect
+              x="-10"
+              [attr.y]="-ghost.radius - 10"
+              width="20"
+              height="20"
+              rx="3"
+              fill="#f59e0b"
+              fill-opacity="0.3"
+              [attr.stroke]="ghost.bumped ? '#ef4444' : '#f59e0b'"
+              stroke-width="2"
+              stroke-dasharray="4 3"
+            />
+          }
+          <!-- Counter-rotate the label so the number stays upright -->
+          <text
+            x="0"
+            [attr.y]="-ghost.radius"
+            [attr.transform]="'rotate(' + -ghost.toDeg + ' 0 ' + -ghost.radius + ')'"
+            class="ghost-label"
+          >{{ ghost.label }}</text>
+        </g>
+      </g>
+    }
+  </svg>
+
+  <div class="ring-controls">
+    @for (control of controls; track control.ring) {
+      <div class="control-group" [class.jammed]="rings().governorTripped === control.ring">
+        <strong>{{ control.title }}</strong>
+        <div class="btn-row">
+          @for (dir of [-1, 1]; track dir) {
+            <div class="dir-col">
+              <p-button
+                severity="secondary"
+                size="small"
+                (onClick)="rotate(control.ring, dir === 1 ? 1 : -1)"
+                (mouseenter)="setPreview(control.ring, dir === 1 ? 1 : -1)"
+                (mouseleave)="clearPreview()"
+                (focusin)="setPreview(control.ring, dir === 1 ? 1 : -1)"
+                (focusout)="clearPreview()"
+              >{{ dir === 1 ? 'CW ↻' : '↺ CCW' }}</p-button>
+              <ul class="effects">
+                @for (effect of dir === 1 ? control.cw : control.ccw; track effect.text) {
+                  <li [class.pin]="effect.kind === 'pin'">{{ effect.text }}</li>
+                }
+              </ul>
+            </div>
+          }
+        </div>
+      </div>
+    }
+  </div>
+
+  <!-- Preview readout -->
+  <div class="preview-note" [class.active]="preview()">
+    @if (previewBlock() === 'jammed') {
+      <span>⛔ This flywheel is jammed until the next round.</span>
+    } @else if (previewBlock() === 'trips') {
+      <span>⚠️ This flywheel was already turned this round. Turning it again will jam the governor!</span>
+    } @else if (ghosts().length) {
+      @for (ghost of ghosts(); track ghost.key) {
+        @if (ghost.bumped) {
+          <span>💥 Bump: the {{ ghost.key === 'damperOuter' ? 'outer' : ghost.key === 'damperMiddle' ? 'middle' : 'inner' }} pin is shoved an extra step.</span>
+        }
+      }
+      <span class="muted">Dashed markers show where each piece will land (numbers are steps).</span>
+    } @else {
+      <span class="muted">Hover or focus a button to preview its effect.</span>
+    }
+  </div>
+
+  <p class="rules-note">
+    <strong>Turn direction:</strong> CW = clockwise, CCW = counter-clockwise; one step is
+    {{ sectorDegrees }}°. Turning one flywheel also drives the others (see each list).
+    <strong>Bump:</strong> if a glyph lands on the Damper Pin of its own ring, the pin is shoved
+    one extra step in the direction of the turn.
+  </p>
+
+  @if (sync.isDm()) {
+    <p-button class="reset-btn" label="[DM] Reset Orrery" severity="warn" [outlined]="true" (onClick)="reset()" />
+  }
+</div>

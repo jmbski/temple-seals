@@ -1,0 +1,46 @@
+.puzzle-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: #e2e8f0;
+}
+
+.header {
+  text-align: center;
+}
+
+.oath {
+  font-style: italic;
+  color: #94a3b8;
+  margin: 0.25rem 0;
+}
+
+.controls {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  font-weight: bold;
+}
+
+canvas {
+  border: 2px solid #475569;
+  border-radius: 8px;
+  background: #0f172a;
+  cursor: pointer;
+}
+
+.legend {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.instructions {
+  text-align: center;
+  max-width: 520px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin: 0;
+}

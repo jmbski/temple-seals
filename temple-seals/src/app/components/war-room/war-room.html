@@ -1,0 +1,114 @@
+<div class="war-room">
+  <div class="header">
+    <h2>Fortress Tactical Command Console</h2>
+    <p class="subtitle">Nàzhor Aêlman Defense Grid — Live Telemetry</p>
+  </div>
+
+  <div class="console-grid">
+    <!-- 1. WATCHER SUBSYSTEM CARD -->
+    <section class="system-card">
+      <div class="card-header">
+        <h3>1. Watcher Array (West)</h3>
+        <span class="tier-badge">Tier {{ watcherTier() }} / {{ watcherMax() }}</span>
+      </div>
+
+      <ul class="perk-list">
+        <li [class.active]="watcherTier() >= 1">
+          <strong>[1] Perimeter Watch:</strong> Exact vanguard arrival countdown active.
+        </li>
+        <li [class.active]="watcherTier() >= 2">
+          <strong>[2] True-Sight Floodlights:</strong> Strips stealth, fog & illusions in pass.
+        </li>
+        <li [class.active]="watcherTier() >= 3">
+          <strong>[3] Artillery Telemetry:</strong> Cliffside ballistae gain Advantage / auto-volley.
+        </li>
+        <li [class.active]="watcherTier() >= 4">
+          <strong>[4] Counter-Battery Lock:</strong> Precision sniping on siege beasts & casters.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 2. WARDEN SUBSYSTEM CARD -->
+    <section class="system-card">
+      <div class="card-header">
+        <h3>2. Warden Gatehouse (Center)</h3>
+        <span class="tier-badge">Tier {{ wardenTier() }} / {{ wardenMax }}</span>
+      </div>
+
+      <ul class="perk-list">
+        <li [class.active]="wardenTier() >= 1">
+          <strong>[1] Arcane Turrets (Mk I):</strong> Pivot wands fire <em>Magic Missile</em> volleys.
+        </li>
+        <li [class.active]="wardenTier() >= 2">
+          <strong>[2] Turrets (Mk II) & Sentries:</strong> <em>Scorching Ray</em> sweepers + 3 bronze automatons.
+        </li>
+        <li [class.active]="wardenTier() >= 3">
+          <strong>[3] Monolith Clutch Ready:</strong> Instant 1-round central barrier drop.
+        </li>
+      </ul>
+
+      <div class="hazard-box" [class.danger]="wardenDamperCollisions() > 0">
+        @if (wardenDamperCollisions() > 0) {
+          <span>⚠️ {{ wardenDamperCollisions() }} Damper Collision(s) — Hydraulic Backfire Risk!</span>
+        } @else {
+          <span>✅ Hydraulic Dampers Clear</span>
+        }
+      </div>
+
+      @if (sync.state().defenses.wardenGateDropped) {
+        <div class="outcome-banner">{{ sync.state().defenses.wardenGateOutcome }}</div>
+      } @else {
+        <p-button
+          [fluid]="true"
+          [disabled]="wardenTier() < 1"
+          (onClick)="dropWardenGate()"
+        >DROP CENTRAL GATE ({{ 4 - wardenTier() }} Round Descent)</p-button>
+      }
+    </section>
+
+    <!-- 3. SENTINEL SUBSYSTEM CARD -->
+    <section class="system-card sentinel-card">
+      <div class="card-header">
+        <h3>3. Sentinel Last-Stand (East)</h3>
+        <span class="tier-badge">Shunts {{ shuntsGrounded() }} / {{ shuntsTotal() }}</span>
+      </div>
+
+      @if (!sentinelGrounded()) {
+        <div class="hazard-box danger">
+          <span>⚠️ Shunts ungrounded — Sentinel outputs are locked out.</span>
+        </div>
+      }
+
+      <ul class="perk-list">
+        @for (output of sentinelOutputs; track output.id) {
+          <li [class.active]="isOutputOnline(output.id)">
+            <strong>{{ output.label }}:</strong> {{ output.description }}
+          </li>
+        }
+      </ul>
+
+      @if (sync.state().defenses.cataclysmTriggered) {
+        <div class="cataclysm-active">
+          ☢️ SCORCHED PASS EXECUTED — CANYON PURGED & EASTERN SEAL FUSED SHUT
+        </div>
+      } @else if (sync.state().defenses.sentinelSealed) {
+        <div class="outcome-banner">🛡️ EASTERN PASS SEALED — RETREAT CORRIDOR CLOSED</div>
+      } @else {
+        <div class="sentinel-actions">
+          <p-button
+            [fluid]="true"
+            [disabled]="!canSealEasternPass()"
+            (onClick)="sealEasternPass()"
+          >SEAL EASTERN PASS (Requires Lift-Rams)</p-button>
+
+          <p-button
+            severity="danger"
+            [fluid]="true"
+            [disabled]="!canTriggerCataclysm()"
+            (onClick)="triggerCataclysm()"
+          >⚠️ VENT GEOTHERMAL OVERLOAD (Requires Lift-Rams + Plasma Vent — No IFF)</p-button>
+        </div>
+      }
+    </section>
+  </div>
+</div>

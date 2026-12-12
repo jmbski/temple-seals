@@ -1,0 +1,1041 @@
+2026-12-05 13:10:49 | INFO     | temple-seals | run:354 | Starting temple-seals on 0.0.0.0:5050
+2026-12-05 13:10:49 | INFO     | uvicorn.error | _serve:103 | Started server process [86400]
+2026-12-05 13:10:49 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-05 13:10:49 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-05 13:10:49 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-05 13:14:00 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53430 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-05 13:14:00 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:14:00 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-05 13:14:00 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-05 13:14:19 | INFO     | temple-seals | handle_message:196 | Player 'Adventurer' consumed 1 action (1 remaining)
+2026-12-05 13:14:28 | INFO     | temple-seals | handle_message:196 | Player 'Adventurer' consumed 1 action (0 remaining)
+2026-12-05 13:15:46 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-05 13:15:47 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39080 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 13:15:47 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:15:47 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-05 13:23:28 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-05 13:23:35 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54758 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-05 13:23:35 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:23:35 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-05 13:25:26 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-05 13:25:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:32812 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 13:25:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:25:27 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-05 13:25:29 | WARNING  | temple-seals | handle_message:275 | DM performed hard reset of all temple puzzles
+2026-12-05 13:25:30 | WARNING  | temple-seals | handle_message:275 | DM performed hard reset of all temple puzzles
+2026-12-05 13:25:30 | WARNING  | temple-seals | handle_message:275 | DM performed hard reset of all temple puzzles
+2026-12-05 13:25:30 | WARNING  | temple-seals | handle_message:275 | DM performed hard reset of all temple puzzles
+2026-12-05 13:25:34 | WARNING  | temple-seals | handle_message:275 | DM performed hard reset of all temple puzzles
+2026-12-05 13:25:37 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-05 13:25:37 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-05 13:25:38 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-05 13:25:38 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-05 13:25:38 | INFO     | uvicorn.error | _serve:113 | Finished server process [86400]
+2026-12-05 13:25:39 | INFO     | temple-seals | run:354 | Starting temple-seals on 0.0.0.0:5050
+2026-12-05 13:25:39 | INFO     | uvicorn.error | _serve:103 | Started server process [87302]
+2026-12-05 13:25:39 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-05 13:25:39 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-05 13:25:39 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-05 13:25:39 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49786 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 13:25:39 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:25:39 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-05 13:25:41 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-05 13:25:44 | INFO     | uvicorn.error | send:447 | 127.0.0.1:37532 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 13:25:44 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:25:44 | INFO     | temple-seals | connect:105 | Client connected: player='DM' (active=1)
+2026-12-05 13:26:14 | WARNING  | temple-seals | handle_message:275 | DM performed hard reset of all temple puzzles
+2026-12-05 13:29:58 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-05 13:29:58 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='DM' (active=0)
+2026-12-05 13:29:58 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-05 13:29:58 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-05 13:29:58 | INFO     | uvicorn.error | _serve:113 | Finished server process [87302]
+2026-12-05 13:30:06 | INFO     | temple-seals | run:356 | Starting temple-seals on 0.0.0.0:5050
+2026-12-05 13:30:06 | INFO     | uvicorn.error | _serve:103 | Started server process [87771]
+2026-12-05 13:30:06 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-05 13:30:06 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-05 13:30:06 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-05 13:30:08 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44638 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 13:30:08 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:30:08 | INFO     | temple-seals | connect:106 | Client connected: player='DM' (active=1)
+2026-12-05 13:30:09 | INFO     | temple-seals | disconnect:125 | Client disconnected: player='DM' (active=0)
+2026-12-05 13:30:10 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44650 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 13:30:10 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:30:10 | INFO     | temple-seals | connect:106 | Client connected: player='DM' (active=1)
+2026-12-05 13:30:13 | WARNING  | temple-seals | handle_message:277 | DM performed hard reset of all temple puzzles
+2026-12-05 13:59:56 | INFO     | temple-seals | disconnect:125 | Client disconnected: player='DM' (active=0)
+2026-12-05 13:59:58 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36688 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 13:59:58 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 13:59:58 | INFO     | temple-seals | connect:106 | Client connected: player='DM' (active=1)
+2026-12-05 14:00:03 | WARNING  | temple-seals | handle_message:277 | DM performed hard reset of all temple puzzles
+2026-12-05 14:01:00 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-05 14:01:00 | INFO     | temple-seals | disconnect:125 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:01:00 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-05 14:01:00 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-05 14:01:00 | INFO     | uvicorn.error | _serve:113 | Finished server process [87771]
+2026-12-05 14:01:01 | INFO     | temple-seals | run:357 | Starting temple-seals on 0.0.0.0:5050
+2026-12-05 14:01:01 | INFO     | uvicorn.error | _serve:103 | Started server process [88966]
+2026-12-05 14:01:01 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-05 14:01:01 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-05 14:01:01 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-05 14:01:02 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60238 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:01:02 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:01:02 | INFO     | temple-seals | connect:106 | Client connected: player='DM' (active=1)
+2026-12-05 14:01:18 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-05 14:01:18 | INFO     | temple-seals | disconnect:125 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:01:18 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-05 14:01:18 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-05 14:01:18 | INFO     | uvicorn.error | _serve:113 | Finished server process [88966]
+2026-12-05 14:01:19 | INFO     | temple-seals | run:357 | Starting temple-seals on 0.0.0.0:5050
+2026-12-05 14:01:19 | INFO     | uvicorn.error | _serve:103 | Started server process [89017]
+2026-12-05 14:01:19 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-05 14:01:19 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-05 14:01:19 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-05 14:01:20 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36122 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:01:20 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:01:20 | INFO     | temple-seals | connect:106 | Client connected: player='DM' (active=1)
+2026-12-05 14:01:21 | INFO     | temple-seals | disconnect:125 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:01:23 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39630 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:01:23 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:01:23 | INFO     | temple-seals | connect:106 | Client connected: player='DM' (active=1)
+2026-12-05 14:01:27 | INFO     | temple-seals | handle_message:272 | sentinel state: None
+2026-12-05 14:01:27 | WARNING  | temple-seals | handle_message:278 | DM performed hard reset of all temple puzzles
+2026-12-05 14:01:57 | INFO     | temple-seals | handle_message:272 | sentinel state: [[{'row': 0, 'col': 0, 'kind': 'SOURCE', 'connections': {'north': False, 'east': True, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': False, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 3, 'kind': 'SHUNT_PLATE', 'connections': {'north': True, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 1, 'col': 0, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 1, 'kind': 'TRACK_EMPTY', 'connections': {'east': False, 'north': False, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 3, 'kind': 'RAM_OUTPUT', 'connections': {'north': False, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 2, 'col': 0, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': False, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 3, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 3, 'col': 0, 'kind': 'SHUNT_PLATE', 'connections': {'north': True, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 1, 'kind': 'TRACK_EMPTY', 'connections': {'east': False, 'north': False, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 3, 'kind': 'RAM_OUTPUT', 'connections': {'north': False, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}]]
+2026-12-05 14:01:57 | WARNING  | temple-seals | handle_message:278 | DM performed hard reset of all temple puzzles
+2026-12-05 14:04:31 | INFO     | temple-seals | handle_message:272 | sentinel state: [[{'row': 0, 'col': 0, 'kind': 'SOURCE', 'connections': {'north': False, 'east': True, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': False, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 3, 'kind': 'SHUNT_PLATE', 'connections': {'north': True, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 1, 'col': 0, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 3, 'kind': 'RAM_OUTPUT', 'connections': {'north': False, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 2, 'col': 0, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': False, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 1, 'kind': 'TRACK_EMPTY', 'connections': {'east': False, 'north': False, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 3, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 3, 'col': 0, 'kind': 'SHUNT_PLATE', 'connections': {'north': True, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 3, 'kind': 'RAM_OUTPUT', 'connections': {'north': False, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}]]
+2026-12-05 14:04:31 | WARNING  | temple-seals | handle_message:278 | DM performed hard reset of all temple puzzles
+2026-12-05 14:05:12 | INFO     | temple-seals | handle_message:272 | sentinel state: [[{'row': 0, 'col': 0, 'kind': 'SOURCE', 'connections': {'north': False, 'east': True, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': False, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 0, 'col': 3, 'kind': 'SHUNT_PLATE', 'connections': {'north': True, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 1, 'col': 0, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 1, 'col': 3, 'kind': 'RAM_OUTPUT', 'connections': {'north': False, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 2, 'col': 0, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': False, 'south': True, 'west': False}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 2, 'col': 3, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}], [{'row': 3, 'col': 0, 'kind': 'SHUNT_PLATE', 'connections': {'north': True, 'east': True, 'south': True, 'west': True}, 'hasGuardian': False, 'powered': True, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 1, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': True, 'east': True, 'south': False, 'west': False}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 2, 'kind': 'CONDUIT_BLOCK', 'connections': {'north': False, 'east': True, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}, {'row': 3, 'col': 3, 'kind': 'RAM_OUTPUT', 'connections': {'north': False, 'east': False, 'south': False, 'west': True}, 'hasGuardian': False, 'powered': False, 'rotation': 0, 'visualRotationDeg': 0, 'selected': False}]]
+2026-12-05 14:05:12 | WARNING  | temple-seals | handle_message:278 | DM performed hard reset of all temple puzzles
+2026-12-05 14:12:37 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-05 14:12:37 | INFO     | temple-seals | disconnect:125 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:12:37 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-05 14:12:37 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-05 14:12:37 | INFO     | uvicorn.error | _serve:113 | Finished server process [89017]
+2026-12-05 14:12:46 | INFO     | temple-seals | run:361 | Starting temple-seals on 0.0.0.0:5050
+2026-12-05 14:12:46 | INFO     | uvicorn.error | _serve:103 | Started server process [89789]
+2026-12-05 14:12:46 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-05 14:12:46 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-05 14:12:46 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-05 14:12:47 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49170 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:12:47 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:12:47 | INFO     | temple-seals | connect:106 | Client connected: player='DM' (active=1)
+2026-12-05 14:16:21 | INFO     | temple-seals | handle_message:274 | sentinel grid
+2026-12-05 14:16:21 | WARNING  | temple-seals | handle_message:282 | DM performed hard reset of all temple puzzles
+2026-12-05 14:16:27 | INFO     | temple-seals | handle_message:274 | sentinel grid
+2026-12-05 14:16:27 | INFO     | temple-seals | handle_message:276 | ['SOURCE', 'CONDUIT_BLOCK', 'CONDUIT_BLOCK', 'SHUNT_PLATE']
+2026-12-05 14:16:27 | INFO     | temple-seals | handle_message:276 | ['CONDUIT_BLOCK', 'CONDUIT_BLOCK', 'CONDUIT_BLOCK', 'RAM_OUTPUT']
+2026-12-05 14:16:27 | INFO     | temple-seals | handle_message:276 | ['CONDUIT_BLOCK', 'CONDUIT_BLOCK', 'CONDUIT_BLOCK', 'CONDUIT_BLOCK']
+2026-12-05 14:16:27 | INFO     | temple-seals | handle_message:276 | ['SHUNT_PLATE', 'CONDUIT_BLOCK', 'CONDUIT_BLOCK', 'RAM_OUTPUT']
+2026-12-05 14:16:27 | WARNING  | temple-seals | handle_message:282 | DM performed hard reset of all temple puzzles
+2026-12-05 14:21:01 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-05 14:21:01 | INFO     | temple-seals | disconnect:125 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:21:01 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-05 14:21:01 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-05 14:21:01 | INFO     | uvicorn.error | _serve:113 | Finished server process [89789]
+2026-12-05 14:21:02 | INFO     | temple-seals | run:369 | Starting temple-seals on 0.0.0.0:5050
+2026-12-05 14:21:02 | INFO     | uvicorn.error | _serve:103 | Started server process [90095]
+2026-12-05 14:21:02 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-05 14:21:02 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-05 14:21:02 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-05 14:21:03 | INFO     | uvicorn.error | send:447 | 127.0.0.1:37700 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:21:03 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:21:03 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-05 14:21:04 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:21:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35336 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:21:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:21:06 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-05 14:21:13 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:21:13 | INFO     | temple-seals | log_tiles:160 | sentinel grid
+2026-12-05 14:21:26 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:21:26 | INFO     | temple-seals | log_tiles:160 | sentinel grid
+2026-12-05 14:22:37 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-05 14:22:37 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:22:37 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-05 14:22:37 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-05 14:22:37 | INFO     | uvicorn.error | _serve:113 | Finished server process [90095]
+2026-12-05 14:22:38 | INFO     | temple-seals | run:369 | Starting temple-seals on 0.0.0.0:5050
+2026-12-05 14:22:38 | INFO     | uvicorn.error | _serve:103 | Started server process [90273]
+2026-12-05 14:22:38 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-05 14:22:38 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-05 14:22:38 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-05 14:22:39 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48370 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:22:39 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:22:39 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-05 14:22:41 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:22:43 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41626 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:22:43 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:22:43 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-05 14:22:48 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:22:48 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-05 14:22:59 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:22:59 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-05 14:25:56 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:26:35 | INFO     | uvicorn.error | send:447 | 127.0.0.1:33774 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:26:35 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:26:35 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-05 14:26:53 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:26:53 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-05 14:26:54 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:26:54 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-05 14:34:14 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-05 14:34:15 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51128 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-05 14:34:15 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-05 14:34:15 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-05 14:34:17 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:34:17 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-05 14:34:20 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:34:20 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-05 14:34:21 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-05 14:34:21 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 08:49:24 | INFO     | temple-seals | run:369 | Starting temple-seals on 0.0.0.0:5050
+2026-12-06 08:49:24 | INFO     | uvicorn.error | _serve:103 | Started server process [24540]
+2026-12-06 08:49:24 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-06 08:49:24 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-06 08:49:24 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-06 08:50:32 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50918 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-06 08:50:32 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 08:50:32 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-06 08:50:32 | INFO     | temple-seals | connect:115 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-06 08:52:19 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-06 08:52:19 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52916 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-06 08:52:19 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 08:52:19 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-06 08:52:42 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-06 08:52:42 | INFO     | uvicorn.error | send:447 | 127.0.0.1:33472 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-06 08:52:42 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 08:52:42 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-06 08:52:50 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-06 08:52:50 | INFO     | uvicorn.error | send:447 | 127.0.0.1:33184 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-06 08:52:50 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 08:52:50 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-06 08:53:37 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-06 08:53:39 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55590 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 08:53:39 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 08:53:39 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 08:54:26 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 08:54:30 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43804 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 08:54:30 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 08:54:30 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 08:56:11 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 08:56:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56370 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 08:56:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 08:56:13 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 08:59:26 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 08:59:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55806 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 08:59:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 08:59:28 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 08:59:58 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 08:59:58 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 09:05:32 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:19:03 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58248 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:19:03 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:19:03 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:19:03 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:19:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51654 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:19:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:19:04 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:19:29 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:19:33 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52768 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:19:33 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:19:33 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:20:53 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:22:52 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38874 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:22:52 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:22:52 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:22:52 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:22:53 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38886 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:22:53 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:22:53 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:24:29 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:24:37 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50618 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:24:37 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:24:37 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:26:38 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:31:25 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43812 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:31:25 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:31:25 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:31:25 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:31:26 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43818 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:31:26 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:31:26 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:33:12 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:33:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50190 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:33:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:33:13 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:34:53 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:34:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53638 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:34:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:34:55 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:36:18 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 09:36:18 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 09:37:14 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:37:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56682 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:37:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:37:17 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:38:31 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:38:33 | INFO     | uvicorn.error | send:447 | 127.0.0.1:37164 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:38:33 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:38:33 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:39:10 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:39:12 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51144 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:39:12 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:39:12 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:39:17 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:39:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:33642 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:39:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:39:18 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:40:32 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:40:33 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57364 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:40:33 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:40:33 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:44:47 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:44:49 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34232 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:44:49 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:44:49 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:45:27 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:45:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54952 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:45:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:45:28 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:50:58 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:52:16 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39638 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:52:16 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:52:16 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:52:16 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:52:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39652 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:52:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:52:17 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:55:13 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:55:22 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36468 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:55:22 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:55:22 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:55:23 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:55:24 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36472 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:55:24 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:55:24 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:57:06 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:57:08 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58082 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:57:08 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:57:08 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 09:58:43 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 09:58:45 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54380 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 09:58:45 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 09:58:45 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:01:47 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:01:49 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57374 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:01:49 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:01:49 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:02:57 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:02:59 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55188 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:02:59 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:02:59 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:03:24 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:03:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46786 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:03:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:03:27 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:03:55 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:03:57 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53896 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:03:57 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:03:57 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:04:37 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:05:07 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60230 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:05:07 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:05:07 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:06:16 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:06:16 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:06:37 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:06:38 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34066 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:06:38 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:06:38 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:06:41 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:06:41 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:07:09 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:07:09 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:07:47 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:07:48 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38770 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:07:48 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:07:48 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:09:02 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:09:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:43044 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:09:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:09:04 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:10:33 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:10:35 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38648 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:10:35 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:10:35 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:11:16 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:11:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40738 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:11:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:11:18 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:11:20 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:11:20 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:11:48 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:11:48 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:12:20 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:12:21 | INFO     | uvicorn.error | send:447 | 127.0.0.1:37930 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:12:21 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:12:21 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:12:25 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:12:25 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:19:53 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:45:10 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41888 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:45:10 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:45:10 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:45:11 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 10:45:12 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41892 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 10:45:12 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 10:45:12 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 10:45:16 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:45:16 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:47:50 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:47:50 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:48:44 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:48:44 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:52:56 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:52:56 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:55:35 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:55:35 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:57:41 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 10:57:41 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 10:59:18 | INFO     | temple-seals | handle_message:255 | Defenses updated by 'DM': warden_gate_dropped=False warden_gate_outcome=None sentinel_sealed=True cataclysm_triggered=False
+2026-12-06 11:07:46 | INFO     | temple-seals | handle_message:255 | Defenses updated by 'DM': warden_gate_dropped=True warden_gate_outcome='GATE DROPPING (1 round to close). Dampers clear — clean hydraulic descent.' sentinel_sealed=True cataclysm_triggered=False
+2026-12-06 11:08:03 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 11:08:03 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 11:08:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53702 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-06 11:08:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 11:08:06 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=2)
+2026-12-06 11:08:08 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-06 11:08:09 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53712 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-06 11:08:09 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 11:08:09 | INFO     | temple-seals | connect:107 | Client connected: player='Mark' (active=2)
+2026-12-06 11:08:09 | INFO     | temple-seals | connect:115 | Initialized action pool for 'Mark': 2 actions
+2026-12-06 11:08:14 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-06 11:08:15 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-06 11:10:03 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Mark' (active=1)
+2026-12-06 11:10:04 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 11:10:05 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53364 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-06 11:10:05 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 11:10:05 | INFO     | temple-seals | connect:107 | Client connected: player='Mark' (active=1)
+2026-12-06 11:10:11 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53378 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 11:10:11 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 11:10:11 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-06 11:10:13 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 11:10:13 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 11:10:17 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-06 11:10:18 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-06 11:10:37 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Mark' (active=1)
+2026-12-06 11:10:38 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-06 11:10:39 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34260 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-06 11:10:39 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 11:10:39 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-06 11:10:41 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-06 11:10:41 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-06 11:10:47 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51316 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-06 11:10:47 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-06 11:10:47 | INFO     | temple-seals | connect:107 | Client connected: player='Mark' (active=2)
+2026-12-06 11:10:51 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-06 11:10:53 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-06 11:11:02 | INFO     | temple-seals | handle_message:267 | DM advanced to Turn 2; reset all player actions
+2026-12-06 11:11:04 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-06 11:11:05 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-10 19:35:03 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Mark' (active=1)
+2026-12-10 19:35:03 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 05:53:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55826 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 05:53:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 05:53:27 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 05:53:32 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 05:53:33 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55830 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 05:53:33 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 05:53:33 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 05:53:37 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 05:53:37 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 06:04:41 | INFO     | temple-seals | handle_message:255 | Defenses updated by 'DM': warden_gate_dropped=False warden_gate_outcome=None sentinel_sealed=True cataclysm_triggered=True
+2026-12-11 06:04:43 | INFO     | temple-seals | handle_message:255 | Defenses updated by 'DM': warden_gate_dropped=True warden_gate_outcome='GATE DROPPING (1 round to close). Dampers clear — clean hydraulic descent.' sentinel_sealed=True cataclysm_triggered=True
+2026-12-11 06:05:21 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55354 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 06:05:21 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 06:05:21 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=2)
+2026-12-11 06:05:22 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 06:05:24 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55370 - "WebSocket /ws/temple?player=mark" [accepted]
+2026-12-11 06:05:24 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 06:05:24 | INFO     | temple-seals | connect:107 | Client connected: player='mark' (active=2)
+2026-12-11 06:05:24 | INFO     | temple-seals | connect:115 | Initialized action pool for 'mark': 2 actions
+2026-12-11 06:05:29 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 06:05:29 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 06:05:47 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 06:05:47 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 06:06:14 | INFO     | temple-seals | handle_message:209 | Player 'mark' consumed 1 action (1 remaining)
+2026-12-11 06:06:15 | INFO     | temple-seals | handle_message:209 | Player 'mark' consumed 1 action (0 remaining)
+2026-12-11 06:06:32 | INFO     | temple-seals | handle_message:267 | DM advanced to Turn 2; reset all player actions
+2026-12-11 06:06:35 | INFO     | temple-seals | handle_message:209 | Player 'mark' consumed 1 action (1 remaining)
+2026-12-11 06:07:11 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='mark' (active=1)
+2026-12-11 06:07:12 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 06:07:12 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51402 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 06:07:12 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 06:07:12 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 06:07:15 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60566 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-11 06:07:15 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 06:07:15 | INFO     | temple-seals | connect:107 | Client connected: player='Mark' (active=2)
+2026-12-11 06:07:17 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-11 06:07:19 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-11 06:07:31 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 06:07:32 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54716 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 06:07:32 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 06:07:32 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 06:07:41 | INFO     | temple-seals | handle_message:267 | DM advanced to Turn 3; reset all player actions
+2026-12-11 09:50:07 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 09:50:09 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57278 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 09:50:09 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 09:50:09 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 09:50:13 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 09:50:13 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 09:52:20 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 09:52:22 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50446 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 09:52:22 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 09:52:22 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 09:52:25 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 09:52:25 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 09:53:24 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 09:53:25 | INFO     | uvicorn.error | send:447 | 127.0.0.1:33162 - "WebSocket /ws/temple?player=DMD" [accepted]
+2026-12-11 09:53:25 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 09:53:25 | INFO     | temple-seals | connect:107 | Client connected: player='DMD' (active=2)
+2026-12-11 09:53:25 | INFO     | temple-seals | connect:115 | Initialized action pool for 'DMD': 2 actions
+2026-12-11 10:02:50 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DMD' (active=1)
+2026-12-11 10:02:52 | INFO     | uvicorn.error | send:447 | 127.0.0.1:42218 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:02:52 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:02:52 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:03:55 | INFO     | temple-seals | handle_message:174 | Seeded initial Watcher grid from player='DM'
+2026-12-11 10:03:59 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 10:04:01 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36570 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:04:01 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:04:01 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:04:07 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 10:04:07 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 10:04:10 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 10:04:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36230 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:04:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:04:13 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:09:16 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 10:09:16 | INFO     | uvicorn.error | send:447 | 127.0.0.1:37970 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 10:09:16 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:09:16 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=2)
+2026-12-11 10:10:03 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 10:10:03 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41286 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 10:10:03 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:10:03 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=2)
+2026-12-11 10:10:26 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 10:10:34 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45978 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:10:34 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:10:34 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:15:39 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 10:15:42 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50320 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:15:42 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:15:42 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:15:56 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 10:15:58 | INFO     | uvicorn.error | send:447 | 127.0.0.1:44008 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:15:58 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:15:58 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:16:59 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Mark' (active=1)
+2026-12-11 10:17:01 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40874 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:17:01 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:17:01 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:17:52 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 10:17:53 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 10:17:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51566 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:17:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:17:55 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 10:18:56 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 10:18:58 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38788 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:18:58 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:18:58 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 10:31:39 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 10:31:51 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53992 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:31:51 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:31:51 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 10:45:10 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 10:45:12 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48212 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:45:12 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:45:12 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 10:45:43 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 10:45:44 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53920 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:45:44 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:45:44 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 10:45:46 | INFO     | temple-seals | handle_message:267 | DM advanced to Turn 2; reset all player actions
+2026-12-11 10:45:48 | INFO     | temple-seals | handle_message:278 | DM set action limit to 1
+2026-12-11 10:46:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34680 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 10:46:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:46:06 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=2)
+2026-12-11 10:46:18 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 10:46:19 | INFO     | uvicorn.error | send:447 | 127.0.0.1:37754 - "WebSocket /ws/temple?player=mark" [accepted]
+2026-12-11 10:46:19 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:46:19 | INFO     | temple-seals | connect:107 | Client connected: player='mark' (active=2)
+2026-12-11 10:51:55 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='mark' (active=1)
+2026-12-11 10:51:55 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 10:51:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40584 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 10:51:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:51:55 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 10:52:04 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 10:52:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40586 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 10:52:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:52:04 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 10:52:05 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 10:52:05 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36688 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 10:52:05 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:52:05 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 10:58:14 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 10:58:15 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35138 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 10:58:15 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:58:15 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 10:58:16 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 10:58:16 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35150 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 10:58:16 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:58:16 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 10:58:26 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52204 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:58:26 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:58:26 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:58:26 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 10:58:28 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52212 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:58:28 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:58:28 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 10:59:13 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 10:59:15 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36452 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 10:59:15 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 10:59:15 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 11:00:17 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 11:00:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57610 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:00:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:00:18 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 11:00:35 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 11:00:37 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36508 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:00:37 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:00:37 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 11:00:47 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 11:00:50 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46794 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 11:00:50 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:00:50 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=2)
+2026-12-11 11:00:51 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 11:01:37 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:01:39 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60102 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:01:39 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:01:39 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:39:28 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:43:48 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41504 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:43:48 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:43:48 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:43:48 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:43:50 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41514 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:43:50 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:43:50 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:49:08 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:49:10 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45030 - "WebSocket /ws/temple?player=DMD" [accepted]
+2026-12-11 11:49:10 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:49:10 | INFO     | temple-seals | connect:107 | Client connected: player='DMD' (active=1)
+2026-12-11 11:50:12 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DMD' (active=0)
+2026-12-11 11:50:14 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41250 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:50:14 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:50:14 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:52:11 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:52:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:42440 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:52:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:52:13 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:52:58 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:53:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:47120 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:53:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:53:55 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:53:55 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:53:57 | INFO     | uvicorn.error | send:447 | 127.0.0.1:47122 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:53:57 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:53:57 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:54:56 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:57:01 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45728 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:57:01 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:57:01 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:57:01 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:57:04 | INFO     | uvicorn.error | send:447 | 127.0.0.1:39444 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:57:04 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:57:04 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 11:59:16 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 11:59:25 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56774 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 11:59:25 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 11:59:25 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 12:00:12 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 12:00:14 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57164 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 12:00:14 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 12:00:14 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 12:00:19 | INFO     | temple-seals | handle_message:278 | DM set action limit to 12
+2026-12-11 12:00:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60682 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 12:00:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 12:00:27 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=2)
+2026-12-11 12:00:30 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 12:00:32 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60684 - "WebSocket /ws/temple?player=Mark" [accepted]
+2026-12-11 12:00:32 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 12:00:32 | INFO     | temple-seals | connect:107 | Client connected: player='Mark' (active=2)
+2026-12-11 12:00:34 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (11 remaining)
+2026-12-11 12:00:35 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (10 remaining)
+2026-12-11 12:00:36 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (9 remaining)
+2026-12-11 12:00:36 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (8 remaining)
+2026-12-11 12:00:37 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (7 remaining)
+2026-12-11 12:00:37 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (6 remaining)
+2026-12-11 12:00:38 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (5 remaining)
+2026-12-11 12:00:38 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (4 remaining)
+2026-12-11 12:00:38 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (3 remaining)
+2026-12-11 12:00:39 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (2 remaining)
+2026-12-11 12:00:39 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (1 remaining)
+2026-12-11 12:00:40 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (0 remaining)
+2026-12-11 12:03:06 | INFO     | temple-seals | handle_message:267 | DM advanced to Turn 3; reset all player actions
+2026-12-11 12:03:12 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (11 remaining)
+2026-12-11 12:03:15 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (10 remaining)
+2026-12-11 12:03:16 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (9 remaining)
+2026-12-11 12:03:17 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (8 remaining)
+2026-12-11 12:03:18 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (7 remaining)
+2026-12-11 12:03:20 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (6 remaining)
+2026-12-11 12:03:21 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (5 remaining)
+2026-12-11 12:03:22 | INFO     | temple-seals | handle_message:209 | Player 'Mark' consumed 1 action (4 remaining)
+2026-12-11 12:03:31 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 12:03:31 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 15:12:16 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 15:12:17 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Mark' (active=0)
+2026-12-11 15:12:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56650 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:12:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:12:17 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:12:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56664 - "WebSocket /ws/temple?player=DDM" [accepted]
+2026-12-11 15:12:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:12:18 | INFO     | temple-seals | connect:107 | Client connected: player='DDM' (active=2)
+2026-12-11 15:12:18 | INFO     | temple-seals | connect:115 | Initialized action pool for 'DDM': 12 actions
+2026-12-11 15:12:23 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DDM' (active=1)
+2026-12-11 15:12:32 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 15:12:32 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49862 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:12:32 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:12:32 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:12:34 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49876 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 15:12:34 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:12:34 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 15:12:34 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 15:12:35 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38738 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 15:12:35 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:12:35 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 15:12:37 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 15:12:37 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 15:15:53 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 15:15:53 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 15:19:48 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 15:19:48 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 15:19:48 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55986 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:19:48 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:19:48 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:19:57 | INFO     | uvicorn.error | send:447 | 127.0.0.1:35746 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 15:19:57 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:19:57 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 15:20:00 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 15:20:00 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 15:22:17 | WARNING  | temple-seals | handle_message:290 | DM performed hard reset of all temple puzzles
+2026-12-11 15:22:17 | INFO     | temple-seals | log_tiles:160 | broadcast grid
+2026-12-11 15:24:16 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 15:24:17 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 15:24:17 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38198 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:24:17 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:24:17 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:24:21 | INFO     | uvicorn.error | send:447 | 127.0.0.1:38210 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 15:24:21 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:24:21 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 15:24:25 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-11 15:24:25 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 15:24:25 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 15:24:25 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-11 15:24:25 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-11 15:24:25 | INFO     | uvicorn.error | _serve:113 | Finished server process [24540]
+2026-12-11 15:29:20 | INFO     | temple-seals | run:363 | Starting temple-seals on 0.0.0.0:5050
+2026-12-11 15:29:20 | INFO     | uvicorn.error | _serve:103 | Started server process [356156]
+2026-12-11 15:29:20 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-11 15:29:20 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-11 15:29:20 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-11 15:29:21 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41534 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:29:21 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:29:21 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:29:21 | INFO     | temple-seals | connect:115 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-11 15:29:26 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60222 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 15:29:26 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:29:26 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=2)
+2026-12-11 15:29:36 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=1)
+2026-12-11 15:29:38 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49496 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 15:29:38 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:29:38 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 15:30:18 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 15:30:19 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 15:30:19 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48340 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:30:19 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:30:19 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:30:24 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48350 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 15:30:24 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:30:24 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 15:30:44 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 15:30:46 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55860 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 15:30:46 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:30:46 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 15:31:00 | WARNING  | temple-seals | handle_message:284 | DM performed hard reset of all temple puzzles
+2026-12-11 15:31:54 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 15:31:55 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 15:31:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50014 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:31:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:31:55 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:31:59 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50028 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 15:31:59 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:31:59 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 15:32:02 | WARNING  | temple-seals | handle_message:284 | DM performed hard reset of all temple puzzles
+2026-12-11 15:32:17 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 15:32:18 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 15:32:18 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40208 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:32:18 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:32:18 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:32:19 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40214 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 15:32:19 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:32:19 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 15:32:24 | WARNING  | temple-seals | handle_message:284 | DM performed hard reset of all temple puzzles
+2026-12-11 15:32:48 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 15:32:49 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 15:32:49 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58798 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 15:32:49 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:32:49 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 15:32:51 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58812 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 15:32:51 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 15:32:51 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 15:33:01 | WARNING  | temple-seals | handle_message:284 | DM performed hard reset of all temple puzzles
+2026-12-11 19:49:02 | INFO     | temple-seals | handle_message:204 | Player 'Adventurer' consumed 1 action (1 remaining)
+2026-12-11 19:49:05 | INFO     | temple-seals | handle_message:204 | Player 'Adventurer' consumed 1 action (0 remaining)
+2026-12-11 19:49:17 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 19:49:19 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36288 - "WebSocket /ws/temple?player=mark" [accepted]
+2026-12-11 19:49:19 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 19:49:19 | INFO     | temple-seals | connect:107 | Client connected: player='mark' (active=2)
+2026-12-11 19:49:19 | INFO     | temple-seals | connect:115 | Initialized action pool for 'mark': 2 actions
+2026-12-11 19:49:21 | INFO     | temple-seals | handle_message:204 | Player 'mark' consumed 1 action (1 remaining)
+2026-12-11 19:49:24 | INFO     | temple-seals | handle_message:204 | Player 'mark' consumed 1 action (0 remaining)
+2026-12-11 19:50:04 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='mark' (active=1)
+2026-12-11 19:50:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60884 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 19:50:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 19:50:06 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 19:55:38 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 19:55:39 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 19:55:40 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56230 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 19:55:40 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 19:55:40 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 19:56:09 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 19:56:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34056 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 19:56:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 19:56:13 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 19:57:26 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 19:57:26 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58926 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 19:57:26 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 19:57:26 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 20:01:23 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 20:01:24 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48598 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 20:01:24 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:01:24 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 20:01:33 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 20:01:34 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40152 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:01:34 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:01:34 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 20:01:49 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 20:01:50 | INFO     | uvicorn.error | send:447 | 127.0.0.1:57094 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:01:50 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:01:50 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 20:06:26 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 20:06:29 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45840 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:06:29 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:06:29 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 20:06:41 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 20:06:43 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49112 - "WebSocket /ws/temple?player=fm" [accepted]
+2026-12-11 20:06:43 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:06:43 | INFO     | temple-seals | connect:107 | Client connected: player='fm' (active=1)
+2026-12-11 20:06:43 | INFO     | temple-seals | connect:115 | Initialized action pool for 'fm': 2 actions
+2026-12-11 20:07:19 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='fm' (active=0)
+2026-12-11 20:07:21 | INFO     | uvicorn.error | send:447 | 127.0.0.1:48394 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:07:21 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:07:21 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 20:08:23 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 20:08:24 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49084 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 20:08:24 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:08:24 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 20:08:43 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 20:08:45 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55372 - "WebSocket /ws/temple?player=DM" [accepted]
+2026-12-11 20:08:45 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:08:45 | INFO     | temple-seals | connect:107 | Client connected: player='DM' (active=1)
+2026-12-11 20:26:23 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='DM' (active=0)
+2026-12-11 20:26:29 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45702 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:26:29 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:26:29 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 20:26:30 | WARNING  | temple-seals | handle_message:284 | DM performed hard reset of all temple puzzles
+2026-12-11 20:40:53 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 20:40:55 | INFO     | uvicorn.error | send:447 | 127.0.0.1:47626 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:40:55 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:40:55 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 20:41:36 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 20:41:38 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51674 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:41:38 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:41:38 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 20:41:54 | INFO     | temple-seals | handle_message:273 | DM set action limit to 4
+2026-12-11 20:45:26 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 20:45:26 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49034 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 20:45:26 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:45:26 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 20:45:27 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 20:45:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:49048 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 20:45:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:45:27 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 20:47:03 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 20:47:03 | INFO     | uvicorn.error | send:447 | 127.0.0.1:36484 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 20:47:03 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:47:03 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 20:50:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34106 - "WebSocket /ws/temple?player=ddm" [accepted]
+2026-12-11 20:50:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:50:13 | INFO     | temple-seals | connect:107 | Client connected: player='ddm' (active=2)
+2026-12-11 20:50:13 | INFO     | temple-seals | connect:115 | Initialized action pool for 'ddm': 4 actions
+2026-12-11 20:50:13 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='ddm' (active=1)
+2026-12-11 20:50:15 | INFO     | uvicorn.error | send:447 | 127.0.0.1:41356 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:50:15 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:50:15 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 20:51:41 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 20:51:42 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52282 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:51:42 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:51:42 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=2)
+2026-12-11 20:52:59 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-11 20:52:59 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 20:52:59 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 20:52:59 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-11 20:52:59 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-11 20:52:59 | INFO     | uvicorn.error | _serve:113 | Finished server process [356156]
+2026-12-11 20:53:01 | INFO     | temple-seals | run:390 | Starting temple-seals on 0.0.0.0:5050
+2026-12-11 20:53:01 | INFO     | uvicorn.error | _serve:103 | Started server process [373939]
+2026-12-11 20:53:01 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-11 20:53:01 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-11 20:53:01 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-11 20:53:01 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52904 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 20:53:01 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:53:01 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 20:53:02 | INFO     | uvicorn.error | send:447 | 127.0.0.1:52916 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 20:53:02 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 20:53:02 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=2)
+2026-12-11 20:53:02 | INFO     | temple-seals | connect:115 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-11 20:54:06 | INFO     | temple-seals | handle_message:286 | DM advanced to Turn 2; reset all player actions
+2026-12-11 21:04:32 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=1)
+2026-12-11 21:15:43 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 21:15:45 | INFO     | uvicorn.error | send:447 | 127.0.0.1:46018 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 21:15:45 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 21:15:45 | INFO     | temple-seals | connect:107 | Client connected: player='dm' (active=1)
+2026-12-11 21:22:16 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='dm' (active=0)
+2026-12-11 21:22:16 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58866 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 21:22:16 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 21:22:16 | INFO     | temple-seals | connect:107 | Client connected: player='Adventurer' (active=1)
+2026-12-11 21:52:23 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-11 21:52:23 | INFO     | temple-seals | disconnect:126 | Client disconnected: player='Adventurer' (active=0)
+2026-12-11 21:52:23 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-11 21:52:23 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-11 21:52:23 | INFO     | uvicorn.error | _serve:113 | Finished server process [373939]
+2026-12-11 21:52:25 | INFO     | temple-seals | run:388 | Starting temple-seals on 0.0.0.0:5050
+2026-12-11 21:52:25 | INFO     | uvicorn.error | _serve:103 | Started server process [384552]
+2026-12-11 21:52:25 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-11 21:52:25 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-11 21:52:25 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-11 21:52:25 | INFO     | uvicorn.error | send:447 | 127.0.0.1:54186 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 21:52:25 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 21:52:25 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-11 21:52:25 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-11 21:52:40 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56456 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 21:52:40 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 21:52:40 | INFO     | temple-seals | connect:105 | Client connected: player='dm' (active=2)
+2026-12-11 21:52:40 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='dm' (active=1)
+2026-12-11 21:52:42 | INFO     | uvicorn.error | send:447 | 127.0.0.1:56458 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 21:52:42 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 21:52:42 | INFO     | temple-seals | connect:105 | Client connected: player='dm' (active=2)
+2026-12-11 21:52:42 | INFO     | temple-seals | handle_message:178 | Seeded initial Watcher grid from player='dm'
+2026-12-11 21:52:42 | INFO     | temple-seals | handle_message:189 | Seeded initial Sentinel grid from player='dm'
+2026-12-11 21:53:47 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-11 21:53:47 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 21:53:47 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='dm' (active=0)
+2026-12-11 21:53:47 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-11 21:53:47 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-11 21:53:47 | INFO     | uvicorn.error | _serve:113 | Finished server process [384552]
+2026-12-11 22:08:01 | INFO     | temple-seals | run:373 | Starting temple-seals on 0.0.0.0:5050
+2026-12-11 22:08:01 | INFO     | uvicorn.error | _serve:103 | Started server process [387608]
+2026-12-11 22:08:01 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-11 22:08:01 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-11 22:08:01 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-11 22:08:02 | INFO     | uvicorn.error | send:447 | 127.0.0.1:40242 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 22:08:02 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 22:08:02 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-11 22:08:02 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-11 22:08:06 | INFO     | uvicorn.error | send:447 | 127.0.0.1:51252 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 22:08:06 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 22:08:06 | INFO     | temple-seals | connect:105 | Client connected: player='dm' (active=2)
+2026-12-11 22:08:06 | INFO     | temple-seals | handle_message:172 | Seeded initial Watcher grid from player='dm'
+2026-12-11 22:08:06 | INFO     | temple-seals | handle_message:183 | Seeded initial Sentinel grid from player='dm'
+2026-12-11 22:12:57 | INFO     | uvicorn.error | shutdown:282 | Shutting down
+2026-12-11 22:12:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-11 22:12:57 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='dm' (active=0)
+2026-12-11 22:12:57 | INFO     | uvicorn.error | shutdown:67 | Waiting for application shutdown.
+2026-12-11 22:12:57 | INFO     | uvicorn.error | shutdown:76 | Application shutdown complete.
+2026-12-11 22:12:57 | INFO     | uvicorn.error | _serve:113 | Finished server process [387608]
+2026-12-11 22:34:19 | INFO     | temple-seals | run:373 | Starting temple-seals on 0.0.0.0:5050
+2026-12-11 22:34:19 | INFO     | uvicorn.error | _serve:103 | Started server process [391184]
+2026-12-11 22:34:19 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-11 22:34:19 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-11 22:34:19 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-11 22:34:20 | INFO     | uvicorn.error | send:447 | 127.0.0.1:32938 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 22:34:20 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 22:34:20 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-11 22:34:20 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-11 22:34:24 | INFO     | uvicorn.error | send:447 | 127.0.0.1:55608 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 22:34:24 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 22:34:24 | INFO     | temple-seals | connect:105 | Client connected: player='dm' (active=2)
+2026-12-11 22:34:24 | INFO     | temple-seals | handle_message:172 | Seeded initial Watcher grid from player='dm'
+2026-12-11 22:34:24 | INFO     | temple-seals | handle_message:183 | Seeded initial Sentinel grid from player='dm'
+2026-12-11 22:34:33 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='dm' (active=1)
+2026-12-11 22:34:39 | INFO     | uvicorn.error | send:447 | 127.0.0.1:34508 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-11 22:34:39 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 22:34:39 | INFO     | temple-seals | connect:105 | Client connected: player='dm' (active=2)
+2026-12-11 22:39:30 | INFO     | temple-seals | handle_message:250 | Defenses updated by 'dm': warden_gate_dropped=True warden_gate_outcome='GATE DROPPING (1 round to close). Dampers clear — clean hydraulic descent.' sentinel_sealed=False cataclysm_triggered=False
+2026-12-11 22:48:43 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='dm' (active=1)
+2026-12-11 22:48:43 | INFO     | uvicorn.error | send:447 | 127.0.0.1:45862 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-11 22:48:43 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-11 22:48:43 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-11 22:48:43 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_WATCHER_IF_EMPTY' from player='Adventurer'
+2026-12-11 22:48:43 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_SENTINEL_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:24:53 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-12 06:24:53 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=0)
+2026-12-12 06:27:22 | INFO     | temple-seals | run:373 | Starting temple-seals on 0.0.0.0:5050
+2026-12-12 06:27:22 | INFO     | uvicorn.error | _serve:103 | Started server process [12397]
+2026-12-12 06:27:22 | INFO     | uvicorn.error | startup:48 | Waiting for application startup.
+2026-12-12 06:27:22 | INFO     | uvicorn.error | startup:62 | Application startup complete.
+2026-12-12 06:27:22 | INFO     | uvicorn.error | _log_started_message:234 | Uvicorn running on http://0.0.0.0:5050 (Press CTRL+C to quit)
+2026-12-12 06:27:25 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50594 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-12 06:27:25 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-12 06:27:25 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=1)
+2026-12-12 06:27:25 | INFO     | temple-seals | connect:113 | Initialized action pool for 'Adventurer': 2 actions
+2026-12-12 06:27:25 | INFO     | temple-seals | handle_message:172 | Seeded initial Watcher grid from player='Adventurer'
+2026-12-12 06:27:25 | INFO     | temple-seals | handle_message:183 | Seeded initial Sentinel grid from player='Adventurer'
+2026-12-12 06:27:25 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_WATCHER_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:27:25 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_SENTINEL_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:27:25 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_SENTINEL_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:27:27 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50604 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-12 06:27:27 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-12 06:27:27 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-12 06:27:27 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_WATCHER_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:27:27 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_SENTINEL_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:27:32 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-12 06:27:34 | INFO     | uvicorn.error | send:447 | 127.0.0.1:50618 - "WebSocket /ws/temple?player=dm" [accepted]
+2026-12-12 06:27:34 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-12 06:27:34 | INFO     | temple-seals | connect:105 | Client connected: player='dm' (active=2)
+2026-12-12 06:44:02 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='dm' (active=1)
+2026-12-12 06:44:03 | INFO     | uvicorn.error | send:447 | 127.0.0.1:60930 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-12 06:44:03 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-12 06:44:03 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-12 06:44:03 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_WATCHER_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:44:03 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_SENTINEL_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:44:22 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-12 06:44:23 | INFO     | uvicorn.error | send:447 | 127.0.0.1:58116 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-12 06:44:23 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-12 06:44:23 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-12 06:44:23 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_WATCHER_IF_EMPTY' from player='Adventurer'
+2026-12-12 06:44:23 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_SENTINEL_IF_EMPTY' from player='Adventurer'
+2026-12-12 07:18:12 | INFO     | temple-seals | disconnect:124 | Client disconnected: player='Adventurer' (active=1)
+2026-12-12 07:18:13 | INFO     | uvicorn.error | send:447 | 127.0.0.1:53282 - "WebSocket /ws/temple?player=Adventurer" [accepted]
+2026-12-12 07:18:13 | INFO     | uvicorn.error | send_response:570 | connection open
+2026-12-12 07:18:13 | INFO     | temple-seals | connect:105 | Client connected: player='Adventurer' (active=2)
+2026-12-12 07:18:13 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_WATCHER_IF_EMPTY' from player='Adventurer'
+2026-12-12 07:18:13 | WARNING  | temple-seals | handle_message:289 | Unhandled or unauthorized message 'INIT_SENTINEL_IF_EMPTY' from player='Adventurer'

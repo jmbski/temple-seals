@@ -1,0 +1,149 @@
+<!-- <div class="hud-bar">
+    <span
+        >Player: <strong>{{ sync.playerName() }}</strong></span
+    >
+    <span
+        >Turn: <strong>{{ sync.state().turnNumber }}</strong></span
+    >
+
+    @if (!sync.isDm()) {
+        <span class="action-pill" [class.empty]="sync.remainingActions() === 0">
+            Actions Left: {{ sync.remainingActions() }} / {{ sync.state().actionsPerTurn }}
+        </span>
+    }
+
+    @if (sync.lastAlert()) {
+        <span class="alert-banner">{{ sync.lastAlert() }}</span>
+    }
+</div>
+
+@if (sync.isDm()) {
+    <div class="dm-toolbar">
+        <strong>DM Controls:</strong>
+        <button (click)="sync.dmAdvanceTurn()">Next Turn (Reset All Actions)</button>
+        <button (click)="sync.dmSetActionLimit(1)">1 Action/Turn</button>
+        <button (click)="sync.dmSetActionLimit(2)">2 Actions/Turn</button>
+        <button class="danger" (click)="sync.dmResetAll()">Hard Reset All Puzzles</button>
+
+        <div class="player-roster">
+            @for (entry of sync.state().playerActions | keyvalue; track entry.key) {
+                <span>{{ entry.key }}: {{ entry.value }}</span>
+            }
+        </div>
+    </div>
+}
+<div class="audio-controls">
+  <button (click)="sound.toggleMute()">
+    {{ sound.muted() ? '🔇 Unmute' : '🔊 SFX On' }}
+  </button>
+  <input
+    type="range"
+    min="0"
+    max="1"
+    step="0.05"
+    [value]="sound.volume()"
+    (input)="sound.setVolume(+$any($event.target).value)"
+    [disabled]="sound.muted()"
+  />
+</div> -->
+
+<p-toast position="top-right" />
+<app-user-toolbar></app-user-toolbar>
+<div class="shell">
+    <header class="top-bar">
+        <h1>Temple of the Three Seals</h1>
+
+        <nav class="tabs">
+            <!-- 1. Watcher -->
+            <p-button
+                class="tab"
+                [class.pulse-up]="telemetry.pulse().watcher === 'up'"
+                [class.pulse-down]="telemetry.pulse().watcher === 'down'"
+                [fluid]="true"
+                [outlined]="activeTab() !== 'watcher'"
+                (onClick)="selectTab('watcher')"
+            >
+                <span class="tab-name">1. Watcher</span>
+                <span class="tab-stats">
+                    <p-tag
+                        icon="pi pi-sun"
+                        severity="info"
+                        [value]="telemetry.watcherLit() + '/' + telemetry.watcherTotal()"
+                    />
+                </span>
+            </p-button>
+
+            <!-- 2. Warden -->
+            <p-button
+                class="tab"
+                [class.pulse-up]="telemetry.pulse().warden === 'up'"
+                [class.pulse-down]="telemetry.pulse().warden === 'down'"
+                [fluid]="true"
+                [outlined]="activeTab() !== 'warden'"
+                (onClick)="selectTab('warden')"
+            >
+                <span class="tab-name">2. Warden</span>
+                <span class="tab-stats">
+                    <p-tag
+                        icon="pi pi-compass"
+                        severity="info"
+                        [value]="telemetry.wardenAligned() + '/' + telemetry.wardenTotal"
+                    />
+                    <p-tag
+                        [icon]="telemetry.wardenDamperCollisions() > 0 ? 'pi pi-exclamation-triangle' : 'pi pi-check-circle'"
+                        [severity]="telemetry.wardenDamperCollisions() > 0 ? 'danger' : 'success'"
+                        value="Pins"
+                    />
+                </span>
+            </p-button>
+
+            <!-- 3. Sentinel -->
+            <p-button
+                class="tab"
+                [class.pulse-up]="telemetry.pulse().sentinel === 'up'"
+                [class.pulse-down]="telemetry.pulse().sentinel === 'down'"
+                [fluid]="true"
+                [outlined]="activeTab() !== 'sentinel'"
+                (onClick)="selectTab('sentinel')"
+            >
+                <span class="tab-name">3. Sentinel</span>
+                <span class="tab-stats">
+                    <p-tag
+                        icon="pi pi-bolt"
+                        severity="info"
+                        [value]="telemetry.sentinelOutputs() + '/' + telemetry.sentinelOutputsTotal"
+                    />
+                    <p-tag
+                        icon="pi pi-shield"
+                        severity="secondary"
+                        [value]="telemetry.sentinelShunts() + '/' + telemetry.sentinelShuntsTotal()"
+                    />
+                </span>
+            </p-button>
+
+            <!-- 4. War room -->
+            <p-button
+                class="tab"
+                [fluid]="true"
+                [outlined]="activeTab() !== 'war-room'"
+                (onClick)="selectTab('war-room')"
+            >
+                <span class="tab-name">4. War-Room ⚔️</span>
+                <span class="tab-stats">
+                    <p-tag
+                        icon="pi pi-flag"
+                        severity="warn"
+                        [value]="telemetry.defensesDeployed() + '/' + telemetry.defensesTotal"
+                    />
+                </span>
+            </p-button>
+        </nav>
+    </header>
+
+    <main class="workspace">
+        <app-watcher [hidden]="activeTab() !== 'watcher'" />
+        <app-warden [hidden]="activeTab() !== 'warden'" />
+        <app-sentinel [hidden]="activeTab() !== 'sentinel'" />
+        <app-war-room [hidden]="activeTab() !== 'war-room'" />
+    </main>
+</div>
