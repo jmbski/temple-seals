@@ -36,11 +36,6 @@
   padding: 1rem;
 }
 
-.system-card.diverted {
-  border-color: #f59e0b;
-  opacity: 0.8;
-}
-
 .sentinel-card {
   border-color: #38bdf8;
 }
@@ -94,17 +89,6 @@
   color: #f8fafc;
   background: #172554;
   border-left-color: #38bdf8;
-}
-
-.diverted-notice {
-  background: #451a03;
-  border: 1px dashed #f59e0b;
-  color: #fde68a;
-  padding: 0.75rem;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  font-weight: bold;
-  text-align: center;
 }
 
 .hazard-box {

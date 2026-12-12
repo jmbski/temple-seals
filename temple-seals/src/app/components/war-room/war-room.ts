@@ -1,5 +1,12 @@
 import { Component, computed, inject } from '@angular/core';
-import { DefenseDeploymentState, SENTINEL_OUTPUT_IDS, SENTINEL_OUTPUTS, SentinelOutputId } from '@app/models';
+import {
+    DefenseDeploymentState,
+    SENTINEL_OUTPUT_IDS,
+    SENTINEL_OUTPUTS,
+    SentinelOutputId,
+    WATCHER_RECEPTORS,
+    WATCHER_RECEPTOR_IDS,
+} from '@app/models';
 import { PuzzleTelemetryService, TempleSyncService } from '@app/services';
 import { Button } from '@openng/optimus-ui/button';
 
@@ -14,9 +21,20 @@ export class WarRoomComponent {
     readonly sync = inject(TempleSyncService);
     private readonly telemetry = inject(PuzzleTelemetryService);
 
-    // --- Watcher (receptors lit) ---
+    // --- Watcher ---
+    /** LEGACY = incremental tiers by lit count; TACTICAL = one distinct subsystem per receptor. */
+    readonly watcherLayout = this.telemetry.watcherLayout;
+    readonly watcherOverloaded = this.telemetry.watcherOverloaded;
+    readonly activeWatcherReceptors = this.telemetry.activeWatcherReceptors;
+    readonly watcherReceptors = WATCHER_RECEPTOR_IDS.map((id) => WATCHER_RECEPTORS[id]);
+    /** Effective lit count (0 while overloaded); drives the LEGACY tier list. */
     readonly watcherTier = this.telemetry.watcherLit;
     readonly watcherMax = this.telemetry.watcherTotal;
+    readonly watcherBadge = computed(() =>
+        this.watcherLayout() === 'TACTICAL'
+            ? `${this.activeWatcherReceptors().size} / ${WATCHER_RECEPTOR_IDS.length} online`
+            : `Tier ${this.watcherTier()} / ${this.watcherMax()}`,
+    );
 
     // --- Warden (azimuth glyphs aligned + damper pin overlaps) ---
     readonly wardenTier = this.telemetry.wardenAligned;

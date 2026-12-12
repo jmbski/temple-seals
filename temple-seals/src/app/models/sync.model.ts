@@ -2,18 +2,18 @@ import {
     GridCell,
     RingState,
     SentinelCell,
-    PowerDiversionState,
     DefenseDeploymentState,
 } from './puzzle.model';
 
 export interface TempleSyncState {
     watcherGrid: GridCell[][] | null;
+    /** True while a beam strikes an unstable resonance crystal (all Watcher receptors offline). */
+    arrayOverloaded: boolean;
     wardenRings: RingState;
     sentinelGrid: SentinelCell[][] | null;
     actionsPerTurn: number;
     playerActions: Record<string, number>;
     turnNumber: number;
-    powerDiverted: PowerDiversionState;
     defenses: DefenseDeploymentState;
 }
 

@@ -59,10 +59,6 @@
             }
           </span>
 
-          <!-- @if (tile.distanceFromSource !== null && tile.kind !== 'SOURCE' && tile.kind !== 'TRACK_EMPTY') {
-            <span class="hop-badge">{{ tile.distanceFromSource }}/{{ MAX_CONDUIT_RANGE }}</span>
-          } -->
-
           @if (tile.kind !== 'TRACK_EMPTY') {
             <svg class="conduit-svg" viewBox="0 0 100 100">
               @if (tile.kind === 'CONDUIT_BLOCK') {

@@ -1,11 +1,14 @@
-import { GridCell, SentinelCellDef } from '@app/models';
+import { GridCell, SentinelCellDef, WatcherReceptorId } from '@app/models';
 
 // ---------------------------------------------------------------------------
 // Watcher (mirror grid)
 // ---------------------------------------------------------------------------
 export const WATCHER_GRID_SIZE = 5;
 export const WATCHER_CELL_PX = 100;
+/** Max bounces for the LEGACY layout. */
 export const WATCHER_MAX_DEPTH = 20;
+/** Max bounces for the TACTICAL layout (splitters fire once per pass, so beams stay short). */
+export const WATCHER_TACTICAL_MAX_DEPTH = 10;
 /** Half-length of a mirror line in px. */
 export const WATCHER_MIRROR_HALF_LEN = 28;
 /** Hit radius for receptors, splitters and emitters. */
@@ -19,8 +22,19 @@ export const WATCHER_DRAG_IDLE_MS = 75;
 /** Minimum gap between mid-drag broadcasts. */
 export const WATCHER_BROADCAST_INTERVAL_MS = 80;
 
+/** Unstable resonance crystal: a beam striking it overloads the whole array. */
+export const hazard = (row: number, col: number): GridCell => ({
+    row,
+    col,
+    type: 'HAZARD',
+});
 // Cell factories: keep layouts below readable.
-export const receptor = (row: number, col: number): GridCell => ({ row, col, type: 'RECEPTOR' });
+export const receptor = (
+    row: number,
+    col: number,
+    receptorId: WatcherReceptorId = 'INCREMENTAL', // default to INCREMENTAL for legacy support
+): GridCell => ({ row, col, type: 'RECEPTOR', receptorId });
+
 export const emitter = (row: number, col: number, emitAngles: number[]): GridCell => ({
     row, col, type: 'EMITTER', emitAngles,
 });
@@ -35,7 +49,7 @@ export const splitter = (
     passThrough = false,
 ): GridCell => ({ row, col, type: 'SPLITTER', splitAngle, passThrough });
 
-/** The original Watcher layout. Any cell not listed is EMPTY. */
+/** The original (LEGACY) Watcher layout. Any cell not listed is EMPTY. */
 export const DEFAULT_WATCHER_CELLS: readonly GridCell[] = [
     // 4 corner receptors
     receptor(0, 0),
@@ -57,6 +71,40 @@ export const DEFAULT_WATCHER_CELLS: readonly GridCell[] = [
     mirror(1, 1, 0),
     mirror(2, 4, 55),
 ];
+
+export const STRATEGIC_WATCHER_CELLS: readonly GridCell[] = [
+    // 4 Distinct Tactical Receptors
+    receptor(0, 0, 'TRUESIGHT_ARRAY'),
+    receptor(0, 4, 'BALLISTA_LINK'),
+    receptor(4, 0, 'COUNTER_BATTERY'),
+    receptor(4, 4, 'EARLY_WARNING'),
+
+    // Single West-Center Emitter firing East (0°)
+    emitter(2, 0, [0]),
+
+    // Two 45° Prisms (clean orthogonal/diagonal geometry, no pass-through clutter)
+    splitter(2, 2, 45, false),
+    splitter(3, 1, 45, false),
+
+    // Obstacles gating the upper-left and lower-left branches
+    blocked(1, 1),
+    blocked(3, 2),
+
+    // Unstable Resonance Crystals (hitting one trips/suppresses the array)
+    hazard(0, 2),
+    hazard(2, 4),
+
+    // Three Precision Mirrors (initially misaligned)
+    mirror(1, 3, 20),
+    mirror(3, 3, 160),
+    mirror(4, 2, 75),
+];
+
+/**
+ * Layout the Watcher seeds on a fresh/reset board. Swap to DEFAULT_WATCHER_CELLS to fall back to
+ * the original (LEGACY, incremental receptors) puzzle; the layout is auto-detected from the grid.
+ */
+export const ACTIVE_WATCHER_CELLS: readonly GridCell[] = STRATEGIC_WATCHER_CELLS;
 
 // ---------------------------------------------------------------------------
 // Sentinel (conduit grid)

@@ -21,7 +21,7 @@ export const EmitterDirs: Record<DirName, EmitterDirection> = {
     SE: { dirRow: 1, dirCol: 1 },
 };
 export type MirrorOrientation = OrientLeft | OrientRight | OrientNone;
-export type GridCellType = 'EMPTY' | 'EMITTER' | 'SPLITTER' | 'MIRROR' | 'RECEPTOR' | 'BLOCKED';
+export type GridCellType = 'EMPTY' | 'EMITTER' | 'SPLITTER' | 'MIRROR' | 'RECEPTOR' | 'BLOCKED' | 'HAZARD';
 export interface Vec2 {
     x: number;
     y: number;
@@ -30,6 +30,70 @@ export interface Vec2 {
 export function vecDist(a: Vec2, b: Vec2): number {
     return Math.sqrt(Math.pow(b.x - a.x, 2) + Math.pow(b.y - a.y, 2));
 }
+
+export type WatcherReceptorId =
+  | 'TRUESIGHT_ARRAY'
+  | 'BALLISTA_LINK'
+  | 'COUNTER_BATTERY'
+  | 'EARLY_WARNING'
+  | 'INCREMENTAL'; // INCREMENTAL represents the original legacy receptor that just incremented the 'lit' count for the war room
+
+/** The four distinct tactical receptors (everything except the legacy INCREMENTAL one). */
+export type TacticalReceptorId = Exclude<WatcherReceptorId, 'INCREMENTAL'>;
+
+export interface WatcherReceptorDef {
+    id: TacticalReceptorId;
+    /** Short label printed under the receptor on the puzzle board. */
+    tileLabel: string;
+    /** Name of the battlefield subsystem this receptor drives in the war-room. */
+    label: string;
+    /** What the subsystem does while the receptor is lit and the array is not overloaded. */
+    description: string;
+}
+
+/** Single source of truth for what each tactical Watcher receptor controls (board + war-room). */
+export const WATCHER_RECEPTORS: Record<TacticalReceptorId, WatcherReceptorDef> = {
+    TRUESIGHT_ARRAY: {
+        id: 'TRUESIGHT_ARRAY',
+        tileLabel: 'TRUESIGHT',
+        label: 'Astral Floodlights',
+        description: 'Strips magical darkness, fog and invisibility across the canyon floor.',
+    },
+    BALLISTA_LINK: {
+        id: 'BALLISTA_LINK',
+        tileLabel: 'BALLISTAE',
+        label: 'Ballista Telemetry',
+        description: 'Links cliffside ballistae and mortars for automated end-of-round volley fire.',
+    },
+    COUNTER_BATTERY: {
+        id: 'COUNTER_BATTERY',
+        tileLabel: 'COUNTER-BATTERY',
+        label: 'Arcane Counter-Battery',
+        description: 'Precision-targets Twisted siege beasts and dark thaumaturges.',
+    },
+    EARLY_WARNING: {
+        id: 'EARLY_WARNING',
+        tileLabel: 'RANGEFINDER',
+        label: 'Vanguard Rangefinder',
+        description: "Reveals exact distance and arrival countdown for Edrik Vane's scouts and Twisted outriders.",
+    },
+};
+
+export const WATCHER_RECEPTOR_IDS = Object.keys(WATCHER_RECEPTORS) as TacticalReceptorId[];
+
+/**
+ * LEGACY: every receptor is INCREMENTAL (or has no id), so only the count of lit receptors matters.
+ * TACTICAL: at least one receptor has a specific id, so each one drives its own subsystem.
+ */
+export type WatcherLayout = 'LEGACY' | 'TACTICAL';
+
+export function detectWatcherLayout(grid: GridCell[][] | null | undefined): WatcherLayout {
+    const tactical = grid
+        ?.flat()
+        .some((c) => c.type === 'RECEPTOR' && !!c.receptorId && c.receptorId !== 'INCREMENTAL');
+    return tactical ? 'TACTICAL' : 'LEGACY';
+}
+
 export interface GridCell {
     row: number;
     col: number;
@@ -42,6 +106,7 @@ export interface GridCell {
     emitAngles?: number[];
     splitAngle?: number;
     passThrough?: boolean;
+    receptorId?: WatcherReceptorId;
 }
 
 export interface RaySegment {
@@ -102,7 +167,6 @@ export class SentinelCell {
     connections: ConduitConnections = { east: false, north: false, south: false, west: false };
     hasGuardian: boolean = false;
     outputId?: SentinelOutputId | null;
-    distanceFromSource?: number | null;
     /** Order in which this tile was energized (0 = first). Null when unpowered. */
     powerOrder?: number | null;
 
@@ -201,11 +265,6 @@ export const SENTINEL_OUTPUTS: Record<SentinelOutputId, SentinelOutputDef> = {
 };
 
 export const SENTINEL_OUTPUT_IDS = Object.keys(SENTINEL_OUTPUTS) as SentinelOutputId[];
-
-export interface PowerDiversionState {
-    fromWatcher: boolean;
-    fromWarden: boolean;
-}
 
 export interface DefenseDeploymentState {
     wardenGateDropped: boolean;

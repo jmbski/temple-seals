@@ -1,5 +1,12 @@
 import { Injectable, computed, effect, inject, signal, untracked } from '@angular/core';
-import { SENTINEL_LIMITS, SENTINEL_OUTPUT_IDS, SentinelOutputId } from '@app/models';
+import {
+    SENTINEL_LIMITS,
+    SENTINEL_OUTPUT_IDS,
+    SentinelOutputId,
+    TacticalReceptorId,
+    WATCHER_RECEPTOR_IDS,
+    detectWatcherLayout,
+} from '@app/models';
 import { SoundEffectId, SoundService } from './sound.service';
 import { TempleSyncService } from './temple-sync.service';
 
@@ -23,6 +30,7 @@ export class PuzzleTelemetryService {
     });
 
     private lastSentinel: { conduits: string[]; outputs: SentinelOutputId[] } | null = null;
+    private lastOverloaded = false;
     private lastDefenses: { gate: boolean; sealed: boolean; cataclysm: boolean } | null = null;
     private lastPhase: Partial<Record<PuzzleKey, { signature: string; score: number }>> = {};
     private readonly pulseTimers: Partial<Record<PuzzleKey, ReturnType<typeof setTimeout>[]>> = {};
@@ -33,7 +41,11 @@ export class PuzzleTelemetryService {
             const synced = this.sync.synced();
             const phases: Record<PuzzleKey, { signature: string; score: number }> = {
                 watcher: {
-                    signature: `${this.watcherLit()}`,
+                    // TACTICAL: which receptors are online matters, not just how many
+                    signature:
+                        this.watcherLayout() === 'TACTICAL'
+                            ? [...this.activeWatcherReceptors()].sort().join(',')
+                            : `${this.watcherLit()}`,
                     score: this.watcherLit(),
                 },
                 warden: {
@@ -49,6 +61,7 @@ export class PuzzleTelemetryService {
             const conduits = this.sentinelPoweredConduitKeys();
             const outputs = this.sentinelOnlineOutputs();
             const defenses = this.sync.state().defenses;
+            const overloaded = this.watcherOverloaded();
 
             untracked(() => {
                 // Ignore the first state after (re)connecting; it's a baseline, not a change
@@ -56,11 +69,15 @@ export class PuzzleTelemetryService {
                     this.lastPhase = {};
                     this.lastSentinel = null;
                     this.lastDefenses = null;
+                    this.lastOverloaded = overloaded;
                     return;
                 }
 
                 const outputsChanged = this.playSentinelSounds(conduits, outputs);
                 this.playDefenseSounds(defenses);
+
+                if (overloaded && !this.lastOverloaded) this.sound.play('arrayOverload');
+                this.lastOverloaded = overloaded;
 
                 for (const key of Object.keys(phases) as PuzzleKey[]) {
                     const previous = this.lastPhase[key];
@@ -146,9 +163,36 @@ export class PuzzleTelemetryService {
         return total || 4;
     });
 
-    readonly watcherLit = computed(() => {
-        const grid = this.sync.state().watcherGrid;
-        return grid?.flat().filter((cell) => cell.type === 'RECEPTOR' && cell.lit).length ?? 0;
+    /** LEGACY (incremental tiers) or TACTICAL (distinct receptors), detected from the synced grid. */
+    readonly watcherLayout = computed(() => detectWatcherLayout(this.sync.state().watcherGrid));
+
+    /** A beam is striking an unstable resonance crystal: every receptor output is offline. */
+    readonly watcherOverloaded = computed(() => this.sync.state().arrayOverloaded);
+
+    /** Receptors whose beam reaches them, regardless of overload. */
+    private readonly watcherReceptorsLit = computed(
+        () =>
+            this.sync.state().watcherGrid?.flat().filter((cell) => cell.type === 'RECEPTOR' && cell.lit) ??
+            [],
+    );
+
+    /** Effective lit count: zero while the array is overloaded. */
+    readonly watcherLit = computed(() =>
+        this.watcherOverloaded() ? 0 : this.watcherReceptorsLit().length,
+    );
+
+    /** Receptors lit by the beam, even if overload is currently suppressing them. */
+    readonly watcherLitRaw = computed(() => this.watcherReceptorsLit().length);
+
+    /** TACTICAL receptors currently driving their subsystem; empty while overloaded. */
+    readonly activeWatcherReceptors = computed<Set<TacticalReceptorId>>(() => {
+        const active = new Set<TacticalReceptorId>();
+        if (this.watcherLayout() !== 'TACTICAL' || this.watcherOverloaded()) return active;
+        for (const cell of this.watcherReceptorsLit()) {
+            const id = cell.receptorId as TacticalReceptorId | undefined;
+            if (id && WATCHER_RECEPTOR_IDS.includes(id)) active.add(id);
+        }
+        return active;
     });
 
     // --- Warden: azimuth glyphs aligned + damper pin overlaps ---

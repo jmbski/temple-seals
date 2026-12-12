@@ -6,7 +6,6 @@ import {
     SentinelCell,
     ServerEnvelope,
     TempleSyncState,
-    PowerDiversionState,
     DefenseDeploymentState,
     getDefaultRingState,
 } from '@app/models';
@@ -29,6 +28,7 @@ export class TempleSyncService {
 
     readonly state = signal<TempleSyncState>({
         watcherGrid: null,
+        arrayOverloaded: false,
         wardenRings: getDefaultRingState(),
         sentinelGrid: null,
         actionsPerTurn: 2,
@@ -40,7 +40,6 @@ export class TempleSyncService {
             wardenGateDropped: false,
             wardenGateOutcome: null,
         },
-        powerDiverted: { fromWarden: false, fromWatcher: false },
     });
 
     readonly remainingActions = computed(() => {
@@ -144,12 +143,12 @@ export class TempleSyncService {
         return true;
     }
 
-    initWatcherIfEmpty(grid: GridCell[][]): void {
-        this.send({ type: 'INIT_WATCHER_IF_EMPTY', grid });
+    initWatcherIfEmpty(grid: GridCell[][], arrayOverloaded = false): void {
+        this.send({ type: 'INIT_WATCHER_IF_EMPTY', grid, arrayOverloaded });
     }
 
-    syncWatcher(grid: GridCell[][]): void {
-        this.send({ type: 'UPDATE_WATCHER', grid });
+    syncWatcher(grid: GridCell[][], arrayOverloaded = false): void {
+        this.send({ type: 'UPDATE_WATCHER', grid, arrayOverloaded });
     }
 
     syncWarden(rings: RingState): void {
@@ -162,10 +161,6 @@ export class TempleSyncService {
 
     syncSentinel(grid: SentinelCell[][]): void {
         this.send({ type: 'UPDATE_SENTINEL', grid });
-    }
-
-    syncPowerDiversion(powerDiverted: PowerDiversionState): void {
-        this.send({ type: 'UPDATE_POWER_DIVERSION', power_diverted: powerDiverted });
     }
 
     syncDefenses(defenses: DefenseDeploymentState): void {

@@ -10,7 +10,7 @@ import {
     untracked,
 } from '@angular/core';
 import {
-    DEFAULT_WATCHER_CELLS,
+    ACTIVE_WATCHER_CELLS,
     WATCHER_ANGLE_STEP,
     WATCHER_BROADCAST_INTERVAL_MS,
     WATCHER_CELL_PX,
@@ -20,9 +20,10 @@ import {
     WATCHER_MAX_DEPTH,
     WATCHER_MIRROR_HALF_LEN,
     WATCHER_OBJECT_RADIUS,
+    WATCHER_TACTICAL_MAX_DEPTH,
 } from '@app/consts';
-import { GridCell, RaySegment, Vec2 } from '@app/models';
-import { TempleSyncService, SoundService } from '@app/services';
+import { GridCell, RaySegment, Vec2, WATCHER_RECEPTORS, detectWatcherLayout } from '@app/models';
+import { TempleSyncService, SoundService, PuzzleTelemetryService } from '@app/services';
 import { Button } from '@openng/optimus-ui/button';
 
 /**
@@ -100,13 +101,21 @@ export class WatcherComponent implements OnInit, OnDestroy {
     @ViewChild('gridCanvas', { static: true }) canvasRef!: ElementRef<HTMLCanvasElement>;
     readonly sound = inject(SoundService);
 
-    private readonly MAX_DEPTH = WATCHER_MAX_DEPTH;
+    /** Bounce limit for the current trace; depends on the grid's layout (LEGACY vs TACTICAL). */
+    private maxDepth = WATCHER_MAX_DEPTH;
+    /** TACTICAL only: each splitter fires at most once per raycast pass. */
+    private singleSplit = false;
+    private triggeredSplitters = new Set<GridCell>();
+    /** True when the live (possibly mid-drag) trace strikes an unstable resonance crystal. */
+    private overloadedLive = false;
+    private pulseFrame: number | null = null;
     private readonly MIRROR_HALF_LEN = WATCHER_MIRROR_HALF_LEN;
     private readonly OBJECT_RADIUS = WATCHER_OBJECT_RADIUS;
     private readonly ANGLE_STEP = WATCHER_ANGLE_STEP;
     private readonly DRAG_THRESHOLD_PX = WATCHER_DRAG_THRESHOLD_PX;
     private readonly DRAG_IDLE_MS = WATCHER_DRAG_IDLE_MS;
     readonly sync = inject(TempleSyncService);
+    readonly telemetry = inject(PuzzleTelemetryService);
     private lastSyncTimestamp = 0;
     private activeMirror: GridCell | null = null;
     private pointerStart: Vec2 | null = null;
@@ -122,10 +131,11 @@ export class WatcherComponent implements OnInit, OnDestroy {
     readonly BOARD_PX = WATCHER_GRID_SIZE * WATCHER_CELL_PX;
     grid: GridCell[][] = [];
     /** Official tally: only updated when a move is committed (not mid-drag). */
-    litCount = signal(0);
     receptorTotal = signal(0);
     /** Receptors ("row,col") counted by the last committed move. */
     private committedLit = new Set<string>();
+    /** Hazards ("row,col") struck as of the last committed move; non-empty means overloaded. */
+    private committedHazards = new Set<string>();
     private raySegments: RaySegment[] = [];
 
     constructor() {
@@ -157,13 +167,14 @@ export class WatcherComponent implements OnInit, OnDestroy {
     private loadRemoteGrid(remoteGrid: GridCell[][]): void {
         this.grid = structuredClone(remoteGrid);
         this.committedLit = this.collectLit(this.grid);
+        this.committedHazards = this.collectHazards(this.grid);
         this.recalculateRays(false, false);
-        this.litCount.set(this.committedLit.size);
     }
 
     ngOnDestroy(): void {
         if (this.dragIdleTimer !== null) clearTimeout(this.dragIdleTimer);
         this.sound.stopLoop('mirrorLoop');
+        this.stopPulse();
     }
 
     /** DM-only: restore the Watcher board to its starting layout (other puzzles are untouched). */
@@ -176,14 +187,14 @@ export class WatcherComponent implements OnInit, OnDestroy {
     private seedDefaultGrid(): void {
         this.buildGrid();
         this.recalculateRays(false);
-        this.sync.initWatcherIfEmpty(this.grid);
+        this.sync.initWatcherIfEmpty(this.grid, this.committedHazards.size > 0);
     }
 
     /**
      * Builds the board from a list of cell definitions; anything not listed is EMPTY.
-     * Defaults to the standard layout. Cells are cloned so play never mutates the constants.
+     * Defaults to ACTIVE_WATCHER_CELLS (see consts.ts). Cells are cloned so play never mutates the constants.
      */
-    private buildGrid(cells: readonly GridCell[] = DEFAULT_WATCHER_CELLS): void {
+    private buildGrid(cells: readonly GridCell[] = ACTIVE_WATCHER_CELLS): void {
         this.grid = Array.from({ length: this.SIZE }, (_, row) =>
             Array.from({ length: this.SIZE }, (_, col): GridCell => ({
                 row,
@@ -201,6 +212,12 @@ export class WatcherComponent implements OnInit, OnDestroy {
     private collectLit(grid: GridCell[][]): Set<string> {
         return new Set(
             grid.flat().filter((c) => c.type === 'RECEPTOR' && c.lit).map((c) => `${c.row},${c.col}`),
+        );
+    }
+
+    private collectHazards(grid: GridCell[][]): Set<string> {
+        return new Set(
+            grid.flat().filter((c) => c.type === 'HAZARD' && c.lit).map((c) => `${c.row},${c.col}`),
         );
     }
 
@@ -337,7 +354,7 @@ export class WatcherComponent implements OnInit, OnDestroy {
 
     /**
      * Re-traces every beam and redraws. While a mirror is being dragged the receptors light up
-     * live, but the official tally (litCount + the `lit` flags sent to the server) stays at the
+     * live, but the official tally (the `lit` flags sent to the server) stays at the
      * last committed value until the drag is released.
      * @returns true if any receptor became lit that wasn't lit before this trace.
      */
@@ -345,6 +362,10 @@ export class WatcherComponent implements OnInit, OnDestroy {
         const wasLit = this.collectLit(this.grid);
 
         this.raySegments = [];
+        this.triggeredSplitters.clear();
+        this.overloadedLive = false;
+        this.singleSplit = detectWatcherLayout(this.grid) === 'TACTICAL';
+        this.maxDepth = this.singleSplit ? WATCHER_TACTICAL_MAX_DEPTH : WATCHER_MAX_DEPTH;
         for (const row of this.grid) {
             for (const cell of row) cell.lit = false;
         }
@@ -372,9 +393,10 @@ export class WatcherComponent implements OnInit, OnDestroy {
 
         if (commit) {
             this.committedLit = nowLit;
-            this.litCount.set(nowLit.size);
+            this.committedHazards = this.collectHazards(this.grid);
         }
         this.draw();
+        if (this.overloadedLive) this.startPulse();
 
         if (broadcast) {
             // Mid-drag, other players see the live mirror angle but the committed receptor flags
@@ -384,10 +406,12 @@ export class WatcherComponent implements OnInit, OnDestroy {
                     row.map((c) =>
                         c.type === 'RECEPTOR'
                             ? { ...c, lit: this.committedLit.has(`${c.row},${c.col}`) }
-                            : c,
+                            : c.type === 'HAZARD'
+                                ? { ...c, lit: this.committedHazards.has(`${c.row},${c.col}`) }
+                                : c,
                     ),
                 );
-            this.sync.syncWatcher(payload);
+            this.sync.syncWatcher(payload, this.committedHazards.size > 0);
         }
         return newlyLit;
     }
@@ -466,7 +490,7 @@ export class WatcherComponent implements OnInit, OnDestroy {
         depth: number,
         ignoreCell?: GridCell,
     ): void {
-        if (depth > this.MAX_DEPTH) return;
+        if (depth > this.maxDepth) return;
 
         const boardSize = this.SIZE * this.CELL_PX;
         let closestT = Infinity;
@@ -543,6 +567,13 @@ export class WatcherComponent implements OnInit, OnDestroy {
             return; // Or continue tracing if receptors are translucent crystals
         }
 
+        if (hitCell.type === 'HAZARD') {
+            // Unstable resonance crystal: the beam overloads the whole array
+            hitCell.lit = true;
+            this.overloadedLive = true;
+            return;
+        }
+
         if (hitCell.type === 'MIRROR' && hitCell.mirrorAngle !== undefined) {
             const reflectedDir = reflectBeam(dir, hitCell.mirrorAngle);
             this.traceContinuousRay(hitPoint, reflectedDir, depth + 1, hitCell);
@@ -553,6 +584,12 @@ export class WatcherComponent implements OnInit, OnDestroy {
             // Draw incoming beam straight into the center of the crystal prism
             this.raySegments.pop(); // Replace the edge hitPoint segment added just above
             this.raySegments.push({ x1: origin.x, y1: origin.y, x2: center.x, y2: center.y });
+
+            // A beam re-entering an already-triggered splitter dies here (prevents beam loops)
+            if (this.singleSplit) {
+                if (this.triggeredSplitters.has(hitCell)) return;
+                this.triggeredSplitters.add(hitCell);
+            }
             if (hitCell.passThrough) {
                 this.traceContinuousRay(center, dir, depth + 1, hitCell);
             }
@@ -563,6 +600,52 @@ export class WatcherComponent implements OnInit, OnDestroy {
 
             return;
         }
+    }
+
+    /** Unstable resonance crystal: a dull magenta diamond that pulses red when struck. */
+    private drawHazard(ctx: CanvasRenderingContext2D, cx: number, cy: number, struck: boolean): void {
+        const pulse = struck ? 0.5 + 0.5 * Math.sin(performance.now() / 120) : 0;
+        const r = this.OBJECT_RADIUS;
+        ctx.save();
+        ctx.shadowColor = struck ? '#ef4444' : '#a21caf';
+        ctx.shadowBlur = struck ? 12 + 20 * pulse : 6;
+        ctx.fillStyle = struck
+            ? `rgba(239, 68, 68, ${0.45 + 0.4 * pulse})`
+            : 'rgba(162, 28, 175, 0.35)';
+        ctx.strokeStyle = struck ? '#fca5a5' : '#e879f9';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(cx, cy - r);
+        ctx.lineTo(cx + r * 0.75, cy);
+        ctx.lineTo(cx, cy + r);
+        ctx.lineTo(cx - r * 0.75, cy);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+        ctx.fillStyle = struck ? '#fecaca' : '#e879f9';
+        ctx.font = 'bold 9px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('UNSTABLE', cx, cy + r + 14);
+    }
+
+    /** Keeps the struck-hazard glow animating; stops itself once nothing is overloaded. */
+    private startPulse(): void {
+        if (this.pulseFrame !== null) return;
+        const tick = () => {
+            if (!this.overloadedLive) {
+                this.pulseFrame = null;
+                return;
+            }
+            this.draw();
+            this.pulseFrame = requestAnimationFrame(tick);
+        };
+        this.pulseFrame = requestAnimationFrame(tick);
+    }
+
+    private stopPulse(): void {
+        if (this.pulseFrame !== null) cancelAnimationFrame(this.pulseFrame);
+        this.pulseFrame = null;
     }
 
     private draw(): void {
@@ -589,13 +672,29 @@ export class WatcherComponent implements OnInit, OnDestroy {
                     ctx.fill();
                 }
                 else if (cell.type === 'RECEPTOR') {
-                    ctx.fillStyle = cell.lit ? '#4ade80' : '#334155';
-                    ctx.strokeStyle = '#94a3b8';
+                    // A lit receptor is suppressed (amber, red rim) while the array is overloaded
+                    const suppressed = !!cell.lit && this.overloadedLive;
+                    ctx.fillStyle = suppressed ? '#92400e' : cell.lit ? '#4ade80' : '#334155';
+                    ctx.strokeStyle = suppressed ? '#ef4444' : '#94a3b8';
                     ctx.lineWidth = 2;
                     ctx.beginPath();
                     ctx.arc(cx, cy, 20, 0, Math.PI * 2);
                     ctx.fill();
                     ctx.stroke();
+
+                    const info =
+                        cell.receptorId && cell.receptorId !== 'INCREMENTAL'
+                            ? WATCHER_RECEPTORS[cell.receptorId]
+                            : null;
+                    if (info) {
+                        ctx.fillStyle = cell.lit && !suppressed ? '#86efac' : '#94a3b8';
+                        ctx.font = 'bold 10px sans-serif';
+                        ctx.textAlign = 'center';
+                        ctx.fillText(info.tileLabel, cx, cy + 36);
+                    }
+                }
+                else if (cell.type === 'HAZARD') {
+                    this.drawHazard(ctx, cx, cy, !!cell.lit);
                 }
                 else if (cell.type === 'BLOCKED') {
                     ctx.fillStyle = '#451a03';

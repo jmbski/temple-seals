@@ -153,15 +153,3 @@
   letter-spacing: 0.05em;
 }
 
-.hop-badge {
-  position: absolute;
-  top: 5px;
-  right: 7px;
-  font-size: 0.65rem;
-  font-weight: 700;
-  color: #38bdf8;
-  background: rgba(15, 23, 42, 0.8);
-  padding: 1px 4px;
-  border-radius: 4px;
-  z-index: 2;
-}

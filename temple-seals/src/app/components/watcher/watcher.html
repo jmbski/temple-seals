@@ -5,15 +5,21 @@
   </div>
 
   <div class="controls">
-    <span>Lit Receptors: {{ litCount() }} / {{ receptorTotal() }}</span>
+    <span>Lit Receptors: {{ telemetry.watcherLitRaw() }} / {{ receptorTotal() }}</span>
     @if (sync.isDm()) {
       <p-button label="[DM] Reset Grid" severity="secondary" size="small" (onClick)="reset()" />
     }
   </div>
 
+  @if (sync.state().arrayOverloaded) {
+    <div class="overload-banner">
+      ⚠️ ARRAY OVERLOADED — a beam is striking an unstable resonance crystal. All receptors are offline until it is rotated away.
+    </div>
+  }
+
   <p class="instructions">
     Aim the beam from the emitter into the corner receptors using the mirrors. Each lit receptor
-    brings more of the Watcher's defenses online (see the War-Room). Every move costs 1 action. While you hold a mirror, receptors
+    brings {{ telemetry.watcherLayout() === 'TACTICAL' ? 'its own' : 'more of the' }} Watcher defenses online (see the War-Room). Every move costs 1 action. While you hold a mirror, receptors
     will glow to show a good angle, but the official tally only updates once you release it.
   </p>
 
@@ -30,5 +36,8 @@
   <div class="legend">
     <span><strong>Click / Drag a Mirror:</strong> Rotate it</span>
     <span><strong>Click Rubble:</strong> Clear Debris</span>
+    @if (telemetry.watcherLayout() === 'TACTICAL') {
+      <span><strong>Unstable Crystal:</strong> Never let a beam touch it</span>
+    }
   </div>
 </div>

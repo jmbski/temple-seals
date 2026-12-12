@@ -122,7 +122,7 @@ export class SentinelComponent {
                 kind: def.kind,
                 connections: makeConns(def.connections),
                 outputId: def.outputId,
-                ...(def.kind === 'SOURCE' ? { powered: true, distanceFromSource: 0 } : {}),
+                ...(def.kind === 'SOURCE' ? { powered: true } : {}),
             });
         }
         this.grid.set(board);
@@ -268,7 +268,6 @@ export class SentinelComponent {
                 previousOrder.set(`${tile.row},${tile.col}`, tile.powerOrder);
             }
             tile.powered = tile.kind === 'SOURCE';
-            tile.distanceFromSource = tile.kind === 'SOURCE' ? 0 : null;
             tile.powerOrder = null;
         }
 
@@ -286,13 +285,13 @@ export class SentinelComponent {
 
         // Frontier of unpowered tiles that touch a powered tile via a matching link.
         // Previously-powered tiles win (lowest old order first); new ones follow in discovery order.
-        type Candidate = { tile: SentinelCell; dist: number; seq: number; prior: number };
+        type Candidate = { tile: SentinelCell; seq: number; prior: number };
         const frontier = new Map<string, Candidate>();
         let seq = 0;
         let nextOrder = 0;
         let conduitsUsed = 0;
 
-        const expandFrom = (tile: SentinelCell, dist: number): void => {
+        const expandFrom = (tile: SentinelCell): void => {
             // A Shunt Plate only conducts power onward if a Guardian is standing on it
             if (tile.kind === 'SHUNT_PLATE' && !tile.hasGuardian) return;
 
@@ -320,7 +319,6 @@ export class SentinelComponent {
                 if (linked) {
                     frontier.set(key, {
                         tile: neighbor,
-                        dist: dist + 1,
                         seq: seq++,
                         prior: previousOrder.get(key) ?? Infinity,
                     });
@@ -331,7 +329,7 @@ export class SentinelComponent {
         const source = board.flat().find((tile) => tile.kind === 'SOURCE');
         if (source) {
             source.powerOrder = nextOrder++;
-            expandFrom(source, 0);
+            expandFrom(source);
         }
 
         while (frontier.size > 0) {
@@ -350,11 +348,10 @@ export class SentinelComponent {
             frontier.delete(key);
 
             pick.tile.powered = true;
-            pick.tile.distanceFromSource = pick.dist;
             pick.tile.powerOrder = nextOrder++;
             if (pick.tile.kind === 'CONDUIT_BLOCK') conduitsUsed++;
 
-            expandFrom(pick.tile, pick.dist);
+            expandFrom(pick.tile);
         }
 
         this.grid.set(board);

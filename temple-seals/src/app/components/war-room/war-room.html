@@ -9,23 +9,39 @@
     <section class="system-card">
       <div class="card-header">
         <h3>1. Watcher Array (West)</h3>
-        <span class="tier-badge">Tier {{ watcherTier() }} / {{ watcherMax() }}</span>
+        <span class="tier-badge">{{ watcherBadge() }}</span>
       </div>
 
-      <ul class="perk-list">
-        <li [class.active]="watcherTier() >= 1">
-          <strong>[1] Perimeter Watch:</strong> Exact vanguard arrival countdown active.
-        </li>
-        <li [class.active]="watcherTier() >= 2">
-          <strong>[2] True-Sight Floodlights:</strong> Strips stealth, fog & illusions in pass.
-        </li>
-        <li [class.active]="watcherTier() >= 3">
-          <strong>[3] Artillery Telemetry:</strong> Cliffside ballistae gain Advantage / auto-volley.
-        </li>
-        <li [class.active]="watcherTier() >= 4">
-          <strong>[4] Counter-Battery Lock:</strong> Precision sniping on siege beasts & casters.
-        </li>
-      </ul>
+      @if (watcherOverloaded()) {
+        <div class="hazard-box danger">
+          <span>⚠️ ARRAY OVERLOADED — a beam is striking an unstable crystal. All Watcher outputs are offline.</span>
+        </div>
+      }
+
+      @if (watcherLayout() === 'TACTICAL') {
+        <ul class="perk-list">
+          @for (receptor of watcherReceptors; track receptor.id) {
+            <li [class.active]="activeWatcherReceptors().has(receptor.id)">
+              <strong>{{ receptor.label }}:</strong> {{ receptor.description }}
+            </li>
+          }
+        </ul>
+      } @else {
+        <ul class="perk-list">
+          <li [class.active]="watcherTier() >= 1">
+            <strong>[1] Perimeter Watch:</strong> Exact vanguard arrival countdown active.
+          </li>
+          <li [class.active]="watcherTier() >= 2">
+            <strong>[2] True-Sight Floodlights:</strong> Strips stealth, fog & illusions in pass.
+          </li>
+          <li [class.active]="watcherTier() >= 3">
+            <strong>[3] Artillery Telemetry:</strong> Cliffside ballistae gain Advantage / auto-volley.
+          </li>
+          <li [class.active]="watcherTier() >= 4">
+            <strong>[4] Counter-Battery Lock:</strong> Precision sniping on siege beasts & casters.
+          </li>
+        </ul>
+      }
     </section>
 
     <!-- 2. WARDEN SUBSYSTEM CARD -->

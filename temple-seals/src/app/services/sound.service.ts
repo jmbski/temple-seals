@@ -6,6 +6,7 @@ export type SoundEffectId =
     | 'mirrorLoop'
     | 'rubbleClear'
     | 'receptorLit'
+    | 'arrayOverload'
     // Warden
     | 'ringTurnCW'
     | 'ringTurnCCW'
@@ -52,6 +53,7 @@ const SOUND_MANIFEST: Record<SoundEffectId, SoundDef> = {
     rubbleClear: { src: '/sounds/Click_08.wav', rate: 0.7 }, // final: rubble-clear.wav
 
     receptorLit: { src: '/sounds/Enchantment_16.wav', rate: 1.6 },
+    arrayOverload: { src: '/sounds/Enchantment_16.wav', rate: 0.4 }, // final: array-overload-zap.wav
 
     // Warden
     ringTurnCW: { src: '/sounds/Click_02.wav' },

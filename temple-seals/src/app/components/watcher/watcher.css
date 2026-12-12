@@ -44,3 +44,20 @@ canvas {
   color: #94a3b8;
   margin: 0;
 }
+
+.overload-banner {
+  background: #450a0a;
+  border: 1px solid #ef4444;
+  color: #fecaca;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+  max-width: 500px;
+  animation: overload-flash 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes overload-flash {
+  from { box-shadow: 0 0 0 rgba(239, 68, 68, 0); }
+  to { box-shadow: 0 0 14px rgba(239, 68, 68, 0.8); }
+}
