@@ -15,7 +15,6 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from seals_backend.models import (
     DefenseDeploymentState,
-    PowerDiversionState,
     RingState,
     TempleState,
 )
@@ -169,6 +168,7 @@ class ConnectionManager:
 
         if msg_type == "INIT_WATCHER_IF_EMPTY" and self.state.watcher_grid is None:
             self.state.watcher_grid = message["grid"]
+            self.state.array_overloaded = bool(message.get("arrayOverloaded", False))
             self.logger.info(
                 "Seeded initial Watcher grid from player='%s'", player_name
             )
@@ -214,6 +214,7 @@ class ConnectionManager:
 
         if msg_type == "UPDATE_WATCHER":
             self.state.watcher_grid = message["grid"]
+            self.state.array_overloaded = bool(message.get("arrayOverloaded", False))
             await self.broadcast_state()
             return
 
@@ -224,21 +225,6 @@ class ConnectionManager:
 
         if msg_type == "UPDATE_SENTINEL":
             self.state.sentinel_grid = message["grid"]
-            await self.broadcast_state()
-            return
-
-        if msg_type == "UPDATE_POWER_DIVERSION":
-            raw_diversion = (
-                message.get("powerDiverted") or message.get("power_diverted") or {}
-            )
-            self.state.power_diverted = PowerDiversionState.model_validate(
-                raw_diversion
-            )
-            self.logger.info(
-                "Power diversion updated by '%s': %s",
-                player_name,
-                self.state.power_diverted,
-            )
             await self.broadcast_state()
             return
 

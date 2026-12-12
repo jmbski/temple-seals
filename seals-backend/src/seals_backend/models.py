@@ -29,11 +29,6 @@ class RingState(CommonModel):
     last_rotated_turn: int = Field(-1, ge=-1)
 
 
-class PowerDiversionState(CommonModel):
-    from_watcher: bool = False
-    from_warden: bool = False
-
-
 class DefenseDeploymentState(CommonModel):
     warden_gate_dropped: bool = False
     warden_gate_outcome: str | None = None
@@ -45,10 +40,10 @@ class TempleState(CommonModel):
     """Canonical shared state across all connected clients."""
 
     watcher_grid: list[list[dict[str, Any]]] | None = None
+    array_overloaded: bool = False
     warden_rings: RingState = Field(default_factory=RingState)
     sentinel_grid: list[list[dict[str, Any]]] | None = None
     actions_per_turn: int = 2
     player_actions: dict[str, int] = Field(default_factory=dict)
     turn_number: int = 1
-    power_diverted: PowerDiversionState = Field(default_factory=PowerDiversionState)
     defenses: DefenseDeploymentState = Field(default_factory=DefenseDeploymentState)
