@@ -1,0 +1,14 @@
+# Root-level ignore rules shared by both sub-projects.
+# Project-specific rules live in temple-seals/.gitignore and seals-backend/.gitignore.
+
+# Logs (the backend falls back to ./logs when /var/log is not writable)
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editors (shared VS Code config in temple-seals/.vscode is un-ignored there)
+.idea/
+*.swp

@@ -1,6 +1,6 @@
 <div class="puzzle-panel">
   <div class="header">
-    <h2>The Sentinel's Seal — Geothermal Switchboard</h2>
+    <h2>The Sentinel's Seal — Geomantic Conduit Network</h2>
     <p class="oath">"Let no guardian abandon their charge."</p>
   </div>
 
@@ -12,7 +12,7 @@
       </strong>
     </span>
     <span>
-      Shunts Grounded:
+      Guardian Shunts Grounded:
       <strong>
         {{ energizedSummary().shuntsGrounded }} / {{ energizedSummary().shuntsTotal }}
       </strong>
@@ -24,14 +24,14 @@
 
   <p class="instructions">
     <strong>Left-Click</strong> a block to slide it along the tracks; <strong>Right-Click</strong>
-    (<strong>Ctrl+Right-Click</strong> for reverse) to rotate it. <strong>Click a SHUNT PLATE</strong>
-    to post or recall a Guardian: every plate needs one to ground the circuit. Route power from the
-    vent source to the tactical outputs; each output drives a different defense in the War-Room.
+    (<strong>Ctrl+Right-Click</strong> for reverse) to rotate it. <strong>Click a GUARDIAN SHUNT</strong>
+    to post or recall a Guardian: every shunt needs one to ground the surge. Route thaumic flux from the
+    Geomantic Reservoir to the tactical outputs; each output drives a different defense in the War-Room.
     Only {{ MAX_POWERED_CONDUITS }} conduits can be energized at once, and conduits that were
     energized first keep their power. Every move costs 1 action.
   </p>
 
-  <div class="grid-4x4">
+  <div class="sentinel-grid" [style.--grid-size]="grid().length">
     @for (row of grid(); track $index; let rowIdx = $index) {
       @for (tile of row; track $index; let colIdx = $index) {
         <div
@@ -50,8 +50,8 @@
 
           <span class="kind-label">
             @switch (tile.kind) {
-              @case ('SOURCE') { VENT SOURCE }
-              @case ('SHUNT_PLATE') { SHUNT PLATE }
+              @case ('SOURCE') { RESERVOIR }
+              @case ('SHUNT_PLATE') { GUARDIAN SHUNT }
               @case ('TRACK_EMPTY') { OPEN TRACK }
               @case ('RAM_OUTPUT') {
                 {{ tile.outputId ? OUTPUTS[tile.outputId].tileLabel : 'LIFT RAM' }}
@@ -97,6 +97,6 @@
   </div>
 
   @if (sync.isDm()) {
-    <p-button class="reset-btn" label="[DM] Reset Capacitor Grid" severity="warn" [outlined]="true" (onClick)="reset()" />
+    <p-button class="reset-btn" label="[DM] Reset Conduit Network" severity="warn" [outlined]="true" (onClick)="reset()" />
   }
 </div>

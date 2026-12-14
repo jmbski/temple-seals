@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 import logging
 import os
@@ -373,13 +374,54 @@ def create_app() -> FastAPI:
     return TempleWebSocketServer().app
 
 
+DEFAULT_SOCKET_DIR = Path("/run/gunicorn")
+DEFAULT_SOCKET_NAME = "temple-seals.sock"
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    """Parses command line arguments."""
+    parser = argparse.ArgumentParser(description="Temple of the Three Seals sync server")
+    parser.add_argument(
+        "--local",
+        "-l",
+        action="store_true",
+        help="Run in local mode on a TCP port (default: bind a Unix socket for Nginx)",
+    )
+    parser.add_argument(
+        "--port",
+        "-p",
+        type=int,
+        default=int(os.getenv("TEMPLE_PORT", "5050")),
+        help="TCP port, local mode only (default: $TEMPLE_PORT or 5050)",
+    )
+    parser.add_argument(
+        "--socket-name",
+        "-s",
+        default=os.getenv("TEMPLE_SOCKET_NAME", DEFAULT_SOCKET_NAME),
+        help=f"Socket file name inside {DEFAULT_SOCKET_DIR} (default: {DEFAULT_SOCKET_NAME})",
+    )
+    return parser.parse_args(argv)
+
+
+def prepare_socket(socket_path: Path) -> None:
+    """Ensures the socket directory exists and clears a stale socket left by a crash."""
+    socket_path.parent.mkdir(parents=True, exist_ok=True)
+    if socket_path.is_socket():
+        socket_path.unlink()
+
+
 def main() -> None:
     """Main function"""
-    server_config = ServerConfig(
-        port=int(os.getenv("TEMPLE_PORT", "5050")),
-        uds=os.getenv("TEMPLE_UDS") or None,
-        log_level=logging.DEBUG if os.getenv("TEMPLE_DEBUG") else logging.INFO,
-    )
+    args = parse_args()
+    log_level = logging.DEBUG if os.getenv("TEMPLE_DEBUG") else logging.INFO
+
+    if args.local:
+        server_config = ServerConfig(port=args.port, log_level=log_level)
+    else:
+        socket_path = DEFAULT_SOCKET_DIR / args.socket_name
+        prepare_socket(socket_path)
+        server_config = ServerConfig(uds=str(socket_path), log_level=log_level)
+
     server = TempleWebSocketServer(server_config)
     server.run()
 

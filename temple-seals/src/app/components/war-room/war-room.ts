@@ -1,11 +1,15 @@
 import { Component, computed, inject } from '@angular/core';
 import {
+    COMBINED_DEFENSES,
+    COMBINED_DEFENSE_IDS,
+    CombinedDefenseState,
     DefenseDeploymentState,
-    SENTINEL_OUTPUT_IDS,
     SENTINEL_OUTPUTS,
     SentinelOutputId,
+    WARDEN_WALL,
     WATCHER_RECEPTORS,
     WATCHER_RECEPTOR_IDS,
+    combinedDefenseState,
 } from '@app/models';
 import { PuzzleTelemetryService, TempleSyncService } from '@app/services';
 import { Button } from '@openng/optimus-ui/button';
@@ -40,9 +44,13 @@ export class WarRoomComponent {
     readonly wardenTier = this.telemetry.wardenAligned;
     readonly wardenMax = this.telemetry.wardenTotal;
     readonly wardenDamperCollisions = this.telemetry.wardenDamperCollisions;
+    readonly wardenWall = WARDEN_WALL;
 
     // --- Sentinel (which specific outputs are online) ---
-    readonly sentinelOutputs = SENTINEL_OUTPUT_IDS.map((id) => SENTINEL_OUTPUTS[id]);
+    /** Only the outputs that exist on the current board. */
+    readonly sentinelOutputs = computed(() =>
+        this.telemetry.sentinelBoardOutputIds().map((id) => SENTINEL_OUTPUTS[id]),
+    );
     readonly sentinelGrounded = this.telemetry.sentinelGrounded;
     readonly shuntsGrounded = this.telemetry.sentinelShunts;
     readonly shuntsTotal = this.telemetry.sentinelShuntsTotal;
@@ -54,7 +62,37 @@ export class WarRoomComponent {
         return this.sentinelGrounded() && this.onlineOutputs().has(id);
     }
 
+    private static readonly STATE_LABELS: Record<CombinedDefenseState, string> = {
+        OFFLINE: 'OFFLINE',
+        TARGETING_ONLY: 'NO POWER',
+        BLIND_FIRE: 'BLIND FIRE',
+        FULL: 'FULLY ONLINE',
+    };
+
+    /** Heavy weapons that need Sentinel power AND Watcher targeting, with their current state. */
+    readonly combinedDefenses = computed(() =>
+        COMBINED_DEFENSE_IDS.map((id) => {
+            const def = COMBINED_DEFENSES[id];
+            const targeted =
+                this.watcherLayout() === 'TACTICAL'
+                    ? this.activeWatcherReceptors().has(def.targeting)
+                    : this.watcherTier() >= def.legacyTier;
+            const powered = this.isOutputOnline(def.power);
+            const state = combinedDefenseState(powered, targeted);
+            return {
+                id,
+                label: def.label,
+                powered,
+                targeted,
+                state,
+                stateLabel: WarRoomComponent.STATE_LABELS[state],
+                rules: def.rules[state],
+            };
+        }),
+    );
+
     readonly canSealEasternPass = computed(() => this.isOutputOnline('EASTERN_SEAL'));
+    readonly canEmergencySeal = computed(() => this.isOutputOnline('EMERGENCY_SEAL'));
     readonly canTriggerCataclysm = computed(
         () => this.isOutputOnline('EASTERN_SEAL') && this.isOutputOnline('PLASMA_VENT'),
     );
@@ -70,12 +108,12 @@ export class WarRoomComponent {
         const collisions = this.wardenDamperCollisions();
         const descentRounds = 4 - aligned; // 3 aligned = 1 round (instant), 1 aligned = 3 rounds
 
-        let outcome = `GATE DROPPING (${descentRounds} round${descentRounds > 1 ? 's' : ''} to close). `;
+        let outcome = `WARDEN'S GATE SLIDING SHUT (${descentRounds} round${descentRounds > 1 ? 's' : ''} to close). `;
         if (collisions > 0) {
-            outcome += `WARNING: ${collisions} hydraulic damper collision(s) — backfire shockwave in gatehouse!`;
+            outcome += `WARNING: ${collisions} hydraulic damper collision(s) — backfire shockwave in the gatehouse!`;
         }
         else {
-            outcome += 'Dampers clear — clean hydraulic descent.';
+            outcome += 'Dampers clear — clean hydraulic closure.';
         }
 
         const updated: DefenseDeploymentState = {
@@ -88,10 +126,30 @@ export class WarRoomComponent {
 
     sealEasternPass(): void {
         const currentDefenses = this.sync.state().defenses;
-        if (currentDefenses.sentinelSealed || !this.canSealEasternPass()) return;
+        if (currentDefenses.sentinelSealed || currentDefenses.emergencySealed || !this.canSealEasternPass()) return;
         if (!this.sync.tryConsumeAction()) return;
 
         this.sync.syncDefenses({ ...currentDefenses, sentinelSealed: true });
+    }
+
+    /** Standard operation: raise the monolith back up. Not possible once it has been jammed. */
+    retractEasternPass(): void {
+        const currentDefenses = this.sync.state().defenses;
+        if (!currentDefenses.sentinelSealed || currentDefenses.emergencySealed) return;
+        if (currentDefenses.cataclysmTriggered || !this.canSealEasternPass()) return;
+        if (!this.sync.tryConsumeAction()) return;
+
+        this.sync.syncDefenses({ ...currentDefenses, sentinelSealed: false });
+    }
+
+    /** Emergency operation: 1-round slam that jams the monolith closed for good. */
+    emergencySeal(): void {
+        const currentDefenses = this.sync.state().defenses;
+        if (currentDefenses.emergencySealed || currentDefenses.cataclysmTriggered) return;
+        if (!this.canEmergencySeal()) return;
+        if (!this.sync.tryConsumeAction()) return;
+
+        this.sync.syncDefenses({ ...currentDefenses, sentinelSealed: true, emergencySealed: true });
     }
 
     triggerCataclysm(): void {
@@ -102,6 +160,7 @@ export class WarRoomComponent {
         this.sync.syncDefenses({
             ...currentDefenses,
             sentinelSealed: true,
+            emergencySealed: true, // the vent fuses the monolith shut
             cataclysmTriggered: true,
         });
     }

@@ -1,6 +1,6 @@
 <div class="war-room">
   <div class="header">
-    <h2>Fortress Tactical Command Console</h2>
+    <h2>Bastion Tactical Command Console</h2>
     <p class="subtitle">Nàzhor Aêlman Defense Grid — Live Telemetry</p>
   </div>
 
@@ -8,13 +8,13 @@
     <!-- 1. WATCHER SUBSYSTEM CARD -->
     <section class="system-card">
       <div class="card-header">
-        <h3>1. Watcher Array (West)</h3>
+        <h3>1. Watcher's Seal: Celestial Resonance Array (West)</h3>
         <span class="tier-badge">{{ watcherBadge() }}</span>
       </div>
 
       @if (watcherOverloaded()) {
         <div class="hazard-box danger">
-          <span>⚠️ ARRAY OVERLOADED — a beam is striking an unstable crystal. All Watcher outputs are offline.</span>
+          <span>⚠️ ARRAY OVERLOADED: a beam is striking an unstable resonance crystal. All Watcher subsystems are offline.</span>
         </div>
       }
 
@@ -29,10 +29,10 @@
       } @else {
         <ul class="perk-list">
           <li [class.active]="watcherTier() >= 1">
-            <strong>[1] Perimeter Watch:</strong> Exact vanguard arrival countdown active.
+            <strong>[1] Farwatch Array:</strong> Exact vanguard arrival countdown active.
           </li>
           <li [class.active]="watcherTier() >= 2">
-            <strong>[2] True-Sight Floodlights:</strong> Strips stealth, fog & illusions in pass.
+            <strong>[2] Lamps of Revelation:</strong> Strips stealth, fog & illusions in pass.
           </li>
           <li [class.active]="watcherTier() >= 3">
             <strong>[3] Artillery Telemetry:</strong> Cliffside ballistae gain Advantage / auto-volley.
@@ -47,7 +47,7 @@
     <!-- 2. WARDEN SUBSYSTEM CARD -->
     <section class="system-card">
       <div class="card-header">
-        <h3>2. Warden Gatehouse (Center)</h3>
+        <h3>2. Warden's Seal: Gatehouse (Center)</h3>
         <span class="tier-badge">Tier {{ wardenTier() }} / {{ wardenMax }}</span>
       </div>
 
@@ -58,10 +58,17 @@
         <li [class.active]="wardenTier() >= 2">
           <strong>[2] Turrets (Mk II) & Sentries:</strong> <em>Scorching Ray</em> sweepers + 3 bronze automatons.
         </li>
+        <li [class.active]="wardenTier() >= wardenWall.aegisMinTier">
+          <strong>[{{ wardenWall.aegisMinTier }}] Warden's Aegis:</strong> With the Warden's Gate closed, a golden dome shields defenders from indirect siege fire and massed area spells (<em>Fireball</em> etc.) while Wall HP &gt; {{ wardenWall.aegisHpFloor }}. Heavy bombardment can back-feed surges of thaumic flux into the temple's conduits.
+        </li>
         <li [class.active]="wardenTier() >= 3">
-          <strong>[3] Monolith Clutch Ready:</strong> Instant 1-round central barrier drop.
+          <strong>[3] Gate Clutch Ready:</strong> The Warden's Gate can slam shut in 1 round.
         </li>
       </ul>
+
+      <p class="combined-note">
+        The Warden's Gate: granite leaves slide out of the canyon walls and lock together: {{ wardenWall.hp }} HP, Damage Threshold {{ wardenWall.damageThreshold }}.
+      </p>
 
       <div class="hazard-box" [class.danger]="wardenDamperCollisions() > 0">
         @if (wardenDamperCollisions() > 0) {
@@ -78,25 +85,25 @@
           [fluid]="true"
           [disabled]="wardenTier() < 1"
           (onClick)="dropWardenGate()"
-        >DROP CENTRAL GATE ({{ 4 - wardenTier() }} Round Descent)</p-button>
+        >CLOSE WARDEN'S GATE ({{ 4 - wardenTier() }} Round Closure)</p-button>
       }
     </section>
 
     <!-- 3. SENTINEL SUBSYSTEM CARD -->
     <section class="system-card sentinel-card">
       <div class="card-header">
-        <h3>3. Sentinel Last-Stand (East)</h3>
-        <span class="tier-badge">Shunts {{ shuntsGrounded() }} / {{ shuntsTotal() }}</span>
+        <h3>3. Sentinel's Seal: Geomantic Network (East)</h3>
+        <span class="tier-badge">Guardian Shunts {{ shuntsGrounded() }} / {{ shuntsTotal() }}</span>
       </div>
 
       @if (!sentinelGrounded()) {
         <div class="hazard-box danger">
-          <span>⚠️ Shunts ungrounded — Sentinel outputs are locked out.</span>
+          <span>⚠️ Guardian Shunts ungrounded: Sentinel outputs are locked out.</span>
         </div>
       }
 
       <ul class="perk-list">
-        @for (output of sentinelOutputs; track output.id) {
+        @for (output of sentinelOutputs(); track output.id) {
           <li [class.active]="isOutputOnline(output.id)">
             <strong>{{ output.label }}:</strong> {{ output.description }}
           </li>
@@ -105,24 +112,69 @@
 
       @if (sync.state().defenses.cataclysmTriggered) {
         <div class="cataclysm-active">
-          ☢️ SCORCHED PASS EXECUTED — CANYON PURGED & EASTERN SEAL FUSED SHUT
+          🔥 THE FINAL EDICT IS INVOKED: THE PASS IS COLLAPSED, FUSED AND VITRIFIED, AND THE SENTINEL'S GATE IS SEALED FOR GOOD
         </div>
+      } @else if (sync.state().defenses.emergencySealed) {
+        <div class="outcome-banner">🔒 THE ETERNAL SEAL IS SET: THE SENTINEL'S GATE IS BOUND TO THE BEDROCK</div>
       } @else if (sync.state().defenses.sentinelSealed) {
-        <div class="outcome-banner">🛡️ EASTERN PASS SEALED — RETREAT CORRIDOR CLOSED</div>
-      } @else {
+        <div class="outcome-banner">🛡️ SENTINEL'S GATE CLOSED (2-round closure): RETREAT CORRIDOR SEALED</div>
+      }
+
+      @if (!sync.state().defenses.cataclysmTriggered) {
         <div class="sentinel-actions">
-          <p-button
-            [fluid]="true"
-            [disabled]="!canSealEasternPass()"
-            (onClick)="sealEasternPass()"
-          >SEAL EASTERN PASS (Requires Lift-Rams)</p-button>
+          @if (!sync.state().defenses.sentinelSealed) {
+            <p-button
+              [fluid]="true"
+              [disabled]="!canSealEasternPass()"
+              (onClick)="sealEasternPass()"
+            >CLOSE SENTINEL'S GATE (Requires Lift-Rams)</p-button>
+          } @else if (!sync.state().defenses.emergencySealed) {
+            <p-button
+              [fluid]="true"
+              severity="secondary"
+              [disabled]="!canSealEasternPass()"
+              (onClick)="retractEasternPass()"
+            >REOPEN SENTINEL'S GATE (Requires Lift-Rams)</p-button>
+          }
+
+          @if (!sync.state().defenses.emergencySealed) {
+            <p-button
+              severity="warn"
+              [fluid]="true"
+              [disabled]="!canEmergencySeal()"
+              (onClick)="emergencySeal()"
+            >🔒 THE ETERNAL SEAL: 1 Round, PERMANENT (Requires Eternal Seal output)</p-button>
+          }
 
           <p-button
             severity="danger"
             [fluid]="true"
             [disabled]="!canTriggerCataclysm()"
             (onClick)="triggerCataclysm()"
-          >⚠️ VENT GEOTHERMAL OVERLOAD (Requires Lift-Rams + Plasma Vent — No IFF)</p-button>
+          >⚠️ INVOKE THE FINAL EDICT (Requires Lift-Rams + Final Edict: Kills Friend &amp; Foe)</p-button>
+        </div>
+      }
+    </section>
+
+    <!-- 4. COMBINED DEFENSES (Sentinel power + Watcher targeting) -->
+    <section class="system-card combined-card">
+      <div class="card-header">
+        <h3>Heavy Weapons (Sentinel Power + Watcher Targeting)</h3>
+      </div>
+      <p class="combined-note">
+        The Sentinel's Geomantic Conduit Network powers these weapons; the Watcher's Celestial Resonance Array aims them. Either side alone gives only a partial result.
+      </p>
+      @for (def of combinedDefenses(); track def.id) {
+        <div class="combined-def" [attr.data-state]="def.state">
+          <div class="combined-head">
+            <strong>{{ def.label }}</strong>
+            <span class="state-pill">{{ def.stateLabel }}</span>
+          </div>
+          <div class="combined-feeds">
+            <span [class.on]="def.powered">⚡ Power {{ def.powered ? 'online' : 'offline' }}</span>
+            <span [class.on]="def.targeted">🎯 Targeting {{ def.targeted ? 'online' : 'offline' }}</span>
+          </div>
+          <p class="combined-rules">{{ def.rules }}</p>
         </div>
       }
     </section>

@@ -33,6 +33,7 @@ class DefenseDeploymentState(CommonModel):
     warden_gate_dropped: bool = False
     warden_gate_outcome: str | None = None
     sentinel_sealed: bool = False
+    emergency_sealed: bool = False
     cataclysm_triggered: bool = False
 
 

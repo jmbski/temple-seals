@@ -37,6 +37,7 @@ export class TempleSyncService {
         defenses: {
             cataclysmTriggered: false,
             sentinelSealed: false,
+            emergencySealed: false,
             wardenGateDropped: false,
             wardenGateOutcome: null,
         },

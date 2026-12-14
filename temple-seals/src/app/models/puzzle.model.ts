@@ -55,26 +55,28 @@ export interface WatcherReceptorDef {
 export const WATCHER_RECEPTORS: Record<TacticalReceptorId, WatcherReceptorDef> = {
     TRUESIGHT_ARRAY: {
         id: 'TRUESIGHT_ARRAY',
-        tileLabel: 'TRUESIGHT',
-        label: 'Astral Floodlights',
-        description: 'Strips magical darkness, fog and invisibility across the canyon floor.',
+        tileLabel: 'LAMPS',
+        label: 'Lamps of Revelation',
+        description: 'Thaumic lamps flood the canyon floor, stripping magical darkness, fog and invisibility.',
     },
     BALLISTA_LINK: {
         id: 'BALLISTA_LINK',
-        tileLabel: 'BALLISTAE',
-        label: 'Ballista Telemetry',
-        description: 'Links cliffside ballistae and mortars for automated end-of-round volley fire.',
+        tileLabel: 'BALLISTA AIM',
+        label: 'Ballista Targeting',
+        description:
+            'Feeds firing solutions to the cliffside ballistae. Targeting only: the Sentinel must power them, and without this link they fire blind.',
     },
     COUNTER_BATTERY: {
         id: 'COUNTER_BATTERY',
-        tileLabel: 'COUNTER-BATTERY',
-        label: 'Arcane Counter-Battery',
-        description: 'Precision-targets Twisted siege beasts and dark thaumaturges.',
+        tileLabel: 'COUNTER AIM',
+        label: 'Counter-Battery Targeting',
+        description:
+            'Locks onto Twisted siege beasts and dark thaumaturges. Targeting only: the Sentinel must power the battery, and without this lock it fires blind.',
     },
     EARLY_WARNING: {
         id: 'EARLY_WARNING',
-        tileLabel: 'RANGEFINDER',
-        label: 'Vanguard Rangefinder',
+        tileLabel: 'FARWATCH',
+        label: 'Farwatch Array',
         description: "Reveals exact distance and arrival countdown for Edrik Vane's scouts and Twisted outriders.",
     },
 };
@@ -116,7 +118,18 @@ export interface RaySegment {
     y2: number;
 }
 
-// --- Warden (6-Sector Celestial Rangefinder & Safety Interlock) ---
+// --- Warden (12-Sector Celestial Rangefinder & Safety Interlock) ---
+
+/** Placeholder stats for the Warden's Gate (granite leaves) (shown as text; the app does not track wall HP). */
+export const WARDEN_WALL = {
+    hp: 100,
+    damageThreshold: 15,
+    /** The Warden's Aegis stays up while the wall's HP is above this. */
+    aegisHpFloor: 50,
+    /** Aligned azimuth glyphs needed before the Warden's Aegis emitters come online. */
+    aegisMinTier: 2,
+} as const;
+
 export type RingId = 'outer' | 'middle' | 'inner';
 
 export interface RingState {
@@ -228,7 +241,18 @@ export const SENTINEL_LIMITS = {
     maxPoweredConduits: 5,
 } as const;
 
-export type SentinelOutputId = 'EASTERN_SEAL' | 'PLASMA_VENT' | 'SANCTUM_OVERCHARGE';
+/** A complete Sentinel board: the grid is `size` x `size`; any cell not listed is an open track. */
+export interface SentinelLayout {
+    size: number;
+    cells: readonly SentinelCellDef[];
+}
+
+export type SentinelOutputId =
+    | 'BALLISTA_POWER'
+    | 'COUNTER_BATTERY_POWER'
+    | 'EASTERN_SEAL'
+    | 'EMERGENCY_SEAL'
+    | 'PLASMA_VENT';
 export interface SentinelOutputDef {
     id: SentinelOutputId;
     /** Short label printed on the puzzle tile. */
@@ -244,32 +268,121 @@ export interface SentinelOutputDef {
  * Edit here to re-map outputs to defenses; the puzzle tiles and war-room both read from it.
  */
 export const SENTINEL_OUTPUTS: Record<SentinelOutputId, SentinelOutputDef> = {
+    // Heavy weapon power feeds. Each pairs with a Watcher targeting receptor (see COMBINED_DEFENSES).
+    BALLISTA_POWER: {
+        id: 'BALLISTA_POWER',
+        tileLabel: 'BALLISTA PWR',
+        label: 'Ballista Power Feed',
+        description:
+            'Powers the cliffside heavy ballistae from the Geomantic Conduit Network. Fires blind (reduced accuracy, no friend/foe sorting) until the Watcher supplies targeting.',
+    },
+    COUNTER_BATTERY_POWER: {
+        id: 'COUNTER_BATTERY_POWER',
+        tileLabel: 'BATTERY PWR',
+        label: 'Counter-Battery Power Feed',
+        description:
+            'Powers the arcane counter-battery. Fires blind (random targets) until the Watcher supplies a target lock.',
+    },
     EASTERN_SEAL: {
         id: 'EASTERN_SEAL',
-        tileLabel: 'EASTERN SEAL',
-        label: 'Eastern Lift-Rams',
-        description: 'Raises the Eastern Monolith (2-round closure).',
+        tileLabel: 'GATE RAMS',
+        label: "Sentinel's Gate Lift-Rams",
+        description:
+            'Standard operation: parts a hidden fissure in the eastern roadbed and raises the basalt-and-adamantine Sentinel\'s Gate into the cliff-wall grooves over 2 rounds. Can be lowered again while the rams are powered.',
+    },
+    EMERGENCY_SEAL: {
+        id: 'EMERGENCY_SEAL',
+        tileLabel: 'ETERNAL SEAL',
+        label: 'The Eternal Seal',
+        description:
+            'Emergency operation: slams the Sentinel\'s Gate shut in 1 round, sacrificing its geomantic articulation enchantments and binding it permanently to the surrounding bedrock. The pass can only be reopened by extensive excavation or reconstruction.',
     },
     PLASMA_VENT: {
         id: 'PLASMA_VENT',
-        tileLabel: 'PLASMA VENT',
-        label: 'Plasma Vent',
-        description: 'Primes the canyon plasma purge. Combined with the Lift-Rams: Scorched Pass.',
-    },
-    SANCTUM_OVERCHARGE: {
-        id: 'SANCTUM_OVERCHARGE',
-        tileLabel: 'SANCTUM WARD',
-        label: 'Sanctum Ward',
-        description: 'Suppresses chamber heat and lightning surges.',
+        tileLabel: 'FINAL EDICT',
+        label: 'The Final Edict',
+        description:
+            'Ultimate contingency. Ruptures the containment enchantments of the Geomantic Reservoir, loosing geothermal heat and uncontrolled thaumic energy across the canyon pocket between the Warden\'s Gate and Sentinel\'s Gate. Destroys everything there (friend and foe alike), and the pass is left collapsed, fused and vitrified. Irreversible. Requires the Lift-Rams powered too.',
     },
 };
+
+// --- Combined defenses: Sentinel power + Watcher targeting ---
+export type CombinedDefenseId = 'BALLISTAE' | 'COUNTER_BATTERY';
+
+/**
+ * OFFLINE:        neither side active.
+ * TARGETING_ONLY: Watcher solution held, but nothing powers the weapon (cannot fire).
+ * BLIND_FIRE:     Sentinel powers the weapon with no targeting (fires, but poorly).
+ * FULL:           powered AND targeted.
+ */
+export type CombinedDefenseState = 'OFFLINE' | 'TARGETING_ONLY' | 'BLIND_FIRE' | 'FULL';
+
+export interface CombinedDefenseDef {
+    id: CombinedDefenseId;
+    label: string;
+    /** Sentinel output that powers it. */
+    power: SentinelOutputId;
+    /** Watcher receptor that targets it. */
+    targeting: TacticalReceptorId;
+    /** LEGACY Watcher layout: the lit-receptor tier that counts as targeting. */
+    legacyTier: number;
+    /** Short placeholder rules per state, shown to players. Not enforced by the app. */
+    rules: Record<CombinedDefenseState, string>;
+}
+
+/**
+ * Placeholder battle rules (plain strings; the app does not resolve combat).
+ * Edit freely once the real mass-combat mechanics are settled.
+ */
+export const COMBINED_DEFENSES: Record<CombinedDefenseId, CombinedDefenseDef> = {
+    BALLISTAE: {
+        id: 'BALLISTAE',
+        label: 'Cliffside Ballistae',
+        power: 'BALLISTA_POWER',
+        targeting: 'BALLISTA_LINK',
+        legacyTier: 3,
+        rules: {
+            OFFLINE: 'Silent. The ballista crews have no power and no firing solutions.',
+            TARGETING_ONLY:
+                'Firing solutions are ready but the ballistae are unpowered. They cannot fire until the Sentinel feeds them.',
+            BLIND_FIRE:
+                'Acts on initiative 20. A volley is dropped on a spot the DM picks in the pass; roll a d6, and on 1-3 the bolts are wasted. On 4-6 creatures in a 20-ft radius make a DC 13 Dex save, taking 4d10 force (half on a save). Cannot tell friend from foe.',
+            FULL: 'Acts on initiative 20. The DM picks a target point; every volley lands. Creatures in a 20-ft radius make a DC 15 Dex save, taking 6d10 force (half on a save). Friendlies are excluded.',
+        },
+    },
+    COUNTER_BATTERY: {
+        id: 'COUNTER_BATTERY',
+        label: 'Arcane Counter-Battery',
+        power: 'COUNTER_BATTERY_POWER',
+        targeting: 'COUNTER_BATTERY',
+        legacyTier: 4,
+        rules: {
+            OFFLINE: 'Silent. Twisted siege beasts and thaumaturges strike unopposed.',
+            TARGETING_ONLY:
+                'Target lock is held on the enemy siege line but the battery is unpowered. It cannot fire until the Sentinel feeds it.',
+            BLIND_FIRE:
+                'Acts on initiative 20. Strikes one random Twisted creature in the pass, with no say in which: 4d10 force, DC 13 Dex save for half. Often wasted on rank-and-file.',
+            FULL: 'Acts on initiative 20. Strikes one siege beast or dark thaumaturge of the DM\'s choice: 8d10 force, DC 16 Dex save for half. A targeted caster also has disadvantage on its next concentration check.',
+        },
+    },
+};
+
+export const COMBINED_DEFENSE_IDS = Object.keys(COMBINED_DEFENSES) as CombinedDefenseId[];
+
+export function combinedDefenseState(powered: boolean, targeted: boolean): CombinedDefenseState {
+    if (powered) return targeted ? 'FULL' : 'BLIND_FIRE';
+    return targeted ? 'TARGETING_ONLY' : 'OFFLINE';
+}
 
 export const SENTINEL_OUTPUT_IDS = Object.keys(SENTINEL_OUTPUTS) as SentinelOutputId[];
 
 export interface DefenseDeploymentState {
     wardenGateDropped: boolean;
     wardenGateOutcome: string | null;
+    /** Eastern Monolith is down (standard closure; can be retracted unless permanent). */
     sentinelSealed: boolean;
+    /** Eastern Monolith was slammed shut by the Emergency Interlock and is jammed permanently. */
+    emergencySealed: boolean;
     cataclysmTriggered: boolean;
 }
 

@@ -31,7 +31,12 @@ export class PuzzleTelemetryService {
 
     private lastSentinel: { conduits: string[]; outputs: SentinelOutputId[] } | null = null;
     private lastOverloaded = false;
-    private lastDefenses: { gate: boolean; sealed: boolean; cataclysm: boolean } | null = null;
+    private lastDefenses: {
+        gate: boolean;
+        sealed: boolean;
+        emergency: boolean;
+        cataclysm: boolean;
+    } | null = null;
     private lastPhase: Partial<Record<PuzzleKey, { signature: string; score: number }>> = {};
     private readonly pulseTimers: Partial<Record<PuzzleKey, ReturnType<typeof setTimeout>[]>> = {};
 
@@ -121,11 +126,13 @@ export class PuzzleTelemetryService {
     private playDefenseSounds(defenses: {
         wardenGateDropped: boolean;
         sentinelSealed: boolean;
+        emergencySealed: boolean;
         cataclysmTriggered: boolean;
     }): void {
         const current = {
             gate: defenses.wardenGateDropped,
             sealed: defenses.sentinelSealed,
+            emergency: defenses.emergencySealed,
             cataclysm: defenses.cataclysmTriggered,
         };
         const previous = this.lastDefenses;
@@ -133,6 +140,7 @@ export class PuzzleTelemetryService {
         if (!previous) return;
 
         if (current.cataclysm && !previous.cataclysm) this.sound.play('cataclysmAlarm');
+        else if (current.emergency && !previous.emergency) this.sound.play('emergencySeal');
         else if (current.sealed && !previous.sealed) this.sound.play('passSeal');
         if (current.gate && !previous.gate) this.sound.play('gateDrop');
     }
@@ -254,7 +262,19 @@ export class PuzzleTelemetryService {
                 .filter((tile) => tile.kind === 'CONDUIT_BLOCK' && tile.powered).length ?? 0,
     );
 
-    readonly sentinelOutputsTotal = SENTINEL_OUTPUT_IDS.length;
+    /** Outputs that actually exist on the current board, in SENTINEL_OUTPUTS order. */
+    readonly sentinelBoardOutputIds = computed<SentinelOutputId[]>(() => {
+        const present = new Set(
+            (this.sync.state().sentinelGrid ?? [])
+                .flat()
+                .filter((tile) => tile.kind === 'RAM_OUTPUT' && tile.outputId)
+                .map((tile) => tile.outputId as SentinelOutputId),
+        );
+        // Before the board syncs (or if it has no outputs), show every defined output
+        return present.size ? SENTINEL_OUTPUT_IDS.filter((id) => present.has(id)) : SENTINEL_OUTPUT_IDS;
+    });
+
+    readonly sentinelOutputsTotal = computed(() => this.sentinelBoardOutputIds().length);
     readonly sentinelMaxConduits = SENTINEL_LIMITS.maxPoweredConduits;
 
     /** Which specific outputs are currently powered. */
@@ -273,7 +293,10 @@ export class PuzzleTelemetryService {
     /** Defenses the war-room has fired so far (gate dropped, pass sealed). */
     readonly defensesDeployed = computed(() => {
         const defenses = this.sync.state().defenses;
-        return Number(defenses.wardenGateDropped) + Number(defenses.sentinelSealed);
+        return (
+            Number(defenses.wardenGateDropped) +
+            Number(defenses.sentinelSealed || defenses.emergencySealed || defenses.cataclysmTriggered)
+        );
     });
     readonly defensesTotal = 2;
 }

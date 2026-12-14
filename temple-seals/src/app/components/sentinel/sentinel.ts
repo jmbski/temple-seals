@@ -6,13 +6,13 @@ import {
     signal,
     untracked,
 } from '@angular/core';
-import { DEFAULT_SENTINEL_CELLS, SENTINEL_GRID_SIZE } from '@app/consts';
+import { ACTIVE_SENTINEL_LAYOUT, validateSentinelLayout } from '@app/consts';
 import {
     ConduitConnections,
     SENTINEL_LIMITS,
     SENTINEL_OUTPUTS,
     SentinelCell,
-    SentinelCellDef,
+    SentinelLayout,
     SentinelOutputId,
 } from '@app/models';
 import { SoundService, TempleSyncService } from '@app/services';
@@ -40,11 +40,10 @@ export class SentinelComponent {
     readonly sound = inject(SoundService);
     readonly sync = inject(TempleSyncService);
 
-    readonly GRID_SIZE = SENTINEL_GRID_SIZE;
     readonly OUTPUTS = SENTINEL_OUTPUTS;
     readonly MAX_POWERED_CONDUITS = SENTINEL_LIMITS.maxPoweredConduits;
 
-    grid = signal<SentinelCell[][]>(this.getBaseGrid());
+    grid = signal<SentinelCell[][]>(this.getBaseGrid(ACTIVE_SENTINEL_LAYOUT.size));
     selectedBlock = signal<{ row: number; col: number } | null>(null);
 
     energizedSummary = computed(() => {
@@ -98,9 +97,9 @@ export class SentinelComponent {
         this.sync.initSentinelIfEmpty(this.grid());
     }
 
-    private getBaseGrid(): SentinelCell[][] {
-        return Array.from({ length: this.GRID_SIZE }, (_, row) =>
-            Array.from({ length: this.GRID_SIZE }, (_, col) => new SentinelCell({ row, col })),
+    private getBaseGrid(size: number): SentinelCell[][] {
+        return Array.from({ length: size }, (_, row) =>
+            Array.from({ length: size }, (_, col) => new SentinelCell({ row, col })),
         );
     }
 
@@ -113,9 +112,13 @@ export class SentinelComponent {
         );
     }
 
-    private buildInitialBoard(cells: readonly SentinelCellDef[] = DEFAULT_SENTINEL_CELLS): void {
-        const board = this.getBaseGrid();
-        for (const def of cells) {
+    private buildInitialBoard(layout: SentinelLayout = ACTIVE_SENTINEL_LAYOUT): void {
+        for (const problem of validateSentinelLayout(layout)) {
+            console.warn(`[Sentinel] Invalid layout: ${problem}`);
+        }
+        const board = this.getBaseGrid(layout.size);
+        for (const def of layout.cells) {
+            if (!board[def.row]?.[def.col]) continue; // out of bounds (already warned above)
             board[def.row][def.col] = new SentinelCell({
                 row: def.row,
                 col: def.col,
@@ -234,9 +237,9 @@ export class SentinelComponent {
             const nextCol = col + offset.dCol;
             if (
                 nextRow >= 0 &&
-        nextRow < this.GRID_SIZE &&
+        nextRow < board.length &&
         nextCol >= 0 &&
-        nextCol < this.GRID_SIZE &&
+        nextCol < board.length &&
         board[nextRow][nextCol].kind === 'TRACK_EMPTY'
             ) {
                 matches.push({ row: nextRow, col: nextCol });
@@ -300,9 +303,9 @@ export class SentinelComponent {
                 const nextCol = tile.col + dir.dCol;
                 if (
                     nextRow < 0 ||
-                    nextRow >= this.GRID_SIZE ||
+                    nextRow >= board.length ||
                     nextCol < 0 ||
-                    nextCol >= this.GRID_SIZE
+                    nextCol >= board.length
                 ) {
                     continue;
                 }

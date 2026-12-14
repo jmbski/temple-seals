@@ -138,3 +138,79 @@
   font-weight: bold;
   text-align: center;
 }
+
+.combined-card {
+  grid-column: 1 / -1;
+}
+
+.combined-note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.combined-def {
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  background: #1e293b;
+  border-left: 3px solid #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.combined-def[data-state='TARGETING_ONLY'],
+.combined-def[data-state='BLIND_FIRE'] {
+  border-left-color: #f59e0b;
+}
+
+.combined-def[data-state='FULL'] {
+  background: #172554;
+  border-left-color: #38bdf8;
+}
+
+.combined-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  color: #f8fafc;
+}
+
+.state-pill {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: #334155;
+  color: #cbd5e1;
+}
+
+.combined-def[data-state='BLIND_FIRE'] .state-pill,
+.combined-def[data-state='TARGETING_ONLY'] .state-pill {
+  background: #78350f;
+  color: #fde68a;
+}
+
+.combined-def[data-state='FULL'] .state-pill {
+  background: #0c4a6e;
+  color: #bae6fd;
+}
+
+.combined-feeds {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.combined-feeds .on {
+  color: #7dd3fc;
+}
+
+.combined-rules {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}

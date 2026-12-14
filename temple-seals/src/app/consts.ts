@@ -1,4 +1,4 @@
-import { GridCell, SentinelCellDef, WatcherReceptorId } from '@app/models';
+import { GridCell, SentinelCellDef, SentinelLayout, WatcherReceptorId } from '@app/models';
 
 // ---------------------------------------------------------------------------
 // Watcher (mirror grid)
@@ -109,8 +109,6 @@ export const ACTIVE_WATCHER_CELLS: readonly GridCell[] = STRATEGIC_WATCHER_CELLS
 // ---------------------------------------------------------------------------
 // Sentinel (conduit grid)
 // ---------------------------------------------------------------------------
-export const SENTINEL_GRID_SIZE = 4;
-
 const source = (row: number, col: number, connections: string): SentinelCellDef => ({
     row, col, kind: 'SOURCE', connections,
 });
@@ -137,7 +135,7 @@ export const DEFAULT_SENTINEL_CELLS: readonly SentinelCellDef[] = [
     ramOutput(1, 3, 'w', 'EASTERN_SEAL'),
     ramOutput(2, 3, 'w', 'PLASMA_VENT'),
     shunt(3, 0),
-    ramOutput(3, 3, 'w', 'SANCTUM_OVERCHARGE'),
+    ramOutput(3, 3, 'w', 'COUNTER_BATTERY_POWER'),
 
     conduit(0, 1, 'ew'),
     conduit(0, 2, 'sw'),
@@ -155,7 +153,7 @@ export const ALT_SENTINEL_CELLS: readonly SentinelCellDef[] = [
     shunt(0, 3),
     ramOutput(1, 3, 'w', 'EASTERN_SEAL'),
     shunt(3, 0),
-    ramOutput(3, 3, 'w', 'SANCTUM_OVERCHARGE'),
+    ramOutput(3, 3, 'w', 'COUNTER_BATTERY_POWER'),
 
     conduit(0, 1, 'ew'),
     conduit(0, 2, 'sw'),
@@ -167,3 +165,70 @@ export const ALT_SENTINEL_CELLS: readonly SentinelCellDef[] = [
     conduit(3, 1, 'ew'),
     conduit(3, 2, 'ne'),
 ];
+
+/**
+ * Five-output 5x5 board: 1 source, 2 shunts (both must be grounded for ANY output to work),
+ * 5 outputs on the east edge and 10 conduit blocks. Outputs are placed by cost to power:
+ * the middle three are cheap (~3 conduits), the outer two cost ~4, so the party has to choose.
+ *
+ *   row 0  PLASMA_VENT        (expensive; also needs EASTERN_SEAL to fire)
+ *   row 1  BALLISTA_POWER        (cheap, powers ballistae)
+ *   row 2  EASTERN_SEAL       (cheap, standard gate closure)
+ *   row 3  COUNTER_BATTERY_POWER (cheap, powers counter-battery)
+ *   row 4  EMERGENCY_SEAL     (expensive, permanent closure)
+ *
+ * Verified by random-walk search (cap 5): any single output, many pairs and some triples are
+ * reachable, but never four at once. Tune `SENTINEL_LIMITS.maxPoweredConduits` to taste.
+ */
+export const FIVE_OUTPUT_SENTINEL_LAYOUT: SentinelLayout = {
+    size: 5,
+    cells: [
+        source(2, 0, 'e'),
+        shunt(1, 2),
+        shunt(3, 2),
+        ramOutput(0, 4, 'w', 'PLASMA_VENT'),
+        ramOutput(1, 4, 'w', 'BALLISTA_POWER'),
+        ramOutput(2, 4, 'w', 'EASTERN_SEAL'),
+        ramOutput(3, 4, 'w', 'COUNTER_BATTERY_POWER'),
+        ramOutput(4, 4, 'w', 'EMERGENCY_SEAL'),
+
+        conduit(0, 1, 'ew'),
+        conduit(0, 3, 'ns'),
+        conduit(1, 0, 'sw'),
+        conduit(1, 3, 'ne'),
+        conduit(2, 2, 'nw'),
+        conduit(2, 3, 'nes'),
+        conduit(3, 0, 'ew'),
+        conduit(3, 1, 'new'),
+        conduit(4, 1, 'esw'),
+        conduit(4, 3, 'nesw'),
+    ],
+};
+
+/** The original three-output 4x4 board, kept as a fallback. */
+export const LEGACY_SENTINEL_LAYOUT: SentinelLayout = { size: 4, cells: DEFAULT_SENTINEL_CELLS };
+
+/**
+ * Layout a fresh/reset Sentinel board is built from. To change the board size, define a layout
+ * with a different `size` and point this at it; the grid and CSS follow automatically.
+ */
+export const ACTIVE_SENTINEL_LAYOUT: SentinelLayout = FIVE_OUTPUT_SENTINEL_LAYOUT;
+
+/** Returns human-readable problems with a layout (empty array when it is well-formed). */
+export function validateSentinelLayout(layout: SentinelLayout): string[] {
+    const problems: string[] = [];
+    const seen = new Set<string>();
+    let sources = 0;
+    for (const def of layout.cells) {
+        const key = `${def.row},${def.col}`;
+        if (def.row < 0 || def.row >= layout.size || def.col < 0 || def.col >= layout.size) {
+            problems.push(`(${key}) is outside the ${layout.size}x${layout.size} grid`);
+        }
+        if (seen.has(key)) problems.push(`(${key}) is defined more than once`);
+        seen.add(key);
+        if (def.kind === 'SOURCE') sources++;
+    }
+    if (sources !== 1) problems.push(`expected exactly 1 SOURCE, found ${sources}`);
+    return problems;
+}
+

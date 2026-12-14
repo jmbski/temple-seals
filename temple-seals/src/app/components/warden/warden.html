@@ -7,16 +7,16 @@
   <div class="status-banner" [class.warning]="hasDamperCollision() || rings().governorTripped">
     @if (rings().governorTripped) {
       <span>
-        GOVERNOR LOCK: The <strong>{{ rings().governorTripped | uppercase }}</strong> flywheel spun twice this turn! Wait for next round.
+        GOVERNOR LOCK: The <strong>{{ rings().governorTripped | uppercase }}</strong> flywheel was turned twice in a row! It stays jammed until next round.
       </span>
     } @else if (hasDamperCollision()) {
       <span>
-        HYDRAULIC SPIKE: Two Damper Pins (amber) share a sector! Dropping the gate now risks a backfire.
+        HYDRAULIC SPIKE: Two Damper Pins (amber) share a sector! Closing the Warden's Gate now risks a backfire.
       </span>
     } @else if (azimuthsAligned()) {
-      <span>ALL GLYPHS ALIGNED: Central Monolith at full readiness.</span>
+      <span>ALL GLYPHS ALIGNED: the Warden's Gate and Warden's Aegis are at full readiness.</span>
     } @else {
-      <span>Align the 3 Azimuth Glyphs (blue) to North: each one raises the gate's readiness. Keep the Damper Pins (amber) apart to avoid a backfire. Every rotation costs 1 action; a flywheel can only be turned once per round.</span>
+      <span>Align the 3 Azimuth Glyphs (blue) to North: each one raises the Warden's Gate readiness. Keep the Damper Pins (amber) apart to avoid a backfire. Every rotation costs 1 action. Pressing either button of the same flywheel twice in a row (in any direction) trips its haste governor and jams it for the round. Coupled rings moving as a side effect don't count, and turning a different flywheel in between resets the check.</span>
     }
   </div>
 
@@ -165,7 +165,7 @@
     @if (previewBlock() === 'jammed') {
       <span>⛔ This flywheel is jammed until the next round.</span>
     } @else if (previewBlock() === 'trips') {
-      <span>⚠️ This flywheel was already turned this round. Turning it again will jam the governor!</span>
+      <span>⚠️ You just turned this flywheel. Pressing either of its buttons again right now will trip the governor! Turn a different flywheel first.</span>
     } @else if (ghosts().length) {
       @for (ghost of ghosts(); track ghost.key) {
         @if (ghost.bumped) {

@@ -299,7 +299,8 @@ export class WardenComponent {
 
         if (!this.sync.tryConsumeAction()) return;
 
-        // "Haste" safety governor: rotating the same flywheel twice in one turn (by anyone) jams it
+        // "Haste" safety governor: two consecutive inputs on the same flywheel (either direction, by anyone, same round) jam it.
+        // Coupled rings that move as a side effect never count, only the ring the player pressed.
         if (rotatedThisTurn && current.lastRotatedRing === ring) {
             const trippedState: RingState = { ...current, governorTripped: ring };
 

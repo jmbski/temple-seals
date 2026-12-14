@@ -26,6 +26,7 @@ export type SoundEffectId =
     // War-room defenses
     | 'gateDrop'
     | 'passSeal'
+    | 'emergencySeal'
     | 'cataclysmAlarm'
     // General UI
     | 'phaseChange'
@@ -76,6 +77,7 @@ const SOUND_MANIFEST: Record<SoundEffectId, SoundDef> = {
     // War-room defenses
     gateDrop: { src: '/sounds/Enchantment_16.wav', rate: 0.6 }, // final: gate-drop.wav
     passSeal: { src: '/sounds/Enchantment_16.wav', rate: 0.7 },
+    emergencySeal: { src: '/sounds/Enchantment_16.wav', rate: 0.55 }, // final: emergency-seal-slam.wav
     cataclysmAlarm: { src: '/sounds/Enchantment_16.wav', rate: 0.5 }, // final: cataclysm-alarm.wav
 
     // General UI
