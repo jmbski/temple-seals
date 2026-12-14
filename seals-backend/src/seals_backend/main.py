@@ -374,7 +374,7 @@ def create_app() -> FastAPI:
     return TempleWebSocketServer().app
 
 
-DEFAULT_SOCKET_DIR = Path("/run/gunicorn")
+DEFAULT_SOCKET_DIR = Path(os.getenv("TEMPLE_SOCKET_DIR", "/home/magmek/run"))
 DEFAULT_SOCKET_NAME = "temple-seals.sock"
 
 
@@ -398,7 +398,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--socket-name",
         "-s",
         default=os.getenv("TEMPLE_SOCKET_NAME", DEFAULT_SOCKET_NAME),
-        help=f"Socket file name inside {DEFAULT_SOCKET_DIR} (default: {DEFAULT_SOCKET_NAME})",
+        help=f"Socket file name inside {DEFAULT_SOCKET_DIR} (override the directory with $TEMPLE_SOCKET_DIR) (default: {DEFAULT_SOCKET_NAME})",
     )
     return parser.parse_args(argv)
 

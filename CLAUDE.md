@@ -179,5 +179,5 @@ Player-facing text only; internal identifiers (`PLASMA_VENT`, `EMERGENCY_SEAL`, 
 * Sections 1-4 above still use the older names (Plasma Vent, Emergency Interlock, Astral Aegis, Cold-Iron Safing); treat the list above as authoritative where they differ.
 
 ### Deployment notes
-* `seals-server` (`seals_backend.main:main`) binds the Unix socket `/run/gunicorn/temple-seals.sock` by default; `--local`/`-l` runs on TCP (`--port`, default 5050) for development. Single process only (in-memory game state).
+* `seals-server` (`seals_backend.main:main`) binds the Unix socket `/home/magmek/run/temple-seals.sock` by default (`/run/gunicorn` isn't auto-created on the server); `--local`/`-l` runs on TCP (`--port`, default 5050) for development. Single process only (in-memory game state).
 * `deployment/` holds the nginx server block, supervisor program and step list for the web server (modeled on the `magmek_site` repo's `deployment/`). The Angular build goes in `/var/www/temple-seals`. The frontend derives its WebSocket URL from the page host (`/ws/temple`), so it needs its own hostname rather than a sub-path.
