@@ -13,7 +13,10 @@ from typing import Any
 import uvicorn
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
+from platformdirs import user_state_path
 
+from seals_backend import consts
+from seals_backend.state import StateManager
 from seals_backend.models import (
     DefenseDeploymentState,
     RingState,
@@ -32,6 +35,17 @@ class ServerConfig:
     log_dir: Path = field(default_factory=lambda: Path("/var/log/temple-seals"))
     log_level: int = logging.INFO
     reload: bool = False
+    state_name: str = consts.DEFAULT_STATE_NAME  # Persistent state slot
+    state_file: Path | None = None  # Optional file used to seed an empty slot
+    force_from_file: bool = False  # Re-import state_file even if the slot has state
+
+    def __post_init__(self) -> None:
+        if self.state_file is None and self.state_name != consts.DEFAULT_STATE_NAME:
+            state_file = user_state_path(
+                f"{consts.APP_NAME}/{self.state_name}.json"
+            )
+            if state_file.exists():
+                self.state_file = state_file
 
 
 def setup_logging(config: ServerConfig) -> logging.Logger:
@@ -93,10 +107,40 @@ def setup_logging(config: ServerConfig) -> logging.Logger:
 class ConnectionManager:
     """Manages active WebSocket connections and authoritative camelCase state broadcasts."""
 
-    def __init__(self, logger: logging.Logger) -> None:
+    def __init__(
+        self, logger: logging.Logger, state_manager: StateManager | None = None
+    ) -> None:
         self.logger = logger
+        self.state_manager = state_manager
         self.active_connections: dict[WebSocket, str] = {}
-        self.state = TempleState()
+        self.state = self._restore_state()
+
+    def _restore_state(self) -> TempleState:
+        """Loads the persisted state for this slot, or starts fresh."""
+        restored = (
+            self.state_manager.load_temple_state() if self.state_manager else None
+        )
+        if restored is None:
+            self.logger.info("No saved state to restore; starting a fresh temple")
+            return TempleState()
+
+        self.logger.info(
+            "Restored state from slot '%s' (turn %d)",
+            self.state_manager.name if self.state_manager else "?",
+            restored.turn_number,
+        )
+        return restored
+
+    def _persist(self) -> None:
+        """Saves the current state; a disk problem is logged but never interrupts the game."""
+        if self.state_manager is None:
+            return
+        try:
+            self.state_manager.save_temple_state(self.state)
+        except Exception as exc:
+            self.logger.error(
+                "Failed to persist state: %s\n%s", exc, traceback.format_exc()
+            )
 
     async def connect(self, websocket: WebSocket, player_name: str) -> None:
         """Accepts a WebSocket connection, registers the player, and broadcasts full state."""
@@ -108,7 +152,10 @@ class ConnectionManager:
             len(self.active_connections),
         )
 
-        if player_name.lower() != "dm" and player_name not in self.state.player_actions:
+        if (
+            player_name.lower() != "dm"
+            and player_name not in self.state.player_actions
+        ):
             self.state.player_actions[player_name] = self.state.actions_per_turn
             self.logger.info(
                 "Initialized action pool for '%s': %d actions",
@@ -129,6 +176,9 @@ class ConnectionManager:
 
     async def broadcast_state(self) -> None:
         """Serializes TempleState with camelCase aliases and broadcasts to all clients."""
+        # Every state mutation ends in a broadcast, so this is the single place we save
+        self._persist()
+
         # by_alias=True is critical so CommonModel's to_camel emits camelCase keys for Angular
         serialized_state = self.state.model_dump(by_alias=True)
         payload = json.dumps({"type": "FULL_STATE", "state": serialized_state})
@@ -169,7 +219,9 @@ class ConnectionManager:
 
         if msg_type == "INIT_WATCHER_IF_EMPTY" and self.state.watcher_grid is None:
             self.state.watcher_grid = message["grid"]
-            self.state.array_overloaded = bool(message.get("arrayOverloaded", False))
+            self.state.array_overloaded = bool(
+                message.get("arrayOverloaded", False)
+            )
             self.logger.info(
                 "Seeded initial Watcher grid from player='%s'", player_name
             )
@@ -215,7 +267,9 @@ class ConnectionManager:
 
         if msg_type == "UPDATE_WATCHER":
             self.state.watcher_grid = message["grid"]
-            self.state.array_overloaded = bool(message.get("arrayOverloaded", False))
+            self.state.array_overloaded = bool(
+                message.get("arrayOverloaded", False)
+            )
             await self.broadcast_state()
             return
 
@@ -286,8 +340,32 @@ class TempleWebSocketServer:
     def __init__(self, config: ServerConfig | None = None) -> None:
         self.config = config or ServerConfig()
         self.logger = setup_logging(self.config)
-        self.manager = ConnectionManager(self.logger)
+        self.state_manager = self._open_state()
+        self.manager = ConnectionManager(self.logger, self.state_manager)
         self.app = self._build_app()
+
+    def _open_state(self) -> StateManager:
+        """Opens the configured state slot, seeding it from a file when requested."""
+        manager = StateManager(self.config.state_name)
+        self.logger.info("Using state slot '%s' at %s", manager.name, manager.path)
+
+        if self.config.state_file:
+            if manager.import_file(
+                self.config.state_file, self.config.force_from_file
+            ):
+                self.logger.warning(
+                    "Imported state from %s into slot '%s'%s",
+                    self.config.state_file,
+                    manager.name,
+                    " (forced)" if self.config.force_from_file else "",
+                )
+            else:
+                self.logger.info(
+                    "Slot '%s' already has saved state; ignoring %s (use --force-from-file to re-import)",
+                    manager.name,
+                    self.config.state_file,
+                )
+        return manager
 
     def _build_app(self) -> FastAPI:
         """Constructs and configures the FastAPI instance and routes."""
@@ -380,7 +458,9 @@ DEFAULT_SOCKET_NAME = "temple-seals.sock"
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     """Parses command line arguments."""
-    parser = argparse.ArgumentParser(description="Temple of the Three Seals sync server")
+    parser = argparse.ArgumentParser(
+        description="Temple of the Three Seals sync server"
+    )
     parser.add_argument(
         "--local",
         "-l",
@@ -400,6 +480,29 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default=os.getenv("TEMPLE_SOCKET_NAME", DEFAULT_SOCKET_NAME),
         help=f"Socket file name inside {DEFAULT_SOCKET_DIR} (override the directory with $TEMPLE_SOCKET_DIR) (default: {DEFAULT_SOCKET_NAME})",
     )
+    parser.add_argument(
+        "--state-name",
+        "-n",
+        default=os.getenv("TEMPLE_STATE_NAME", consts.DEFAULT_STATE_NAME),
+        help="Named state slot to persist to and restore from (default: $TEMPLE_STATE_NAME or "
+        f"{consts.DEFAULT_STATE_NAME})",
+    )
+    parser.add_argument(
+        "--state-file",
+        "-f",
+        type=Path,
+        default=(
+            Path(os.environ["TEMPLE_STATE_FILE"])
+            if os.getenv("TEMPLE_STATE_FILE")
+            else None
+        ),
+        help="State file (JSON/YAML) used to seed the slot if it has no saved state yet",
+    )
+    parser.add_argument(
+        "--force-from-file",
+        action="store_true",
+        help="Re-import --state-file even if the slot already has saved state (overwrites it)",
+    )
     return parser.parse_args(argv)
 
 
@@ -415,12 +518,19 @@ def main() -> None:
     args = parse_args()
     log_level = logging.DEBUG if os.getenv("TEMPLE_DEBUG") else logging.INFO
 
+    common: dict[str, Any] = {
+        "log_level": log_level,
+        "state_name": args.state_name,
+        "state_file": args.state_file,
+        "force_from_file": args.force_from_file,
+    }
+
     if args.local:
-        server_config = ServerConfig(port=args.port, log_level=log_level)
+        server_config = ServerConfig(port=args.port, **common)
     else:
         socket_path = DEFAULT_SOCKET_DIR / args.socket_name
         prepare_socket(socket_path)
-        server_config = ServerConfig(uds=str(socket_path), log_level=log_level)
+        server_config = ServerConfig(uds=str(socket_path), **common)
 
     server = TempleWebSocketServer(server_config)
     server.run()

@@ -18,15 +18,15 @@ RingId = Literal["outer", "middle", "inner"]
 
 class RingState(CommonModel):
     # Sector positions on the 12-sector orrery (0 = North)
-    outer: int = Field(3, ge=0, le=11)
-    middle: int = Field(2, ge=0, le=11)
-    inner: int = Field(4, ge=0, le=11)
-    damper_outer: int = Field(5, ge=0, le=11)
-    damper_middle: int = Field(5, ge=0, le=11)
-    damper_inner: int = Field(2, ge=0, le=11)
+    outer: int = Field(default=3, ge=0, le=11)
+    middle: int = Field(default=2, ge=0, le=11)
+    inner: int = Field(default=4, ge=0, le=11)
+    damper_outer: int = Field(default=5, ge=0, le=11)
+    damper_middle: int = Field(default=5, ge=0, le=11)
+    damper_inner: int = Field(default=2, ge=0, le=11)
     governor_tripped: RingId | None = None
     last_rotated_ring: RingId | None = None
-    last_rotated_turn: int = Field(-1, ge=-1)
+    last_rotated_turn: int = Field(default=-1, ge=-1)
 
 
 class DefenseDeploymentState(CommonModel):

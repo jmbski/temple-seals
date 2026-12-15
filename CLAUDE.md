@@ -180,4 +180,5 @@ Player-facing text only; internal identifiers (`PLASMA_VENT`, `EMERGENCY_SEAL`, 
 
 ### Deployment notes
 * `seals-server` (`seals_backend.main:main`) binds the Unix socket `/home/magmek/run/temple-seals.sock` by default (`/run/gunicorn` isn't auto-created on the server); `--local`/`-l` runs on TCP (`--port`, default 5050) for development. Single process only (in-memory game state).
+* **Persistence:** `StateManager` (`state.py`) stores the whole `TempleState` as one camelCase snapshot in a named diskcache slot under `user_state_path`. `ConnectionManager.broadcast_state()` saves on every mutation and the state is restored on startup. `--state-name`, `--state-file` (seeds an empty slot only) and `--force-from-file` control it.
 * `deployment/` holds the nginx server block, supervisor program and step list for the web server (modeled on the `magmek_site` repo's `deployment/`). The Angular build goes in `/var/www/temple-seals`. The frontend derives its WebSocket URL from the page host (`/ws/temple`), so it needs its own hostname rather than a sub-path.
