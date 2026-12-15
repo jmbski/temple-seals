@@ -38,4 +38,8 @@ export class UserToolbar {
         }
         popover.hide();
     }
+
+    protected printState() {
+        console.log(this.sync.state());
+    }
 }

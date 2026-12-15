@@ -77,7 +77,7 @@ export const WATCHER_RECEPTORS: Record<TacticalReceptorId, WatcherReceptorDef> =
         id: 'EARLY_WARNING',
         tileLabel: 'FARWATCH',
         label: 'Farwatch Array',
-        description: "Reveals exact distance and arrival countdown for Edrik Vane's scouts and Twisted outriders.",
+        description: 'Reveals exact distance and arrival countdown for Edrik Vane\'s scouts and Twisted outriders.',
     },
 };
 
@@ -286,7 +286,7 @@ export const SENTINEL_OUTPUTS: Record<SentinelOutputId, SentinelOutputDef> = {
     EASTERN_SEAL: {
         id: 'EASTERN_SEAL',
         tileLabel: 'GATE RAMS',
-        label: "Sentinel's Gate Lift-Rams",
+        label: 'Sentinel\'s Gate Lift-Rams',
         description:
             'Standard operation: parts a hidden fissure in the eastern roadbed and raises the basalt-and-adamantine Sentinel\'s Gate into the cliff-wall grooves over 2 rounds. Can be lowered again while the rams are powered.',
     },

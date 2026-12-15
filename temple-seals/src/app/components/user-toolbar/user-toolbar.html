@@ -19,6 +19,7 @@
                 <p-button label="Next Turn" (onClick)="sync.dmAdvanceTurn()" />
                 <p-button label="Actions Per Turn" (onClick)="openAptPopover(apt, $event)" />
                 <p-button label="Hard Reset All Puzzles" severity="danger" (onClick)="sync.dmResetAll()" />
+                <p-button label="Print state" (onClick)="printState()"></p-button>
             </div>
 
             <div class="player-roster flex flex-wrap gap-x-4 gap-y-1 text-sm text-white">
