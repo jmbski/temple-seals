@@ -118,7 +118,9 @@ export class SoundService {
                     const contentType = response.headers.get('content-type') ?? '';
 
                     // Reject 404s AND Angular's SPA index.html fallback (which returns 200 text/html)
-                    if (!response.ok || !contentType.startsWith('audio/')) {
+                    //if (!response.ok || !contentType.startsWith('audio/')) {
+                    if (!response.ok || contentType.includes('text/html')) {
+
                         console.warn(
                             `[SoundService] Skipping missing or non-audio asset for '${id}': ${path}`,
                         );

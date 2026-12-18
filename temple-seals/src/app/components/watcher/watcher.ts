@@ -138,6 +138,7 @@ export class WatcherComponent implements OnInit, OnDestroy {
     private committedHazards = new Set<string>();
     private raySegments: RaySegment[] = [];
 
+
     constructor() {
         effect(() => {
             const remoteGrid = this.sync.state().watcherGrid;
